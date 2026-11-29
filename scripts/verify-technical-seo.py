@@ -19,7 +19,7 @@ def parse(file):
  p=Page();h=file.read_text();p.feed(h);return p,h
 data=json.loads((ROOT/'src/data/articleIndex.json').read_text());coverage=json.loads((ROOT/'operations/seo-category-coverage.json').read_text());assert len(data)>=23
 home,html=parse(OUT/'index.html');assert len(home.h1)>=1 and len(home.links)>25,'Homepage remains an empty app shell';assert home.canonical=='https://www.loveourlistings.com/';assert '"@type":"WebSite"' in html and '"@type":"Organization"' in html
-latest=html.split('Fresh from the magazine.',1)[1].split('</section>',1)[0];assert '<iframe' not in latest,'Article cards still default to video players';assert 'Featured image under review' not in html,'Reader-facing operational placeholder leaked'
+assert 'latest-published-heading' not in html,'Removed homepage magazine grid is still rendered';assert 'Featured image under review' not in html,'Reader-facing operational placeholder leaked'
 titles=[home.title];descs=[home.meta['description']]
 for c in coverage['collections']:
  slug=c['collection'];p,h=parse(OUT/'collections'/slug/'index.html');assert p.h1 and p.canonical=='https://www.loveourlistings.com/collections/'+slug;assert c['articleSlug'] in h,'Category has no genuine feature';assert c['publishedAt'] in h,'Category feature date is not the original date';assert 'data-collection-feature="'+slug+'"' in html and 'data-article-slug="'+c['articleSlug']+'"' in html,'Homepage category section lacks a real article';assert 'CollectionPage' in h and 'BreadcrumbList' in h;titles.append(p.title);descs.append(p.meta['description'])
