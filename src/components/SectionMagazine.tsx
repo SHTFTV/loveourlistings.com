@@ -7,6 +7,14 @@ const orderedStories = articleIndex
   .filter((story) => story.image && story.imageCredit && approvedImages.has(story.sourceImageStatus))
   .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
 
+// Feature only actual, sufficiently large property photography; keep illustrations in the archive.
+const featuredStories = orderedStories.filter((story) =>
+  story.sourceImageStatus === "verified-public-source" &&
+  !/rendering|illustration|concept|floor.?plan/i.test(story.sourceMediaKind ?? "") &&
+  (story.imageOriginalWidth ?? 0) >= 1600 && (story.imageOriginalHeight ?? 0) >= 900 &&
+  (story.imageWidth ?? 0) >= 1600 && (story.imageHeight ?? 0) >= 900
+);
+
 export function MagazineMasthead({ collections, active }: {
   collections: ReadonlyArray<{ slug: string; title: string }>;
   active?: string;
@@ -40,9 +48,11 @@ export function SectionMagazine({ collection, title, intro, id, pageHeading = fa
   showArchive?: boolean;
 }) {
   const section = collection ?? "latest";
-  const choices = collection ? orderedStories.filter((story) => story.collections.includes(collection)) : orderedStories;
+  const allChoices = collection ? orderedStories.filter((story) => story.collections.includes(collection)) : orderedStories;
+  const choices = collection ? featuredStories.filter((story) => story.collections.includes(collection)) : featuredStories;
   const [lead, ...rail] = choices.slice(0, 4);
-  const older = showArchive ? choices.slice(4) : [];
+  const selectedSlugs = new Set(choices.slice(0, 4).map((story) => story.slug));
+  const older = showArchive ? allChoices.filter((story) => !selectedSlugs.has(story.slug)) : [];
   const Heading = pageHeading ? "h1" : "h2";
   const archive = collection ? '/collections/' + collection + '#archive' : "/journal/";
   const headingId = 'magazine-' + section + '-heading';

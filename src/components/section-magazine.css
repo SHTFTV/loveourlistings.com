@@ -154,8 +154,8 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
 }
 
 .lol-section-magazine .lol-photo-set > img:not(:first-child) {
@@ -232,7 +232,7 @@
 .lol-section-magazine__rail .lol-article-feature:last-child { border-block-end: 0; padding-block-end: 0; }
 
 .lol-section-magazine__rail .lol-photo-set > img:first-child {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 9;
 }
 
 .lol-section-magazine__rail .lol-story-card-copy { padding: 0; }
@@ -297,8 +297,8 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
 }
 
 .lol-magazine-archive .lol-photo-set > img:not(:first-child),
@@ -338,3 +338,15 @@
   .lol-section-magazine__rail .lol-story-card-copy h3 { font-size: clamp(1.1rem, 4.9vw, 1.42rem); }
   .lol-section-magazine__archive { justify-content: flex-start; }
 }
+
+/* Existing property photograph stays intact; the site's own mark belongs to its media frame. */
+.lol-section-magazine .lol-photo-set,
+.lol-magazine-archive .lol-photo-set { position: relative; }
+.lol-magazine-photo-brand {
+  position: absolute; inset-inline-start: .5rem; inset-block-end: .5rem;
+  display: inline-flex; align-items: center; gap: .35rem;
+  padding: .3rem .45rem; border: 1px solid #f7f4ed80; border-radius: 2px;
+  background: #14281ff2; color: #fff; font: 700 .8rem/1 Arial, sans-serif;
+  letter-spacing: .05em; pointer-events: none;
+}
+.lol-magazine-photo-brand img { width: 14px; height: 19px; object-fit: contain; }
