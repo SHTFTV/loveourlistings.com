@@ -49,7 +49,7 @@ for(const a of articles){
 }
 let sitemap=fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8').replaceAll('https://loveourlistings.com','https://www.loveourlistings.com');
 for(const p of propertyCollections){const url=origin+'/collections/'+p.slug;if(!sitemap.includes('<loc>'+url+'</loc>'))sitemap=sitemap.replace('</urlset>','<url><loc>'+url+'</loc></url></urlset>');}
-for(const guide of articles.filter(a=>a.collection==='seller-guides')){
+for(const guide of articles.filter(a=>a.collection==='seller-guides'||a.curatedFeed===true)){
  const url=origin+guide.canonicalPath;
  if(!sitemap.includes('<loc>'+url+'</loc>'))sitemap=sitemap.replace('</urlset>','<url><loc>'+escape(url)+'</loc></url></urlset>');
  const feedFile=path.join(dist,'journal','feed.xml');
