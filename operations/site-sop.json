@@ -29,7 +29,7 @@
   "sources": [
     {
       "id": "sothebys-property",
-      "name": "Sotheby’s International Realty",
+      "name": "Sotheby\u2019s International Realty",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "articleHosts": [
         "www.sothebysrealty.com"
@@ -59,7 +59,7 @@
     },
     {
       "id": "christies-property",
-      "name": "Christie’s International Real Estate",
+      "name": "Christie\u2019s International Real Estate",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "articleHosts": [
         "www.christiesrealestate.com"
@@ -69,7 +69,7 @@
     },
     {
       "id": "google-luxury",
-      "name": "Google News RSS · luxury property discovery",
+      "name": "Google News RSS \u00b7 luxury property discovery",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "articleHosts": [
         "news.google.com"
@@ -80,7 +80,7 @@
     },
     {
       "id": "google-waterfront",
-      "name": "Google News RSS · waterfront property discovery",
+      "name": "Google News RSS \u00b7 waterfront property discovery",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "articleHosts": [
         "news.google.com"
@@ -189,7 +189,7 @@
     "knownImageUseHolds": {
       "checkedAt": "2026-11-30",
       "scope": "Source photography reuse only; text citations, source links and unrelated source permissions preserved. No permission or licence fabricated.",
-      "status": "documented holds; native enforcement not established by metadata alone",
+      "status": "Native source-photo resolver guard implemented and offline-tested; no scheduled-worker execution claim",
       "holds": [
         {
           "id": "hall-hall-linked-terms",
@@ -250,6 +250,12 @@
         "source": "National Park Service / nps.gov",
         "rule": "Retain exact public-domain government photograph evidence per asset; third-party credited NPS assets are not automatically public domain.",
         "affectedFeature": "former-jy-ranch-rockefeller-preserve-land-legacy"
+      },
+      "enforcement": {
+        "resolver": "scripts/property_media.py:enforce_known_photo_holds",
+        "stage": "Before source or image fetch, including prefetchedHTML route",
+        "tests": "scripts/test_known_photo_holds.py;6meaningfulofflinecasesPASS; existing8mediafixturesPASS",
+        "runtimeProof": "Sourceguardandfixtureproofonly; native scheduledworker/livequarantineexecutionunverified"
       }
     }
   },

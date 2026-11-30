@@ -34,7 +34,22 @@ class Page(HTMLParser):
     if not any(x[2]=='source-featured-image' for x in self.candidates):
      self.candidates.insert(0,(1,d.get('data-orig-file') or src,'source-featured-image',alt))
    elif ('property picture 1 of' in alt.lower() or 'picture island location' in alt.lower()):self.candidates.insert(0,(0,src,'exact-listing-first-property-photo',alt))
+def enforce_known_photo_holds(source_url,root):
+ """Apply exact source-photo restrictions; this does not restrict text citations."""
+ if root is None:return
+ policy_path=root/'operations/site-sop.json'
+ if not policy_path.exists():return
+ try:
+  policy=json.loads(policy_path.read_text()).get('sourceFeaturedMedia',{}).get('knownImageUseHolds',{})
+ except (ValueError,OSError) as error:raise MediaUnavailable('Source-photo hold policy unavailable: '+str(error))
+ host=(urlsplit(source_url).hostname or '').lower().rstrip('.')
+ for hold in policy.get('holds',[]):
+  if hold.get('status')!='hold-explicit-source-restriction':continue
+  hosts=[str(value).lower().rstrip('.') for value in hold.get('sourceHosts',[])]
+  if any(host==value or host.endswith('.'+value) for value in hosts):
+   raise MediaUnavailable('Source photograph held by verified official terms: '+hold['id']+'; '+hold['reason'])
 def resolve(source_url,root,fetch=get,raw=None,publisher=None,allow_youtube=False,crop_box=None):
+ enforce_known_photo_holds(source_url,root)
  checked=datetime.now(timezone.utc).isoformat();b=raw if raw is not None else fetch(source_url);b=b.encode() if isinstance(b,str) else b
  if allow_youtube:
   data=json.loads(b);thumb=data['thumbnail_url'];maximum=re.sub(r'/[^/]+\.jpg$', '/maxresdefault.jpg',thumb);candidates=[(0,maximum,'original-tour-host-preview',data.get('title','')),(1,thumb,'original-tour-host-preview',data.get('title',''))];publisher=data.get('author_name','Original tour publisher')+' / YouTube'
@@ -102,3 +117,4 @@ def resolve(source_url,root,fetch=get,raw=None,publisher=None,allow_youtube=Fals
    return {'status':'verified-public-source','sourceUrl':source_url,'originalImageUrl':url,'imageUrl':local,'credit':publisher,'sourceImageAlt':alt,'selection':selection,'imageSha256':digest,'imageBytes':len(img),'originalImageSha256':original_digest,'originalImageBytes':original_bytes,'originalWidth':original_w,'originalHeight':original_h,'cropBox':crop_box,'optimization':'EXIF orientation, center16:9crop and downsample to1600x900, JPEG90 progressive; no upscaling','width':w,'height':h,'displayWidth':min(1600,w),'checkedAt':checked,'sourcePageSha256':hashlib.sha256(b).hexdigest(),'usageBasis':'Public exact-property source image displayed with source attribution and link at user request; no licence, ownership or photographer permission is claimed.','isTourPreview':allow_youtube}
   except Exception as ex:errors.append(str(ex))
  raise MediaUnavailable('No usable exact-source featured photo: '+'; '.join(errors[:3]))
+
