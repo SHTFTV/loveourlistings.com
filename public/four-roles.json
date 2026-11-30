@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-11-30T09:07:51.966178+00:00",
+  "checkedAt": "2026-11-30T09:13:51.382396+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
-    "sourceCommit": "6a6bec7823150586b08c12c358cb31c04c541d6f",
+    "sourceCommit": "b29f20d11a9c52903ba08c4364473df9c80e1dd3",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-11-30T09:05:59.802632+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188",
+      "checkedAt": "2026-11-30T09:13:32.446345+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46388433005",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
-        "sourceCommit": "8c2a141977492933988a1924a8a75cea3397ac63",
+        "sourceCommit": "4945a044b3b9921f7f5fef92cae7dc8dfc14b228",
         "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
@@ -40,15 +40,15 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "published-and-verified-with-blockers",
+      "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-11-30T09:05:59.802632+00:00",
+        "checkedAt": "2026-11-30T09:13:32.446345+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 108,
+        "feedItemsParsed": 96,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -102,10 +102,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 29,
-            "parseRejected": 1,
+            "itemsParsed": 17,
+            "parseRejected": 0,
             "dispositions": {
-              "discovery-original-link-required": 29
+              "discovery-original-link-required": 17
             }
           },
           {
@@ -113,25 +113,23 @@
             "itemsParsed": 29,
             "parseRejected": 1,
             "dispositions": {
-              "candidate-admitted": 1,
+              "already-published": 10,
               "not-individual-property": 4,
-              "already-published": 9,
               "outside-lookback": 15
             }
           }
         ],
-        "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 15,
-        "inScopeQueueCandidates": 14,
-        "attemptedThisRun": 1,
+        "newCandidatesDiscovered": 0,
+        "candidatesConsidered": 14,
+        "inScopeQueueCandidates": 13,
+        "attemptedThisRun": 0,
         "skippedThisRun": 14,
         "outcomes": {
           "not-individual-property": 1,
-          "quarantined-retry-exhausted": 13,
-          "stored-awaiting-verification": 1
+          "quarantined-retry-exhausted": 13
         },
-        "newFeaturesStored": 1,
-        "verifiedPublicationsThisRun": 1,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -171,22 +169,22 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.countrylife.co.uk/property/scotland/turrents-balconies-and-a-surprise-extra-storey-at-this-georgian-home-in-berwickshire",
-            "sourceId": "countrylife-property",
-            "title": "This Georgian home in Berwickshire comes with turrets, balconies \u2014 and a surprise storey",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
             "sourceId": "robb-property",
             "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
             "collection": "acreage",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+            "sourceId": "robb-property",
+            "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+            "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -204,18 +202,6 @@
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-            "sourceId": "robb-property",
-            "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
-            "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -316,9 +302,9 @@
           }
         ]
       },
-      "operationalStatus": "published-and-verified-with-blockers",
+      "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-11-30T09:35:59.802632+00:00",
+      "expiresAt": "2026-11-30T09:43:32.446345+00:00",
       "green": false
     },
     "visual": {
@@ -326,20 +312,20 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-11-30T08:47:57.630Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46384702162",
+      "checkedAt": "2026-11-30T09:08:21.108Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387645502",
       "trigger": "workflow_dispatch",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46384579097"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188"
       },
       "sotLoad": {
         "version": 13,
         "sha256": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
-        "sourceCommit": "99c6164f587545984fda8814504b2ab29f79af25",
+        "sourceCommit": "6a6bec7823150586b08c12c358cb31c04c541d6f",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -442,8 +428,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/4ff12edaa15a94e34ff6.jpg",
-                "alt": "Earlier exterior view of the paved motor court and timber-framed house at 12003 Briarvale Lane",
+                "src": "https://www.loveourlistings.com/images/source-properties/baecfacca8a733b8b273.jpg",
+                "alt": "This Georgian home in Berwickshire comes with turrets, balconies \u2014 and a surprise storey",
                 "native": [
                   1600,
                   900
@@ -460,27 +446,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "15188ed745bc7123b65c6d796dbcf2015e3934acb1a94a1031d69e9564f74fbc"
+          "screenshotSha256": "f56fac6388526e55eb7c357dfe2c4c3a66a35ef10eb278d2d9fa51318d9a8310"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-25-a083e187bb/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-1c062dd78d/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: A courtyard approach to Joseph Barbera\u2019s former Studio City house | Love Our Listings",
-            "h1": "We Love This Listing: A courtyard approach to Joseph Barbera\u2019s former Studio City house",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-25-a083e187bb/",
-            "description": "A Tudor house in Fryman Canyon keeps its low roofline above a carriage entrance and saves its soaring woodwork for the rooms inside.",
-            "ogTitle": "We Love This Listing: A courtyard approach to Joseph Barbera\u2019s former Studio City house | Love Our Listings",
-            "ogDescription": "A Tudor house in Fryman Canyon keeps its low roofline above a carriage entrance and saves its soaring woodwork for the rooms inside.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/4ff12edaa15a94e34ff6.jpg",
-            "twitterTitle": "We Love This Listing: A courtyard approach to Joseph Barbera\u2019s former Studio City house | Love Our Listings",
-            "twitterDescription": "A Tudor house in Fryman Canyon keeps its low roofline above a carriage entrance and saves its soaring woodwork for the rooms inside.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/4ff12edaa15a94e34ff6.jpg",
+            "title": "We Love This Listing: Wellfield House and the Storey Beneath the Surface | Love Our Listings",
+            "h1": "We Love This Listing: Wellfield House and the Storey Beneath the Surface",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-1c062dd78d/",
+            "description": "A Berwickshire house pairs an unexpectedly expansive layout with Georgian origins and an elaborate Edwardian transformation, according to Country Life.",
+            "ogTitle": "We Love This Listing: Wellfield House and the Storey Beneath the Surface | Love Our Listings",
+            "ogDescription": "A Berwickshire house pairs an unexpectedly expansive layout with Georgian origins and an elaborate Edwardian transformation, according to Country Life.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/baecfacca8a733b8b273.jpg",
+            "twitterTitle": "We Love This Listing: Wellfield House and the Storey Beneath the Surface | Love Our Listings",
+            "twitterDescription": "A Berwickshire house pairs an unexpectedly expansive layout with Georgian origins and an elaborate Edwardian transformation, according to Country Life.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/baecfacca8a733b8b273.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -527,8 +513,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/4ff12edaa15a94e34ff6.jpg",
-                "alt": "Earlier exterior view of the paved motor court and timber-framed house at 12003 Briarvale Lane",
+                "src": "https://www.loveourlistings.com/images/source-properties/baecfacca8a733b8b273.jpg",
+                "alt": "we love mansions 2026 11 30 1c062dd78d",
                 "native": [
                   1600,
                   900
@@ -545,23 +531,33 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/4ff12edaa15a94e34ff6.jpg",
+            "src": "/images/source-properties/baecfacca8a733b8b273.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Earlier exterior view of the paved motor court and timber-framed house at 12003 Briarvale Lane"
+            "alt": "we love mansions 2026 11 30 1c062dd78d"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "60883dfa35b32be9fcbf818673f1fb4eaaa811701495727b47013791f9a2cc88",
+          "screenshotSha256": "83853705436c56ec0fb619cbaa3445beeea5476596b31759fdc93e7c6796199b",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 437
+              "textLength": 281
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 506
+              "textLength": 324
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 299
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 294
             },
             {
               "fontSize": 16,
@@ -670,8 +666,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/4ff12edaa15a94e34ff6.jpg",
-                "alt": "Earlier exterior view of the paved motor court and timber-framed house at 12003 Briarvale Lane",
+                "src": "https://www.loveourlistings.com/images/source-properties/baecfacca8a733b8b273.jpg",
+                "alt": "This Georgian home in Berwickshire comes with turrets, balconies \u2014 and a surprise storey",
                 "native": [
                   1600,
                   900
@@ -684,8 +680,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/08817015f90f6413929e.jpg",
-                "alt": "Slate-roofed Berth farmhouse with stone outbuildings and a lawn looking across fields on Anglesey",
+                "src": "https://www.loveourlistings.com/images/source-properties/4ff12edaa15a94e34ff6.jpg",
+                "alt": "Earlier exterior view of the paved motor court and timber-framed house at 12003 Briarvale Lane",
                 "native": [
                   1600,
                   900
@@ -702,27 +698,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "e9eb1ab9f0a3e47917df83d2b87c41d252e97099faac501b62144245b6cf4960"
+          "screenshotSha256": "c32466c0134e4491e4a21199f0e8bfa830fae701d9dee53750597accf79ef60a"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-25-a083e187bb/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-1c062dd78d/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: A courtyard approach to Joseph Barbera\u2019s former Studio City house | Love Our Listings",
-            "h1": "We Love This Listing: A courtyard approach to Joseph Barbera\u2019s former Studio City house",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-25-a083e187bb/",
-            "description": "A Tudor house in Fryman Canyon keeps its low roofline above a carriage entrance and saves its soaring woodwork for the rooms inside.",
-            "ogTitle": "We Love This Listing: A courtyard approach to Joseph Barbera\u2019s former Studio City house | Love Our Listings",
-            "ogDescription": "A Tudor house in Fryman Canyon keeps its low roofline above a carriage entrance and saves its soaring woodwork for the rooms inside.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/4ff12edaa15a94e34ff6.jpg",
-            "twitterTitle": "We Love This Listing: A courtyard approach to Joseph Barbera\u2019s former Studio City house | Love Our Listings",
-            "twitterDescription": "A Tudor house in Fryman Canyon keeps its low roofline above a carriage entrance and saves its soaring woodwork for the rooms inside.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/4ff12edaa15a94e34ff6.jpg",
+            "title": "We Love This Listing: Wellfield House and the Storey Beneath the Surface | Love Our Listings",
+            "h1": "We Love This Listing: Wellfield House and the Storey Beneath the Surface",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-1c062dd78d/",
+            "description": "A Berwickshire house pairs an unexpectedly expansive layout with Georgian origins and an elaborate Edwardian transformation, according to Country Life.",
+            "ogTitle": "We Love This Listing: Wellfield House and the Storey Beneath the Surface | Love Our Listings",
+            "ogDescription": "A Berwickshire house pairs an unexpectedly expansive layout with Georgian origins and an elaborate Edwardian transformation, according to Country Life.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/baecfacca8a733b8b273.jpg",
+            "twitterTitle": "We Love This Listing: Wellfield House and the Storey Beneath the Surface | Love Our Listings",
+            "twitterDescription": "A Berwickshire house pairs an unexpectedly expansive layout with Georgian origins and an elaborate Edwardian transformation, according to Country Life.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/baecfacca8a733b8b273.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -767,24 +763,48 @@
                   26
                 ],
                 "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/source-properties/baecfacca8a733b8b273.jpg",
+                "alt": "we love mansions 2026 11 30 1c062dd78d",
+                "native": [
+                  1600,
+                  900
+                ],
+                "loaded": true,
+                "rendered": [
+                  342,
+                  192
+                ],
+                "fit": "contain"
               }
             ],
             "captionFontSizes": [],
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/4ff12edaa15a94e34ff6.jpg",
+            "src": "/images/source-properties/baecfacca8a733b8b273.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Earlier exterior view of the paved motor court and timber-framed house at 12003 Briarvale Lane"
+            "alt": "we love mansions 2026 11 30 1c062dd78d"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "7e7730ab44d389a0ceb1246a4734234ff8c27e8ab58f34a1f22e1d0bcef28cea",
+          "screenshotSha256": "87ebd13df904de75eb3ac28de0689f7852e6dae29212f356f02be077d898a1aa",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 437
+              "textLength": 281
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 324
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 299
             }
           ],
           "bodyScreenshot": "phone-article-body.jpg"
@@ -798,11 +818,18 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-mansions-2026-11-25-a083e187bb",
-        "publishedAt": "2026-11-29T08:19:41-07:00",
-        "image": "/images/source-properties/4ff12edaa15a94e34ff6.jpg"
+        "slug": "we-love-mansions-2026-11-30-1c062dd78d",
+        "publishedAt": "2026-11-30T02:05:04-07:00",
+        "image": "/images/source-properties/baecfacca8a733b8b273.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-mansions-2026-11-30-1c062dd78d",
+          "image": "/images/source-properties/baecfacca8a733b8b273.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-mansions-2026-11-25-a083e187bb",
           "image": "/images/source-properties/4ff12edaa15a94e34ff6.jpg",
@@ -1700,23 +1727,23 @@
           "status": "passed"
         }
       ],
-      "artifactId": 15359777422,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46384702162/artifacts/15360540923",
+      "artifactId": 15361906070,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387645502/artifacts/15361876101",
       "fresh": true,
-      "expiresAt": "2026-11-30T09:17:57.630000+00:00",
+      "expiresAt": "2026-11-30T09:38:21.108000+00:00",
       "green": false
     },
     "supervisor": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-11-30T08:53:43.659756+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46385574047",
+      "checkedAt": "2026-11-30T09:08:02.257551+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387652220",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "version": 13,
         "sha256": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
-        "sourceCommit": "26ad5cca97085716d3ee6486472fd53685d3970c",
+        "sourceCommit": "4945a044b3b9921f7f5fef92cae7dc8dfc14b228",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
@@ -1724,28 +1751,27 @@
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46385427347"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188"
       },
       "verified": false,
       "status": "failed",
       "findings": [
         "publisher-item-check-valves-held; intake-continues",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46385427347",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46385427347",
-      "publisherOutcome": "no-eligible-content",
-      "publisherReceiptAgeSeconds": 28.980265,
-      "publisherOperationalStatus": "no-eligible-content",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188",
+      "publisherOutcome": "published-and-verified-with-blockers",
+      "publisherReceiptAgeSeconds": 123.00071,
+      "publisherOperationalStatus": "published-and-verified-with-blockers",
       "queueProgress": {
-        "checkedAt": "2026-11-30T08:53:15.146428+00:00",
+        "checkedAt": "2026-11-30T09:05:59.802632+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "no-eligible-content",
+        "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 107,
+        "feedItemsParsed": 108,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -1799,10 +1825,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 28,
-            "parseRejected": 2,
+            "itemsParsed": 29,
+            "parseRejected": 1,
             "dispositions": {
-              "discovery-original-link-required": 28
+              "discovery-original-link-required": 29
             }
           },
           {
@@ -1810,23 +1836,25 @@
             "itemsParsed": 29,
             "parseRejected": 1,
             "dispositions": {
+              "candidate-admitted": 1,
               "not-individual-property": 4,
               "already-published": 9,
-              "outside-lookback": 16
+              "outside-lookback": 15
             }
           }
         ],
-        "newCandidatesDiscovered": 0,
-        "candidatesConsidered": 14,
-        "inScopeQueueCandidates": 13,
-        "attemptedThisRun": 0,
+        "newCandidatesDiscovered": 1,
+        "candidatesConsidered": 15,
+        "inScopeQueueCandidates": 14,
+        "attemptedThisRun": 1,
         "skippedThisRun": 14,
         "outcomes": {
           "not-individual-property": 1,
-          "quarantined-retry-exhausted": 13
+          "quarantined-retry-exhausted": 13,
+          "stored-awaiting-verification": 1
         },
-        "newFeaturesStored": 0,
-        "verifiedPublicationsThisRun": 0,
+        "newFeaturesStored": 1,
+        "verifiedPublicationsThisRun": 1,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -1866,15 +1894,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-            "sourceId": "robb-property",
-            "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+            "sourceUrl": "https://www.countrylife.co.uk/property/scotland/turrents-balconies-and-a-surprise-extra-storey-at-this-georgian-home-in-berwickshire",
+            "sourceId": "countrylife-property",
+            "title": "This Georgian home in Berwickshire comes with turrets, balconies \u2014 and a surprise storey",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -1899,6 +1927,18 @@
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "HTTP Error 403: Forbidden",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+            "sourceId": "robb-property",
+            "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2000,34 +2040,34 @@
         ]
       },
       "apiAccessReceipt": {
-        "runId": "46385427347",
+        "runId": "46387193188",
         "status": "passed",
-        "checkedAt": "2026-11-30T08:52:46.851863+00:00"
+        "checkedAt": "2026-11-30T09:05:01.825867+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
         "lastVerifiedPublication": {
-          "id": "loveourlistings.com:we-love-waterfront-2026-11-16-3eb0e3820c",
+          "id": "loveourlistings.com:we-love-mansions-2026-11-30-1c062dd78d",
           "site": "loveourlistings.com",
-          "title": "We Love This Listing: A sheltered terrace takes in the Pacific at 15 Del Mar",
-          "publishedAt": "2026-11-29T08:19:41-07:00",
-          "verifiedAt": "2026-11-29T15:21:37.660521+00:00",
-          "url": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-11-16-3eb0e3820c/",
+          "title": "We Love This Listing: Wellfield House and the Storey Beneath the Surface",
+          "publishedAt": "2026-11-30T02:05:04-07:00",
+          "verifiedAt": "2026-11-30T09:07:02.184160+00:00",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-1c062dd78d/",
           "status": "done",
-          "checkedAt": "2026-11-29T15:21:38.728049+00:00"
+          "checkedAt": "2026-11-30T09:07:03.259277+00:00"
         },
-        "ageSeconds": 63243.349145,
-        "inspectionRequired": true,
+        "ageSeconds": 178.898359,
+        "inspectionRequired": false,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
       "deployedSotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
-        "sourceCommit": "9ed429ca3e150bdb9b2185821e228900415a51bc",
+        "sourceCommit": "8c2a141977492933988a1924a8a75cea3397ac63",
         "trigger": "workflow_dispatch"
       },
-      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-25-a083e187bb/",
+      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-1c062dd78d/",
       "matchedPublishedPage": true,
       "actualSourceApiDeploymentPublicationChecks": true,
       "sourceCount": 7,
@@ -2049,9 +2089,9 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 15360177744,
+      "artifactId": 15361108147,
       "fresh": true,
-      "expiresAt": "2026-11-30T09:23:43.659756+00:00",
+      "expiresAt": "2026-11-30T09:38:02.257551+00:00",
       "green": false
     },
     "watchdog": {
@@ -2149,17 +2189,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "8c2a141977492933988a1924a8a75cea3397ac63",
+      "sourceCommit": "4945a044b3b9921f7f5fef92cae7dc8dfc14b228",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-11-30T09:05:59.802632+00:00",
+      "observedAt": "2026-11-30T09:13:32.446345+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46388433005",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46388433005",
       "loadedRevision": 13,
       "loadedHash": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
       "rawTrigger": "workflow_dispatch",
@@ -2181,22 +2221,22 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46388433005"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "99c6164f587545984fda8814504b2ab29f79af25",
+      "sourceCommit": "6a6bec7823150586b08c12c358cb31c04c541d6f",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-11-30T08:47:57.630Z",
+      "observedAt": "2026-11-30T09:08:21.108Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46384702162",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46384702162/artifacts/15359777422",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387645502",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387645502/artifacts/15361906070",
       "loadedRevision": 13,
       "loadedHash": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
       "rawTrigger": "workflow_dispatch",
@@ -2207,28 +2247,28 @@
         "published-archive/we-love-beach-properties-2026-11-24-fa9163f778: native-below1600x900",
         "published-archive/we-love-penthouses-2026-11-18-4317cc04a6: nonstandard1600x900-output"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46384702162/artifacts/15360540923",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46384702162/artifacts/15360540923",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387645502/artifacts/15361876101",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387645502/artifacts/15361876101",
       "pageUrls": [
-        "https://www.loveourlistings.com/",
         "https://www.loveourlistings.com/journal/",
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-25-a083e187bb/"
+        "https://www.loveourlistings.com/",
+        "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-1c062dd78d/"
       ]
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "26ad5cca97085716d3ee6486472fd53685d3970c",
+      "sourceCommit": "4945a044b3b9921f7f5fef92cae7dc8dfc14b228",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-11-30T08:53:43.659756+00:00",
+      "observedAt": "2026-11-30T09:08:02.257551+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46385574047",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46385574047/artifacts/15360177744",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387652220",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387652220/artifacts/15361108147",
       "loadedRevision": 13,
       "loadedHash": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
       "rawTrigger": "workflow_dispatch",
@@ -2237,11 +2277,10 @@
       "fresh": true,
       "findings": [
         "publisher-item-check-valves-held; intake-continues",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46385427347",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
