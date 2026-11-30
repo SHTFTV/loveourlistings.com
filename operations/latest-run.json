@@ -1,20 +1,20 @@
 {
-  "startedAt": "2026-11-30T15:11:06.361792+00:00",
+  "startedAt": "2026-11-30T15:18:33.521675+00:00",
   "sopVersion": 13,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
-    "sourceCommit": "57304700f9fb8bd23dcfbab332c02a2df87c0f78",
+    "sourceCommit": "42fa4e7391b7aa18ed87cd98e235c5e9be31097c",
     "trigger": "workflow_dispatch"
   },
-  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46447242955",
+  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46448742550",
   "sources": [
     {
       "id": "sothebys-property",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:11:06.361792+00:00",
+      "fetchedAt": "2026-11-30T15:18:33.521675+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -30,7 +30,7 @@
       "id": "robb-property",
       "url": "https://robbreport.com/shelter/feed/",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:11:06.361792+00:00",
+      "fetchedAt": "2026-11-30T15:18:33.521675+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -46,21 +46,21 @@
       "id": "mansion-global",
       "url": "https://www.mansionglobal.com/rss/luxury-real-estate-news",
       "status": "error",
-      "fetchedAt": "2026-11-30T15:11:06.361792+00:00",
+      "fetchedAt": "2026-11-30T15:18:33.521675+00:00",
       "error": "HTTP 404"
     },
     {
       "id": "christies-property",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "status": "error",
-      "fetchedAt": "2026-11-30T15:11:06.361792+00:00",
+      "fetchedAt": "2026-11-30T15:18:33.521675+00:00",
       "error": "DTD/entity declarations rejected"
     },
     {
       "id": "google-luxury",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:11:06.361792+00:00",
+      "fetchedAt": "2026-11-30T15:18:33.521675+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": true,
@@ -74,21 +74,30 @@
       "id": "google-waterfront",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:11:06.361792+00:00",
-      "items": 17,
-      "parseRejected": 0,
+      "fetchedAt": "2026-11-30T15:18:33.521675+00:00",
+      "items": 28,
+      "parseRejected": 2,
       "discoveryOnly": true,
       "dispositions": {
-        "discovery-original-link-required": 17
+        "discovery-original-link-required": 28
       },
-      "errors": [],
+      "errors": [
+        {
+          "title": "Waterfront Key - 99.co",
+          "reason": "Missing substantive source summary"
+        },
+        {
+          "title": "Waterfront Waves - 99.co",
+          "reason": "Missing substantive source summary"
+        }
+      ],
       "finalUrl": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     {
       "id": "countrylife-property",
       "url": "https://www.countrylife.co.uk/feeds/tag/property",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:11:06.361792+00:00",
+      "fetchedAt": "2026-11-30T15:18:33.521675+00:00",
       "items": 29,
       "parseRejected": 1,
       "discoveryOnly": false,
@@ -108,50 +117,32 @@
   ],
   "articles": [
     {
-      "slug": "we-love-beach-properties-2026-11-23-6af9432ec4",
-      "title": "We Love This Listing: A seat by the fire at 45 Seaview Drive",
-      "collection": "beach-properties",
-      "url": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-11-23-6af9432ec4/",
-      "publishedAt": "2026-11-30T08:11:06-07:00",
-      "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
-      "propertyId": "45-seaview-drive-montecito-shores"
-    },
-    {
-      "slug": "we-love-mansions-2026-11-29-e88964c099",
-      "title": "We Love This Listing: Milton and Shirley Glaser\u2019s Chelsea loft makes room for the dishes",
-      "collection": "mansions",
-      "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-29-e88964c099/",
-      "publishedAt": "2026-11-30T08:11:06-07:00",
-      "sourceUrl": "https://www.realtor.com/news/unique-homes/milton-glaser-i-love-ny-chelsea-loft-for-sale/",
+      "slug": "we-love-waterfront-2026-11-30-01d5762463",
+      "title": "We Love This Listing: Two rows of windows mark the approach to 200 Via Palma",
+      "collection": "waterfront",
+      "url": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-11-30-01d5762463/",
+      "publishedAt": "2026-11-30T08:18:33-07:00",
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/waterfront-mansion-palm-beach-estate-section-for-sale-1238858516",
       "propertyId": null
     },
     {
-      "slug": "we-love-mansions-2026-11-25-210f2df099",
-      "title": "We Love This Listing: The back deck at 2143 Ridgemont Drive has room for a second kitchen",
+      "slug": "we-love-mansions-2026-11-19-970ec155ac",
+      "title": "We Love This Listing: The roof at 725 Middle River Drive has room for company",
       "collection": "mansions",
-      "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-25-210f2df099/",
-      "publishedAt": "2026-11-30T08:11:06-07:00",
-      "sourceUrl": "https://www.realtor.com/news/celebrity-real-estate/los-angeles-home-rented-by-kid-harpoon-harry-styles-music-for-sale/",
+      "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-19-970ec155ac/",
+      "publishedAt": "2026-11-30T08:18:33-07:00",
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/fort-lauderdale-39-million-waterfront-mansion-1238846643",
       "propertyId": null
-    },
-    {
-      "slug": "we-love-mansions-2026-11-23-de8d2d8efb",
-      "title": "We Love This Listing: The lawn meets a long shaded terrace at Tiburon Bay Lane",
-      "collection": "mansions",
-      "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-23-de8d2d8efb/",
-      "publishedAt": "2026-11-30T08:11:06-07:00",
-      "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
-      "propertyId": "184-tiburon-bay-lane-montecito"
     }
   ],
-  "duplicates": 116,
-  "quarantined": 1,
+  "duplicates": 131,
+  "quarantined": 3,
   "discovered": 0,
-  "productionVerified": true,
+  "productionVerified": false,
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46446212395",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46447706065",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -469,6 +460,15 @@
       "nextAttemptAt": null
     },
     {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
+    },
+    {
       "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
       "propertyId": null,
       "collection": "penthouses",
@@ -483,24 +483,6 @@
       "collection": "waterfront",
       "title": "Inside a Singular Waterfront Villa in Palm Beach",
       "reason": "HTTP Error 403: Forbidden",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/waterfront-mansion-palm-beach-estate-section-for-sale-1238858516",
-      "propertyId": null,
-      "collection": "waterfront",
-      "title": "This $100 Million Palm Beach Mansion Brings Regency Style to the Waterfront",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-11-30T20:01:26.743500+00:00"
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
     },
@@ -528,15 +510,6 @@
       "collection": "mansions",
       "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/fort-lauderdale-39-million-waterfront-mansion-1238846643",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "You Can Park Your 100-Foot Yacht Behind This $39 Million Fort Lauderdale Mansion",
-      "reason": "HTTP Error 403: Forbidden",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
     },
@@ -577,8 +550,8 @@
       "nextAttemptAt": null
     }
   ],
-  "reviewedCandidateIntake": 62,
-  "newCandidatesDiscovered": 4,
+  "reviewedCandidateIntake": 63,
+  "newCandidatesDiscovered": 0,
   "candidateChecks": [
     {
       "sourceUrl": "https://robbreport.com/shelter/art-collectibles/renaissance-church-facade-spain-reward-1238834153",
@@ -593,18 +566,6 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
-      "sourceId": "reviewed-ekaestates",
-      "title": "A seat by the fire at 45 Seaview Drive",
-      "collection": "beach-properties",
-      "outcome": "stored-awaiting-verification",
-      "failedAttempts": 0,
-      "checks": 1,
-      "nextAttemptAt": null,
-      "reason": "New feature awaits actual deployment and live verification",
-      "duplicateOfArticleSlug": null
-    },
-    {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
       "sourceId": "robb-property",
       "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
@@ -614,18 +575,6 @@
       "checks": 5,
       "nextAttemptAt": null,
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "duplicateOfArticleSlug": null
-    },
-    {
-      "sourceUrl": "https://www.realtor.com/news/unique-homes/milton-glaser-i-love-ny-chelsea-loft-for-sale/",
-      "sourceId": "reviewed-realtor-property",
-      "title": "Milton and Shirley Glaser\u2019s Chelsea loft makes room for the dishes",
-      "collection": "mansions",
-      "outcome": "stored-awaiting-verification",
-      "failedAttempts": 0,
-      "checks": 1,
-      "nextAttemptAt": null,
-      "reason": "New feature awaits actual deployment and live verification",
       "duplicateOfArticleSlug": null
     },
     {
@@ -653,15 +602,15 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://www.realtor.com/news/celebrity-real-estate/los-angeles-home-rented-by-kid-harpoon-harry-styles-music-for-sale/",
-      "sourceId": "reviewed-realtor-property",
-      "title": "The back deck at 2143 Ridgemont Drive has room for a second kitchen",
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+      "sourceId": "robb-property",
+      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
       "collection": "mansions",
-      "outcome": "stored-awaiting-verification",
-      "failedAttempts": 0,
-      "checks": 1,
+      "outcome": "quarantined-retry-exhausted",
+      "failedAttempts": 5,
+      "checks": 5,
       "nextAttemptAt": null,
-      "reason": "New feature awaits actual deployment and live verification",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "duplicateOfArticleSlug": null
     },
     {
@@ -689,42 +638,6 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
-      "sourceId": "reviewed-ekaestates",
-      "title": "The lawn meets a long shaded terrace at Tiburon Bay Lane",
-      "collection": "mansions",
-      "outcome": "stored-awaiting-verification",
-      "failedAttempts": 0,
-      "checks": 1,
-      "nextAttemptAt": null,
-      "reason": "New feature awaits actual deployment and live verification",
-      "duplicateOfArticleSlug": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/waterfront-mansion-palm-beach-estate-section-for-sale-1238858516",
-      "sourceId": "robb-property",
-      "title": "This $100 Million Palm Beach Mansion Brings Regency Style to the Waterfront",
-      "collection": "waterfront",
-      "outcome": "retry-cooldown",
-      "failedAttempts": 1,
-      "checks": 1,
-      "nextAttemptAt": "2026-11-30T20:01:26.743500+00:00",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "duplicateOfArticleSlug": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-      "sourceId": "robb-property",
-      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
-      "collection": "mansions",
-      "outcome": "quarantined-retry-exhausted",
-      "failedAttempts": 5,
-      "checks": 5,
-      "nextAttemptAt": null,
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "duplicateOfArticleSlug": null
-    },
-    {
       "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
       "sourceId": "sothebys-property",
       "title": "Inside a Hidden Hills Hideaway",
@@ -734,6 +647,18 @@
       "checks": 5,
       "nextAttemptAt": null,
       "reason": "HTTP Error 403: Forbidden",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/waterfront-mansion-palm-beach-estate-section-for-sale-1238858516",
+      "sourceId": "robb-property",
+      "title": "This $100 Million Palm Beach Mansion Brings Regency Style to the Waterfront",
+      "collection": "waterfront",
+      "outcome": "stored-awaiting-verification",
+      "failedAttempts": 1,
+      "checks": 2,
+      "nextAttemptAt": null,
+      "reason": "New feature awaits actual deployment and live verification",
       "duplicateOfArticleSlug": null
     },
     {
@@ -765,11 +690,11 @@
       "sourceId": "robb-property",
       "title": "You Can Park Your 100-Foot Yacht Behind This $39 Million Fort Lauderdale Mansion",
       "collection": "mansions",
-      "outcome": "quarantined-retry-exhausted",
+      "outcome": "stored-awaiting-verification",
       "failedAttempts": 6,
-      "checks": 6,
+      "checks": 7,
       "nextAttemptAt": null,
-      "reason": "HTTP Error 403: Forbidden",
+      "reason": "New feature awaits actual deployment and live verification",
       "duplicateOfArticleSlug": null
     },
     {
@@ -825,13 +750,13 @@
     {
       "name": "waterfront",
       "eligible": 3,
-      "newFeatures": 0,
-      "status": "blocked-eligible-property"
+      "newFeatures": 1,
+      "status": "built-for-publication"
     },
     {
       "name": "mansions",
-      "eligible": 12,
-      "newFeatures": 3,
+      "eligible": 9,
+      "newFeatures": 1,
       "status": "built-for-publication"
     },
     {
@@ -854,20 +779,20 @@
     },
     {
       "name": "beach-properties",
-      "eligible": 1,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 0,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     }
   ],
-  "status": "published-and-verified-with-blockers",
-  "finishedAt": "2026-11-30T15:11:29.353764+00:00",
+  "status": "built-for-publication",
+  "finishedAt": "2026-11-30T15:18:54.062014+00:00",
   "queueProgress": {
-    "checkedAt": "2026-11-30T15:11:29.353764+00:00",
+    "checkedAt": "2026-11-30T15:18:54.062014+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 96,
+    "feedItemsParsed": 107,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -921,10 +846,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 17,
-        "parseRejected": 0,
+        "itemsParsed": 28,
+        "parseRejected": 2,
         "dispositions": {
-          "discovery-original-link-required": 17
+          "discovery-original-link-required": 28
         }
       },
       {
@@ -938,19 +863,19 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 4,
-    "candidatesConsidered": 20,
-    "inScopeQueueCandidates": 19,
-    "attemptedThisRun": 4,
-    "skippedThisRun": 16,
+    "newCandidatesDiscovered": 0,
+    "candidatesConsidered": 16,
+    "inScopeQueueCandidates": 15,
+    "attemptedThisRun": 2,
+    "skippedThisRun": 14,
     "outcomes": {
       "not-individual-property": 1,
-      "stored-awaiting-verification": 4,
-      "quarantined-retry-exhausted": 13,
-      "retry-cooldown": 2
+      "quarantined-retry-exhausted": 12,
+      "retry-cooldown": 1,
+      "stored-awaiting-verification": 2
     },
-    "newFeaturesStored": 4,
-    "verifiedPublicationsThisRun": 4,
+    "newFeaturesStored": 2,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -966,18 +891,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
-        "sourceId": "reviewed-ekaestates",
-        "title": "A seat by the fire at 45 Seaview Drive",
-        "collection": "beach-properties",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
         "sourceId": "robb-property",
         "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
@@ -987,18 +900,6 @@
         "checks": 5,
         "nextAttemptAt": null,
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://www.realtor.com/news/unique-homes/milton-glaser-i-love-ny-chelsea-loft-for-sale/",
-        "sourceId": "reviewed-realtor-property",
-        "title": "Milton and Shirley Glaser\u2019s Chelsea loft makes room for the dishes",
-        "collection": "mansions",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1026,15 +927,15 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.realtor.com/news/celebrity-real-estate/los-angeles-home-rented-by-kid-harpoon-harry-styles-music-for-sale/",
-        "sourceId": "reviewed-realtor-property",
-        "title": "The back deck at 2143 Ridgemont Drive has room for a second kitchen",
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+        "sourceId": "robb-property",
+        "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
         "collection": "mansions",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
         "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1062,42 +963,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
-        "sourceId": "reviewed-ekaestates",
-        "title": "The lawn meets a long shaded terrace at Tiburon Bay Lane",
-        "collection": "mansions",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/waterfront-mansion-palm-beach-estate-section-for-sale-1238858516",
-        "sourceId": "robb-property",
-        "title": "This $100 Million Palm Beach Mansion Brings Regency Style to the Waterfront",
-        "collection": "waterfront",
-        "outcome": "retry-cooldown",
-        "failedAttempts": 1,
-        "checks": 1,
-        "nextAttemptAt": "2026-11-30T20:01:26.743500+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-        "sourceId": "robb-property",
-        "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
-        "collection": "mansions",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
         "sourceId": "sothebys-property",
         "title": "Inside a Hidden Hills Hideaway",
@@ -1107,6 +972,18 @@
         "checks": 5,
         "nextAttemptAt": null,
         "reason": "HTTP Error 403: Forbidden",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/waterfront-mansion-palm-beach-estate-section-for-sale-1238858516",
+        "sourceId": "robb-property",
+        "title": "This $100 Million Palm Beach Mansion Brings Regency Style to the Waterfront",
+        "collection": "waterfront",
+        "outcome": "stored-awaiting-verification",
+        "failedAttempts": 1,
+        "checks": 2,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1138,11 +1015,11 @@
         "sourceId": "robb-property",
         "title": "You Can Park Your 100-Foot Yacht Behind This $39 Million Fort Lauderdale Mansion",
         "collection": "mansions",
-        "outcome": "quarantined-retry-exhausted",
+        "outcome": "stored-awaiting-verification",
         "failedAttempts": 6,
-        "checks": 6,
+        "checks": 7,
         "nextAttemptAt": null,
-        "reason": "HTTP Error 403: Forbidden",
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1194,6 +1071,5 @@
         "duplicateOfArticleSlug": null
       }
     ]
-  },
-  "verifiedAt": "2026-11-30T15:12:22.410278+00:00"
+  }
 }
