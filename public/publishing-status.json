@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:07:03.257466+00:00",
+  "updatedAt": "2026-11-30T09:13:32.987502+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,13 +7,13 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
-    "sourceCommit": "8c2a141977492933988a1924a8a75cea3397ac63",
+    "sourceCommit": "4945a044b3b9921f7f5fef92cae7dc8dfc14b228",
     "trigger": "workflow_dispatch"
   },
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46386419668",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387636043",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -331,20 +331,20 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
-      "propertyId": null,
-      "collection": "waterfront",
-      "title": "Inside a Singular Waterfront Villa in Palm Beach",
-      "reason": "HTTP Error 403: Forbidden",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
-    },
-    {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
       "propertyId": null,
       "collection": "mansions",
       "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+      "propertyId": null,
+      "collection": "waterfront",
+      "title": "Inside a Singular Waterfront Villa in Palm Beach",
+      "reason": "HTTP Error 403: Forbidden",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
     },
@@ -429,12 +429,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-11-30T09:05:59.802632+00:00",
+    "checkedAt": "2026-11-30T09:13:32.446345+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 108,
+    "feedItemsParsed": 96,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -488,10 +488,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 29,
-        "parseRejected": 1,
+        "itemsParsed": 17,
+        "parseRejected": 0,
         "dispositions": {
-          "discovery-original-link-required": 29
+          "discovery-original-link-required": 17
         }
       },
       {
@@ -499,25 +499,23 @@
         "itemsParsed": 29,
         "parseRejected": 1,
         "dispositions": {
-          "candidate-admitted": 1,
+          "already-published": 10,
           "not-individual-property": 4,
-          "already-published": 9,
           "outside-lookback": 15
         }
       }
     ],
-    "newCandidatesDiscovered": 1,
-    "candidatesConsidered": 15,
-    "inScopeQueueCandidates": 14,
-    "attemptedThisRun": 1,
+    "newCandidatesDiscovered": 0,
+    "candidatesConsidered": 14,
+    "inScopeQueueCandidates": 13,
+    "attemptedThisRun": 0,
     "skippedThisRun": 14,
     "outcomes": {
       "not-individual-property": 1,
-      "quarantined-retry-exhausted": 13,
-      "stored-awaiting-verification": 1
+      "quarantined-retry-exhausted": 13
     },
-    "newFeaturesStored": 1,
-    "verifiedPublicationsThisRun": 1,
+    "newFeaturesStored": 0,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -557,22 +555,22 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.countrylife.co.uk/property/scotland/turrents-balconies-and-a-surprise-extra-storey-at-this-georgian-home-in-berwickshire",
-        "sourceId": "countrylife-property",
-        "title": "This Georgian home in Berwickshire comes with turrets, balconies \u2014 and a surprise storey",
-        "collection": "mansions",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
         "sourceId": "robb-property",
         "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
         "collection": "acreage",
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+        "sourceId": "robb-property",
+        "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+        "collection": "mansions",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
         "checks": 5,
@@ -590,18 +588,6 @@
         "checks": 5,
         "nextAttemptAt": null,
         "reason": "HTTP Error 403: Forbidden",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-        "sourceId": "robb-property",
-        "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
-        "collection": "mansions",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
       {
@@ -702,49 +688,49 @@
       }
     ]
   },
-  "lastRunAt": "2026-11-30T09:05:04.930346+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-11-30T09:13:18.653187+00:00",
+  "status": "no-eligible-content",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
+      "fetchedAt": "2026-11-30T09:13:18.653187+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
+      "fetchedAt": "2026-11-30T09:13:18.653187+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
+      "fetchedAt": "2026-11-30T09:13:18.653187+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
+      "fetchedAt": "2026-11-30T09:13:18.653187+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
+      "fetchedAt": "2026-11-30T09:13:18.653187+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
-      "items": 29
+      "fetchedAt": "2026-11-30T09:13:18.653187+00:00",
+      "items": 17
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
+      "fetchedAt": "2026-11-30T09:13:18.653187+00:00",
       "items": 29
     }
   ],
@@ -757,9 +743,9 @@
     },
     {
       "name": "mansions",
-      "eligible": 10,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 9,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "penthouses",
@@ -787,8 +773,8 @@
     }
   ],
   "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 127,
-  "quarantinedItems": 2,
+  "duplicatesFiltered": 116,
+  "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-mansions-2026-11-30-1c062dd78d",
