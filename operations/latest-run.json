@@ -1,20 +1,20 @@
 {
-  "startedAt": "2026-11-30T08:58:55.338917+00:00",
+  "startedAt": "2026-11-30T09:05:04.930346+00:00",
   "sopVersion": 13,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
-    "sourceCommit": "26ad5cca97085716d3ee6486472fd53685d3970c",
+    "sourceCommit": "8c2a141977492933988a1924a8a75cea3397ac63",
     "trigger": "workflow_dispatch"
   },
-  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46386291567",
+  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46387193188",
   "sources": [
     {
       "id": "sothebys-property",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "status": "ok",
-      "fetchedAt": "2026-11-30T08:58:55.338917+00:00",
+      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -30,7 +30,7 @@
       "id": "robb-property",
       "url": "https://robbreport.com/shelter/feed/",
       "status": "ok",
-      "fetchedAt": "2026-11-30T08:58:55.338917+00:00",
+      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -46,21 +46,21 @@
       "id": "mansion-global",
       "url": "https://www.mansionglobal.com/rss/luxury-real-estate-news",
       "status": "error",
-      "fetchedAt": "2026-11-30T08:58:55.338917+00:00",
+      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
       "error": "HTTP 404"
     },
     {
       "id": "christies-property",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "status": "error",
-      "fetchedAt": "2026-11-30T08:58:55.338917+00:00",
+      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
       "error": "DTD/entity declarations rejected"
     },
     {
       "id": "google-luxury",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-11-30T08:58:55.338917+00:00",
+      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": true,
@@ -74,28 +74,34 @@
       "id": "google-waterfront",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-11-30T08:58:55.338917+00:00",
-      "items": 17,
-      "parseRejected": 0,
+      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
+      "items": 29,
+      "parseRejected": 1,
       "discoveryOnly": true,
       "dispositions": {
-        "discovery-original-link-required": 17
+        "discovery-original-link-required": 29
       },
-      "errors": [],
+      "errors": [
+        {
+          "title": "Waterfront Key - 99.co",
+          "reason": "Missing substantive source summary"
+        }
+      ],
       "finalUrl": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     {
       "id": "countrylife-property",
       "url": "https://www.countrylife.co.uk/feeds/tag/property",
       "status": "ok",
-      "fetchedAt": "2026-11-30T08:58:55.338917+00:00",
+      "fetchedAt": "2026-11-30T09:05:04.930346+00:00",
       "items": 29,
       "parseRejected": 1,
       "discoveryOnly": false,
       "dispositions": {
+        "candidate-admitted": 1,
         "not-individual-property": 4,
         "already-published": 9,
-        "outside-lookback": 16
+        "outside-lookback": 15
       },
       "errors": [
         {
@@ -106,15 +112,25 @@
       "finalUrl": "https://www.countrylife.co.uk/feeds/tag/property"
     }
   ],
-  "articles": [],
-  "duplicates": 115,
-  "quarantined": 1,
+  "articles": [
+    {
+      "slug": "we-love-mansions-2026-11-30-1c062dd78d",
+      "title": "We Love This Listing: Wellfield House and the Storey Beneath the Surface",
+      "collection": "mansions",
+      "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-1c062dd78d/",
+      "publishedAt": "2026-11-30T02:05:04-07:00",
+      "sourceUrl": "https://www.countrylife.co.uk/property/scotland/turrents-balconies-and-a-surprise-extra-storey-at-this-georgian-home-in-berwickshire",
+      "propertyId": null
+    }
+  ],
+  "duplicates": 127,
+  "quarantined": 2,
   "discovered": 0,
   "productionVerified": false,
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46385558092",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46386419668",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -423,15 +439,6 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
-    },
-    {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
       "propertyId": null,
       "collection": "acreage",
@@ -446,6 +453,15 @@
       "collection": "waterfront",
       "title": "Inside a Singular Waterfront Villa in Palm Beach",
       "reason": "HTTP Error 403: Forbidden",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
     },
@@ -523,7 +539,7 @@
     }
   ],
   "reviewedCandidateIntake": 58,
-  "newCandidatesDiscovered": 0,
+  "newCandidatesDiscovered": 1,
   "candidateChecks": [
     {
       "sourceUrl": "https://robbreport.com/shelter/art-collectibles/renaissance-church-facade-spain-reward-1238834153",
@@ -562,15 +578,15 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-      "sourceId": "robb-property",
-      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+      "sourceUrl": "https://www.countrylife.co.uk/property/scotland/turrents-balconies-and-a-surprise-extra-storey-at-this-georgian-home-in-berwickshire",
+      "sourceId": "countrylife-property",
+      "title": "This Georgian home in Berwickshire comes with turrets, balconies \u2014 and a surprise storey",
       "collection": "mansions",
-      "outcome": "quarantined-retry-exhausted",
-      "failedAttempts": 5,
-      "checks": 5,
+      "outcome": "stored-awaiting-verification",
+      "failedAttempts": 0,
+      "checks": 1,
       "nextAttemptAt": null,
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "reason": "New feature awaits actual deployment and live verification",
       "duplicateOfArticleSlug": null
     },
     {
@@ -595,6 +611,18 @@
       "checks": 5,
       "nextAttemptAt": null,
       "reason": "HTTP Error 403: Forbidden",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+      "sourceId": "robb-property",
+      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+      "collection": "mansions",
+      "outcome": "quarantined-retry-exhausted",
+      "failedAttempts": 5,
+      "checks": 5,
+      "nextAttemptAt": null,
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "duplicateOfArticleSlug": null
     },
     {
@@ -703,9 +731,9 @@
     },
     {
       "name": "mansions",
-      "eligible": 9,
-      "newFeatures": 0,
-      "status": "blocked-eligible-property"
+      "eligible": 10,
+      "newFeatures": 1,
+      "status": "built-for-publication"
     },
     {
       "name": "penthouses",
@@ -732,15 +760,15 @@
       "status": "blocked-eligible-property"
     }
   ],
-  "status": "no-eligible-content",
-  "finishedAt": "2026-11-30T08:59:22.761498+00:00",
+  "status": "built-for-publication",
+  "finishedAt": "2026-11-30T09:05:59.802632+00:00",
   "queueProgress": {
-    "checkedAt": "2026-11-30T08:59:22.761498+00:00",
+    "checkedAt": "2026-11-30T09:05:59.802632+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "no-eligible-content",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 96,
+    "feedItemsParsed": 108,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -794,10 +822,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 17,
-        "parseRejected": 0,
+        "itemsParsed": 29,
+        "parseRejected": 1,
         "dispositions": {
-          "discovery-original-link-required": 17
+          "discovery-original-link-required": 29
         }
       },
       {
@@ -805,22 +833,24 @@
         "itemsParsed": 29,
         "parseRejected": 1,
         "dispositions": {
+          "candidate-admitted": 1,
           "not-individual-property": 4,
           "already-published": 9,
-          "outside-lookback": 16
+          "outside-lookback": 15
         }
       }
     ],
-    "newCandidatesDiscovered": 0,
-    "candidatesConsidered": 14,
-    "inScopeQueueCandidates": 13,
-    "attemptedThisRun": 0,
+    "newCandidatesDiscovered": 1,
+    "candidatesConsidered": 15,
+    "inScopeQueueCandidates": 14,
+    "attemptedThisRun": 1,
     "skippedThisRun": 14,
     "outcomes": {
       "not-individual-property": 1,
-      "quarantined-retry-exhausted": 13
+      "quarantined-retry-exhausted": 13,
+      "stored-awaiting-verification": 1
     },
-    "newFeaturesStored": 0,
+    "newFeaturesStored": 1,
     "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
@@ -861,15 +891,15 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-        "sourceId": "robb-property",
-        "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+        "sourceUrl": "https://www.countrylife.co.uk/property/scotland/turrents-balconies-and-a-surprise-extra-storey-at-this-georgian-home-in-berwickshire",
+        "sourceId": "countrylife-property",
+        "title": "This Georgian home in Berwickshire comes with turrets, balconies \u2014 and a surprise storey",
         "collection": "mansions",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
+        "outcome": "stored-awaiting-verification",
+        "failedAttempts": 0,
+        "checks": 1,
         "nextAttemptAt": null,
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -894,6 +924,18 @@
         "checks": 5,
         "nextAttemptAt": null,
         "reason": "HTTP Error 403: Forbidden",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+        "sourceId": "robb-property",
+        "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+        "collection": "mansions",
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
       {
