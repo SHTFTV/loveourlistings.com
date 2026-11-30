@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:10:13.313898+00:00",
+  "updatedAt": "2026-11-30T18:16:29.096767+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,13 +7,13 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "b47fb8891998c6882edca349f61f66807d5c88a9d0357f89c5fb7033ab5b7b01",
-    "sourceCommit": "fb7d3f43859bb20a10f4c11483fba07d1703b1fa",
+    "sourceCommit": "14f22cd95a49925a72b497308b01798c18ea9010",
     "trigger": "workflow_dispatch"
   },
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46480230201",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46481338687",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -313,15 +313,6 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
-      "propertyId": null,
-      "collection": "penthouses",
-      "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
-    },
-    {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/glenborrodale-castle-scotland-for-sale-1238849485",
       "propertyId": null,
       "collection": "waterfront",
@@ -340,11 +331,13 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
-      "title": "This Luxe Penthouse on the Persian Gulf Comes With a Matching 65-Foot Yacht",
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
       "propertyId": null,
       "collection": "penthouses",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
+      "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
     },
     {
       "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
@@ -363,6 +356,15 @@
       "reason": "HTTP Error 403: Forbidden",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+      "propertyId": null,
+      "collection": "penthouses",
+      "title": "This Luxe Penthouse on the Persian Gulf Comes With a Matching 65-Foot Yacht",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "retry-cooldown",
+      "nextAttemptAt": "2026-12-01T00:09:47.539967+00:00"
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/juilliard-carriage-house-new-york-manhattan-1238844109",
@@ -427,12 +429,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-11-30T18:10:13.224799+00:00",
+    "checkedAt": "2026-11-30T18:16:28.994380+00:00",
     "runtimeState": "running",
     "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 107,
+    "feedItemsParsed": 97,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -486,10 +488,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 28,
-        "parseRejected": 2,
+        "itemsParsed": 18,
+        "parseRejected": 0,
         "dispositions": {
-          "discovery-original-link-required": 28
+          "discovery-original-link-required": 18
         }
       },
       {
@@ -506,12 +508,12 @@
     "newCandidatesDiscovered": 0,
     "candidatesConsidered": 14,
     "inScopeQueueCandidates": 13,
-    "attemptedThisRun": 1,
-    "skippedThisRun": 13,
+    "attemptedThisRun": 0,
+    "skippedThisRun": 14,
     "outcomes": {
       "not-individual-property": 1,
       "quarantined-retry-exhausted": 12,
-      "attempt-failed": 1
+      "retry-cooldown": 1
     },
     "newFeaturesStored": 0,
     "verifiedPublicationsThisRun": 0,
@@ -534,18 +536,6 @@
         "sourceId": "robb-property",
         "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
         "collection": "acreage",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
-        "sourceId": "robb-property",
-        "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
-        "collection": "penthouses",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
         "checks": 5,
@@ -578,14 +568,14 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
         "sourceId": "robb-property",
-        "title": "This Luxe Penthouse on the Persian Gulf Comes With a Matching 65-Foot Yacht",
+        "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
         "collection": "penthouses",
-        "outcome": "attempt-failed",
-        "failedAttempts": 2,
-        "checks": 2,
-        "nextAttemptAt": "2026-12-01T00:09:47.539967+00:00",
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
@@ -611,6 +601,18 @@
         "checks": 5,
         "nextAttemptAt": null,
         "reason": "HTTP Error 403: Forbidden",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+        "sourceId": "robb-property",
+        "title": "This Luxe Penthouse on the Persian Gulf Comes With a Matching 65-Foot Yacht",
+        "collection": "penthouses",
+        "outcome": "retry-cooldown",
+        "failedAttempts": 2,
+        "checks": 2,
+        "nextAttemptAt": "2026-12-01T00:09:47.539967+00:00",
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
       {
@@ -687,49 +689,49 @@
       }
     ]
   },
-  "lastRunAt": "2026-11-30T18:09:47.539967+00:00",
+  "lastRunAt": "2026-11-30T18:15:57.294166+00:00",
   "status": "no-eligible-content",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-11-30T18:09:47.539967+00:00",
+      "fetchedAt": "2026-11-30T18:15:57.294166+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-11-30T18:09:47.539967+00:00",
+      "fetchedAt": "2026-11-30T18:15:57.294166+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-11-30T18:09:47.539967+00:00",
+      "fetchedAt": "2026-11-30T18:15:57.294166+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-11-30T18:09:47.539967+00:00",
+      "fetchedAt": "2026-11-30T18:15:57.294166+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-11-30T18:09:47.539967+00:00",
+      "fetchedAt": "2026-11-30T18:15:57.294166+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-11-30T18:09:47.539967+00:00",
-      "items": 28
+      "fetchedAt": "2026-11-30T18:15:57.294166+00:00",
+      "items": 18
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-11-30T18:09:47.539967+00:00",
+      "fetchedAt": "2026-11-30T18:15:57.294166+00:00",
       "items": 29
     }
   ],
@@ -772,8 +774,8 @@
     }
   ],
   "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 134,
-  "quarantinedItems": 4,
+  "duplicatesFiltered": 124,
+  "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-waterfront-2026-11-30-01d5762463",
