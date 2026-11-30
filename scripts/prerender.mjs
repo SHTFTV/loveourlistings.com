@@ -7,6 +7,7 @@ const template=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 const articles=JSON.parse(fs.readFileSync(path.join(root,'src/data/articleIndex.json'),'utf8'));
 const origin='https://www.loveourlistings.com';
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const magazineStories=articles.filter(a=>a.image&&a.imageCredit).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt));
 const graph={'@context':'https://schema.org','@graph':[{'@type':'Organization','@id':origin+'/#organization',name:'Love Our Listings',url:origin+'/',logo:origin+'/images/love-logo-clean-v6.webp',description:'Independent luxury property and lifestyle editorial'},{'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'Love Our Listings',alternateName:'LoveOurListings',publisher:{'@id':origin+'/#organization'}}]};
 const ld=x=>'<script type="application/ld+json">'+JSON.stringify(x).replaceAll('<','\\u003c')+'</script>';
 function setMeta(html,key,value,attr='name'){
@@ -35,6 +36,15 @@ for(const a of articles){
  // Repair literal escaped punctuation in visible legacy HTML without altering datePublished.
  html=html.replace(/\\u([0-9a-f]{4})/gi,(m,h)=>{const n=parseInt(h,16);return n>=0x80?String.fromCharCode(n):m});
  const breadcrumb={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Love Our Listings',item:origin+'/'},{'@type':'ListItem',position:2,name:a.collection==='seller-guides'?'The magazine':a.collection.replaceAll('-',' '),item:a.collection==='seller-guides'?origin+'/#journal':origin+'/collections/'+a.collection},{'@type':'ListItem',position:3,name:a.title,item:origin+a.canonicalPath}]};
+ const collection=propertyCollections.find(p=>p.slug===a.collection);
+ const archive=collection?'/collections/'+collection.slug+'#archive':'/journal/';
+ const next=magazineStories.filter(story=>story.slug!==a.slug&&(!collection||story.collections.includes(collection.slug))).slice(0,3);
+ if(next.length){
+  const cards=next.map(story=>'<li><a href="'+escape(story.canonicalPath)+'"><img src="'+escape(story.image)+'" alt="" width="'+story.imageWidth+'" height="'+story.imageHeight+'" loading="lazy"><span>'+escape(story.title.replace(/^We Love This Listing:\s*/i,''))+'</span></a><time datetime="'+escape(story.publishedAt)+'">'+escape(story.dateLabel)+'</time><small><a href="'+escape(story.imageSourceUrl||story.canonicalPath)+'">'+escape(story.imageCredit)+'</a></small></li>').join('');
+  const heading=collection?'More from '+collection.title:'From the journal';
+  const related='<section class="lol-journal-related" aria-labelledby="related-stories-heading"><header><h2 id="related-stories-heading">'+escape(heading)+'</h2><a href="'+archive+'">Browse the archive ↗</a></header><ul>'+cards+'</ul></section>';
+  html=html.replace('</main>',related+'</main>');
+ }
  html=html.replace('</head>',ld(graph)+ld(breadcrumb)+'</head>');fs.writeFileSync(file,html);
 }
 let sitemap=fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8').replaceAll('https://loveourlistings.com','https://www.loveourlistings.com');

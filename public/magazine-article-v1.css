@@ -22,3 +22,79 @@
 
 /* Keep disclosed editorial artwork fully visible at its native 16:9 ratio. */
 .lol-journal-article figure:has(>.lol-note)>img{max-height:none;object-fit:contain}
+
+.lol-journal-article > header {
+  padding-bottom: clamp(1.25rem, 3vw, 2rem);
+  border-bottom: 1px solid #cfc6b5;
+}
+.lol-journal-article > figure > img { display: block; }
+.lol-journal-article > figure > figcaption {
+  font-size: .75rem;
+  color: #514b40;
+}
+.lol-journal-related {
+  max-width: 76rem;
+  margin: clamp(2rem, 6vw, 6rem) auto;
+  padding: 0 clamp(1.25rem, 5vw, 3rem);
+}
+.lol-journal-related header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  border-top: 2px solid #242d26;
+  padding: 1rem 0;
+}
+.lol-journal-related h2 {
+  margin: 0;
+  color: #242d26;
+  font: 400 clamp(1.85rem, 4vw, 3rem)/1.05 Georgia, serif;
+}
+.lol-journal-related header a {
+  color: #803a31;
+  font: 700 .8rem/1.45 Arial, sans-serif;
+  text-underline-offset: 4px;
+}
+.lol-journal-related ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.85rem, 3vw, 1.6rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lol-journal-related li {
+  display: grid;
+  gap: .5rem;
+  align-content: start;
+}
+.lol-journal-related li > a {
+  color: #242d26;
+  text-decoration: none;
+  font: 400 clamp(1.18rem, 2vw, 1.65rem)/1.2 Georgia, serif;
+}
+.lol-journal-related li > a:hover span,
+.lol-journal-related li > a:focus-visible span { text-decoration: underline; }
+.lol-journal-related li img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.lol-journal-related li span { display: block; margin-top: .55rem; }
+.lol-journal-related li time,
+.lol-journal-related li small { color: #514b40; font: .73rem/1.35 Arial, sans-serif; }
+.lol-journal-related li small a { color: inherit; }
+@media (max-width: 42rem) {
+  .lol-journal-related ul { grid-template-columns: 1fr; }
+  .lol-journal-related li + li { border-top: 1px solid #cfc6b5; padding-top: .85rem; }
+  .lol-journal-related li > a {
+    display: grid;
+    grid-template-columns: minmax(0, 43%) 1fr;
+    align-items: start;
+    gap: .75rem;
+  }
+  .lol-journal-related li span { margin-top: 0; }
+}

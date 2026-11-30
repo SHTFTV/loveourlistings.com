@@ -1,0 +1,340 @@
+.lol-magazine-masthead,
+.lol-magazine-desk-nav {
+  background: #f7f4ed;
+  color: #242d26;
+  border-block-end: 1px solid #cfc6b5;
+  padding-inline: max(clamp(1.25rem, 5vw, 4.5rem), calc((100% - 82rem) / 2));
+}
+
+.lol-magazine-masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  padding-block: .65rem;
+}
+
+.lol-magazine-masthead .lol-magazine-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(.45rem, 1.4vw, .9rem);
+  color: inherit;
+  font: 400 clamp(1.2rem, 3.1vw, 2rem)/1 Georgia, serif;
+  letter-spacing: .035em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.lol-magazine-brand img {
+  width: auto;
+  height: clamp(2.15rem, 4vw, 2.7rem);
+  object-fit: contain;
+}
+
+.lol-magazine-masthead nav,
+.lol-magazine-desk-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem clamp(.8rem, 2.2vw, 2rem);
+}
+
+.lol-magazine-masthead nav a,
+.lol-magazine-desk-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  color: inherit;
+  font: 700 .72rem/1.25 Arial, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.lol-magazine-desk-nav {
+  padding-block: .2rem;
+  background: #eee9dd;
+}
+
+.lol-magazine-desk-nav a {
+  border-block-end: 2px solid transparent;
+}
+
+.lol-magazine-desk-nav a[aria-current]:not([aria-current="false"]),
+.lol-magazine-desk-nav a:hover {
+  color: #883f36;
+  border-block-end-color: currentColor;
+}
+
+.lol-magazine-masthead a:hover { color: #883f36; }
+.lol-magazine-masthead a:focus-visible,
+.lol-magazine-desk-nav a:focus-visible { outline: 2px solid #883f36; outline-offset: 3px; }
+
+.lol-section-magazine {
+  --section-paper: #f7f4ed;
+  --section-ink: #242d26;
+  --section-muted: #5e6258;
+  --section-accent: #883f36;
+  --section-rule: #cfc6b5;
+  --section-width: 82rem;
+  padding: clamp(2.5rem, 6vw, 5.25rem) clamp(1.25rem, 5vw, 4.5rem);
+  border-block-start: 1px solid var(--section-rule);
+  background: var(--section-paper);
+  color: var(--section-ink);
+}
+
+.lol-section-magazine__masthead,
+.lol-section-magazine__layout,
+.lol-section-magazine__archive {
+  width: 100%;
+  max-width: var(--section-width);
+  margin-inline: auto;
+}
+
+.lol-section-magazine__masthead {
+  margin-block-end: clamp(1.4rem, 3vw, 2.5rem);
+  padding-block-end: clamp(.9rem, 2vw, 1.4rem);
+  border-block-end: 1px solid var(--section-rule);
+}
+
+.lol-section-magazine__masthead h1,
+.lol-section-magazine__masthead h2 {
+  margin: 0;
+  color: var(--section-ink);
+  font: 400 clamp(2.8rem, 7vw, 6.35rem)/.97 Georgia, serif;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+
+.lol-section-magazine__masthead h1 em,
+.lol-section-magazine__masthead h2 em {
+  color: var(--section-accent);
+  font-weight: 400;
+}
+
+.lol-section-magazine__masthead > p:not(.lol-mag-kicker) {
+  max-width: 58ch;
+  margin: .85rem 0 0;
+  color: var(--section-muted);
+  font: 400 clamp(.95rem, 1.5vw, 1.12rem)/1.55 Georgia, serif;
+}
+
+.lol-section-magazine .lol-mag-kicker {
+  margin: 0 0 .55rem;
+  color: var(--section-accent);
+  font: 700 .64rem/1.4 Arial, sans-serif;
+  letter-spacing: .145em;
+  text-transform: uppercase;
+}
+
+.lol-section-magazine__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.5rem, 3.6vw, 3.25rem);
+}
+
+.lol-section-magazine .lol-article-feature {
+  min-width: 0;
+  color: var(--section-ink);
+}
+
+.lol-section-magazine .lol-article-feature .lol-source-media-brand {
+  display: none;
+}
+
+.lol-section-magazine .lol-article-feature .lol-photo-set {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  background: #252e28;
+}
+
+.lol-section-magazine .lol-photo-set > img:first-child {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.lol-section-magazine .lol-photo-set > img:not(:first-child) {
+  display: none;
+}
+
+.lol-section-magazine .is-lead .lol-story-card-copy {
+  padding: clamp(1rem, 2.4vw, 1.65rem) 0 0;
+}
+
+.lol-section-magazine .lol-story-card-copy h3 {
+  margin: 0;
+  color: var(--section-ink);
+  font: 400 clamp(1.55rem, 2.2vw, 2rem)/1.13 Georgia, serif;
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+}
+
+.lol-section-magazine .is-lead .lol-story-card-copy h3 {
+  max-width: 28ch;
+  font-size: clamp(2.15rem, 4vw, 4.1rem);
+}
+
+.lol-section-magazine .lol-story-card-copy > p:not(.lol-mag-kicker):not(.lol-listing-photo-credit) {
+  max-width: 58ch;
+  margin: .7rem 0 0;
+  color: var(--section-muted);
+  font: 400 1rem/1.55 Georgia, serif;
+}
+
+.lol-section-magazine .lol-article-feature time {
+  margin: .65rem 0 .45rem;
+  color: var(--section-muted);
+  font: 600 .72rem/1.35 Arial, sans-serif;
+}
+
+.lol-section-magazine .lol-article-feature .lol-listing-photo-credit {
+  color: var(--section-muted) !important;
+  font: 400 .69rem/1.45 Arial, sans-serif !important;
+  margin: 0 !important;
+}
+
+.lol-section-magazine .lol-article-actions {
+  margin-top: .8rem;
+  color: var(--section-accent);
+  font: 700 .75rem/1.55 Arial, sans-serif;
+}
+
+.lol-section-magazine .lol-article-actions a,
+.lol-section-magazine .lol-listing-photo-credit a {
+  text-decoration: underline;
+  text-decoration-color: var(--section-rule);
+  text-underline-offset: .24em;
+  overflow-wrap: anywhere;
+}
+
+.lol-section-magazine__rail {
+  display: grid;
+  min-width: 0;
+  padding-inline-start: clamp(1rem, 2.2vw, 2.5rem);
+  border-inline-start: 1px solid var(--section-rule);
+}
+
+.lol-section-magazine__rail .lol-article-feature {
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  align-items: start;
+  gap: clamp(.8rem, 1.5vw, 1.35rem);
+  padding-block: clamp(.85rem, 1.8vw, 1.45rem);
+  border-block-end: 1px solid var(--section-rule);
+}
+
+.lol-section-magazine__rail .lol-article-feature:first-child { padding-block-start: 0; }
+.lol-section-magazine__rail .lol-article-feature:last-child { border-block-end: 0; padding-block-end: 0; }
+
+.lol-section-magazine__rail .lol-photo-set > img:first-child {
+  aspect-ratio: 4 / 3;
+}
+
+.lol-section-magazine__rail .lol-story-card-copy { padding: 0; }
+.lol-section-magazine__rail .lol-article-feature:not(:has(.lol-photo-set)) .lol-story-card-copy { grid-column: 1 / -1; }
+
+.lol-section-magazine__rail .lol-story-card-copy h3 {
+  font-size: clamp(1.12rem, 1.72vw, 1.56rem);
+}
+
+.lol-section-magazine__rail .lol-story-card-copy > p:not(.lol-mag-kicker):not(.lol-listing-photo-credit),
+.lol-section-magazine__rail .lol-article-actions {
+  display: none;
+}
+
+.lol-section-magazine__archive {
+  display: flex;
+  justify-content: flex-end;
+  margin-block-start: clamp(1.75rem, 4vw, 3rem);
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--section-rule);
+}
+
+.lol-section-magazine__archive:is(a),
+.lol-section-magazine__archive a {
+  color: var(--section-accent);
+  font: 700 .8rem/1.5 Arial, sans-serif;
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+
+.lol-section-magazine a:hover { color: var(--section-accent); }
+.lol-section-magazine a:focus-visible { outline: 2px solid var(--section-accent); outline-offset: 4px; }
+
+.lol-magazine-archive {
+  max-width: 91rem;
+  margin-inline: auto;
+  padding: clamp(2.5rem, 6vw, 5.25rem) clamp(1.25rem, 5vw, 4.5rem);
+  color: #242d26;
+  background: #f7f4ed;
+  border-block-start: 1px solid #cfc6b5;
+}
+
+.lol-magazine-archive h2 {
+  margin: 0 0 1.7rem;
+  color: inherit;
+  font: 400 clamp(2.1rem, 5vw, 3.8rem)/1.02 Georgia, serif;
+  letter-spacing: -.045em;
+}
+
+.lol-magazine-archive :is(.lol-mag-three, .lol-magazine-archive__grid) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3.5vw, 3rem);
+}
+
+.lol-magazine-archive .lol-article-feature .lol-photo-set {
+  display: block;
+  overflow: hidden;
+}
+
+.lol-magazine-archive .lol-photo-set > img:first-child {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.lol-magazine-archive .lol-photo-set > img:not(:first-child),
+.lol-magazine-archive .lol-source-media-brand { display: none; }
+
+@media (max-width: 48rem) {
+  .lol-magazine-archive :is(.lol-mag-three, .lol-magazine-archive__grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 58rem) {
+  .lol-section-magazine__layout { grid-template-columns: 1fr; }
+  .lol-section-magazine__rail {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(.9rem, 3vw, 1.6rem);
+    padding: 1.15rem 0 0;
+    border-block-start: 1px solid var(--section-rule);
+    border-inline-start: 0;
+  }
+  .lol-section-magazine__rail .lol-article-feature {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+    border-block-end: 0;
+  }
+  .lol-section-magazine__rail .lol-story-card-copy h3 { font-size: clamp(1.12rem, 2.8vw, 1.5rem); }
+}
+
+@media (max-width: 38rem) {
+  .lol-magazine-masthead nav { gap: .15rem 1rem; }
+  .lol-magazine-desk-nav { column-gap: .9rem; }
+  .lol-magazine-archive :is(.lol-mag-three, .lol-magazine-archive__grid) { grid-template-columns: 1fr; }
+  .lol-section-magazine__rail { grid-template-columns: 1fr; gap: 0; }
+  .lol-section-magazine__rail .lol-article-feature {
+    grid-template-columns: minmax(5.5rem, .8fr) minmax(0, 1.2fr);
+    padding-block: 1rem;
+    border-block-end: 1px solid var(--section-rule);
+  }
+  .lol-section-magazine__rail .lol-story-card-copy h3 { font-size: clamp(1.1rem, 4.9vw, 1.42rem); }
+  .lol-section-magazine__archive { justify-content: flex-start; }
+}
