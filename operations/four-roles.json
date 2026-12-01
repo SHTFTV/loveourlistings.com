@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-01T15:19:30.648837+00:00",
+  "checkedAt": "2026-12-01T15:27:28.837890+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "7809b960da34e54556547583c8d3a7f3025e4f45",
+    "sourceCommit": "1b3bd47a912862b923140ce5eaa81b6098b9ba74",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-01T15:17:45.748021+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46677216208",
+      "checkedAt": "2026-12-01T15:25:43.355815+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "308e43a27bcf72db4bdfccec726e8785025b18c5",
+        "sourceCommit": "9b375ace5758f5e2be55b9ec9bcd201b5f02fbe1",
         "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
@@ -43,12 +43,12 @@
       "outcome": "published-and-verified-with-blockers",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-01T15:17:45.748021+00:00",
+        "checkedAt": "2026-12-01T15:25:43.355815+00:00",
         "runtimeState": "running",
         "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
-        "feedsHealthy": 5,
-        "feedItemsParsed": 108,
+        "feedsHealthy": 4,
+        "feedItemsParsed": 79,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -57,6 +57,10 @@
           {
             "sourceId": "christies-property",
             "reason": "DTD/entity declarations rejected"
+          },
+          {
+            "sourceId": "google-waterfront",
+            "reason": "HTTP 429"
           }
         ],
         "sourceDispositions": [
@@ -102,11 +106,9 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 29,
-            "parseRejected": 1,
-            "dispositions": {
-              "discovery-original-link-required": 29
-            }
+            "itemsParsed": 0,
+            "parseRejected": 0,
+            "dispositions": {}
           },
           {
             "sourceId": "countrylife-property",
@@ -119,19 +121,18 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 3,
-        "candidatesConsidered": 17,
-        "inScopeQueueCandidates": 16,
-        "attemptedThisRun": 3,
-        "skippedThisRun": 14,
+        "newCandidatesDiscovered": 2,
+        "candidatesConsidered": 16,
+        "inScopeQueueCandidates": 15,
+        "attemptedThisRun": 4,
+        "skippedThisRun": 12,
         "outcomes": {
           "not-individual-property": 1,
-          "stored-awaiting-verification": 3,
-          "quarantined-retry-exhausted": 12,
-          "retry-cooldown": 1
+          "quarantined-retry-exhausted": 11,
+          "stored-awaiting-verification": 4
         },
-        "newFeaturesStored": 3,
-        "verifiedPublicationsThisRun": 3,
+        "newFeaturesStored": 4,
+        "verifiedPublicationsThisRun": 4,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -147,30 +148,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.ekaestates.com/single-post/october-2026-market-report-two-montecito-estates-top-50-million-as-a-summerland-polo-ranch-sells-f",
-            "sourceId": "reviewed-ekaestates",
-            "title": "From clubhouse terrace to polo field at Bella Vista",
-            "collection": "ranches",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
-            "sourceId": "reviewed-ekaestates",
-            "title": "An open-air fireside in the Carpinteria foothills",
-            "collection": "acreage",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/glenborrodale-castle-scotland-for-sale-1238849485",
             "sourceId": "robb-property",
             "title": "This $5.2 Million Scottish Castle on 134 Waterfront Acres Comes With Two Private Islands",
@@ -180,18 +157,6 @@
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://thespaces.com/jules-gregory-s-wave-house-is-for-sale-in-new-jersey/",
-            "sourceId": "reviewed-the-spaces",
-            "title": "Three curves frame the garden windows at Wave House",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -207,15 +172,27 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
-            "sourceId": "robb-property",
-            "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
-            "collection": "acreage",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
+            "sourceUrl": "https://www.realtor.com/news/unique-homes/alfonso-fanjul-palm-beach-estate-120-million-most-expensive/",
+            "sourceId": "reviewed-realtor-property",
+            "title": "At 432 Park Avenue, ten-foot windows leave room above the view",
+            "collection": "mansions",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.ekaestates.com/single-post/october-2026-market-report-two-montecito-estates-top-50-million-as-a-summerland-polo-ranch-sells-f",
+            "sourceId": "reviewed-ekaestates",
+            "title": "An island of palms marks the turn at 633 Picacho Lane",
+            "collection": "acreage",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -231,6 +208,18 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+            "sourceId": "robb-property",
+            "title": "This Luxe Penthouse on the Persian Gulf Comes With a Matching 65-Foot Yacht",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
             "sourceId": "sothebys-property",
             "title": "Inside a Hidden Hills Hideaway",
@@ -243,10 +232,10 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
             "sourceId": "robb-property",
-            "title": "This Luxe Penthouse on the Persian Gulf Comes With a Matching 65-Foot Yacht",
-            "collection": "penthouses",
+            "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
+            "collection": "acreage",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -295,11 +284,11 @@
             "sourceId": "robb-property",
             "title": "The London Home Behind the Famous Blue Door in \u2018Notting Hill\u2019 Lists for $10 Million",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
+            "outcome": "stored-awaiting-verification",
             "failedAttempts": 5,
-            "checks": 5,
+            "checks": 6,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -331,18 +320,18 @@
             "sourceId": "robb-property",
             "title": "Kristen Wiig Takes a Loss on the $4.7 Million Sale of a Midcentury House in Pasadena",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
+            "outcome": "stored-awaiting-verification",
             "failedAttempts": 3,
-            "checks": 3,
-            "nextAttemptAt": "2026-12-01T17:08:49.012283+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "checks": 4,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           }
         ]
       },
       "operationalStatus": "published-and-verified-with-blockers",
       "fresh": true,
-      "expiresAt": "2026-12-01T15:47:45.748021+00:00",
+      "expiresAt": "2026-12-01T15:55:43.355815+00:00",
       "green": false
     },
     "visual": {
@@ -2258,7 +2247,7 @@
         "independent visual role artifact"
       ],
       "artifactId": 15502538943,
-      "fresh": true,
+      "fresh": false,
       "expiresAt": "2026-12-01T15:42:06.881858+00:00",
       "green": false
     },
@@ -2361,17 +2350,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "308e43a27bcf72db4bdfccec726e8785025b18c5",
+      "sourceCommit": "9b375ace5758f5e2be55b9ec9bcd201b5f02fbe1",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T15:17:45.748021+00:00",
+      "observedAt": "2026-12-01T15:25:43.355815+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46677216208",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46677216208",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2393,7 +2382,7 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46677216208"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092"
     },
     {
       "site": "loveourlistings.com",
@@ -2424,9 +2413,9 @@
       "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46675016963/artifacts/15501708385",
       "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46675016963/artifacts/15501708385",
       "pageUrls": [
-        "https://www.loveourlistings.com/journal/",
+        "https://www.loveourlistings.com/",
         "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
-        "https://www.loveourlistings.com/"
+        "https://www.loveourlistings.com/journal/"
       ]
     },
     {
@@ -2448,7 +2437,7 @@
       "rawTrigger": "workflow_dispatch",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": true,
+      "fresh": false,
       "findings": [
         "publisher-item-check-valves-held; intake-continues",
         "verified-publication-older-than-two-hours-inspect-intake-and-queue",
