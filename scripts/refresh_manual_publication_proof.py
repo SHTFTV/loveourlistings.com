@@ -24,10 +24,16 @@ sources = {article['slug']: article['source'] for article in state['articles']}
 # Editorial review can identify the same listing event across different sources.
 event_path = ROOT / 'operations/duplicate-publication-events.json'
 repeat_events = json.loads(event_path.read_text()) if event_path.exists() else {}
+hold_path = ROOT / 'operations/publication-media-holds.json'
+media_holds = json.loads(hold_path.read_text()) if hold_path.exists() else {}
+images = {a['slug']: (a.get('sourceImage') or {}).get('imageSha256') for a in state['articles']}
 seen = set()
 distinct = {}
 for article in sorted(verified.values(), key=lambda a: datetime.fromisoformat(a['publishedAt'])):
     source = sources.get(article['slug']) or {'url': article.get('sourceUrl'), 'propertyId': article.get('propertyId')}
+    hold = media_holds.get(article['slug'])
+    if hold and source.get('url') == hold['sourceUrl'] and images.get(article['slug']) == hold['imageSha256']:
+        continue
     identity = source_key(source) if source.get('url') else article['slug']
     repeat = repeat_events.get(article['slug'])
     if repeat and source.get('url') == repeat['sourceUrl']:
