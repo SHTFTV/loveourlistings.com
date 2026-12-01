@@ -1,27 +1,27 @@
 {
-  "startedAt": "2026-11-30T23:55:00.943294+00:00",
+  "startedAt": "2026-12-01T00:01:08.782910+00:00",
   "sopVersion": 13,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "fd93d2b59391910f6ea642485e2200368458b94e",
+    "sourceCommit": "10206317eb0ee43a8666173c58cfde7483692526",
     "trigger": "workflow_dispatch"
   },
-  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46540718392",
+  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46541583676",
   "sources": [
     {
       "id": "sothebys-property",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "status": "ok",
-      "fetchedAt": "2026-11-30T23:55:00.943294+00:00",
+      "fetchedAt": "2026-12-01T00:01:08.782910+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
-        "not-individual-property": 5,
+        "not-individual-property": 4,
         "candidate-admitted": 2,
-        "outside-lookback": 3
+        "outside-lookback": 4
       },
       "errors": [],
       "finalUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/"
@@ -30,14 +30,14 @@
       "id": "robb-property",
       "url": "https://robbreport.com/shelter/feed/",
       "status": "ok",
-      "fetchedAt": "2026-11-30T23:55:00.943294+00:00",
+      "fetchedAt": "2026-12-01T00:01:08.782910+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
+        "not-individual-property": 5,
         "candidate-admitted": 3,
-        "not-individual-property": 4,
-        "already-published": 3
+        "already-published": 2
       },
       "errors": [],
       "finalUrl": "https://robbreport.com/shelter/feed/"
@@ -46,21 +46,21 @@
       "id": "mansion-global",
       "url": "https://www.mansionglobal.com/rss/luxury-real-estate-news",
       "status": "error",
-      "fetchedAt": "2026-11-30T23:55:00.943294+00:00",
+      "fetchedAt": "2026-12-01T00:01:08.782910+00:00",
       "error": "HTTP 404"
     },
     {
       "id": "christies-property",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "status": "error",
-      "fetchedAt": "2026-11-30T23:55:00.943294+00:00",
+      "fetchedAt": "2026-12-01T00:01:08.782910+00:00",
       "error": "DTD/entity declarations rejected"
     },
     {
       "id": "google-luxury",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-11-30T23:55:00.943294+00:00",
+      "fetchedAt": "2026-12-01T00:01:08.782910+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": true,
@@ -74,12 +74,12 @@
       "id": "google-waterfront",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-11-30T23:55:00.943294+00:00",
-      "items": 20,
+      "fetchedAt": "2026-12-01T00:01:08.782910+00:00",
+      "items": 30,
       "parseRejected": 0,
       "discoveryOnly": true,
       "dispositions": {
-        "discovery-original-link-required": 20
+        "discovery-original-link-required": 30
       },
       "errors": [],
       "finalUrl": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
@@ -88,14 +88,14 @@
       "id": "countrylife-property",
       "url": "https://www.countrylife.co.uk/feeds/tag/property",
       "status": "ok",
-      "fetchedAt": "2026-11-30T23:55:00.943294+00:00",
+      "fetchedAt": "2026-12-01T00:01:08.782910+00:00",
       "items": 29,
       "parseRejected": 1,
       "discoveryOnly": false,
       "dispositions": {
-        "already-published": 10,
+        "already-published": 9,
         "not-individual-property": 4,
-        "outside-lookback": 15
+        "outside-lookback": 16
       },
       "errors": [
         {
@@ -109,12 +109,12 @@
   "articles": [],
   "duplicates": 125,
   "quarantined": 1,
-  "discovered": 1,
+  "discovered": 0,
   "productionVerified": false,
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46539971376",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46540848029",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -171,6 +171,13 @@
       "propertyId": null,
       "collection": "waterfront",
       "title": "We Love This Listing: A Wayzata Estate Composed Around the Lake",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/witter-estate-bay-area-piedmont-1238838403",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "We Love This Listing: The Witter Estate\u2019s Tudor Revival Character",
       "reason": "Reviewed property source outside current lookback"
     },
     {
@@ -241,6 +248,13 @@
       "propertyId": "plas-nanteos-rhydyfelin-ceredigion",
       "collection": "mansions",
       "title": "We Love This Listing: The Georgian house behind Nanteos\u2019s hotel years",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://www.conciergeauctions.com/blog/le-paradis-a-one-of-a-kind-st-john-estate-steps-from-cinnamon-bay-on-the-north-shore-to-sell-via-concierge-auctions",
+      "propertyId": null,
+      "collection": "beach-properties",
+      "title": "We Love This Listing: Le Paradis looks out over Cinnamon Bay",
       "reason": "Reviewed property source outside current lookback"
     },
     {
@@ -335,6 +349,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://thespaces.com/english-village-home/",
+      "propertyId": null,
+      "collection": "waterfront",
+      "title": "We Love This Listing: Bosham Channel runs along the Old Town Hall garden",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://thespaces.com/a-mirrored-sauna-sits-among-the-trees-of-this-hollywood-hills-home/",
       "propertyId": null,
       "collection": "acreage",
@@ -405,6 +426,48 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://theweek.com/culture-life/property/6-homes-for-big-family-dinners",
+      "propertyId": "52-compo-mill-cove-westport-connecticut",
+      "collection": "waterfront",
+      "title": "We Love This Listing: The dining table has room to breathe at Compo Mill Cove",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://theweek.com/culture-life/property/6-homes-for-big-family-dinners",
+      "propertyId": "919-hill-road-winnetka-illinois",
+      "collection": "mansions",
+      "title": "We Love This Listing: A straight garden path leads to a gilded dining room in Winnetka",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://www.elledecor.com/celebrity-style/celebrity-homes/a74441330/lady-gaga-manhattan-penthouse-sale/",
+      "propertyId": null,
+      "collection": "penthouses",
+      "title": "We Love This Listing: A bedroom door opens onto the skyline at the Hit Factory",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://theweek.com/culture-life/property/6-homes-for-big-family-dinners",
+      "propertyId": "2215-vista-distancia-ct-palm-springs-sheepfold",
+      "collection": "mansions",
+      "title": "We Love This Listing: At Sheepfold, the dining table faces the San Jacinto Mountains",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://theweek.com/culture-life/property/6-homes-for-big-family-dinners",
+      "propertyId": "64-tradd-street-south-of-broad-charleston",
+      "collection": "mansions",
+      "title": "We Love This Listing: A painted landscape wraps around the dining room at 64 Tradd Street",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/anthony-hsieh-house-orange-county-newport-coast-1238841546",
+      "propertyId": null,
+      "collection": "waterfront",
+      "title": "We Love This Listing: A sheltered terrace takes in the Pacific at 15 Del Mar",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
       "propertyId": null,
       "collection": "acreage",
@@ -432,11 +495,11 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
       "propertyId": null,
       "collection": "mansions",
-      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "title": "Inside a Hidden Hills Hideaway",
+      "reason": "HTTP Error 403: Forbidden",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
     },
@@ -457,15 +520,6 @@
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "retry-cooldown",
       "nextAttemptAt": "2026-12-01T00:09:47.539967+00:00"
-    },
-    {
-      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "Inside a Hidden Hills Hideaway",
-      "reason": "HTTP Error 403: Forbidden",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/juilliard-carriage-house-new-york-manhattan-1238844109",
@@ -531,7 +585,7 @@
       "nextAttemptAt": "2026-12-01T05:01:19.674800+00:00"
     }
   ],
-  "reviewedCandidateIntake": 63,
+  "reviewedCandidateIntake": 54,
   "newCandidatesDiscovered": 0,
   "candidateChecks": [
     {
@@ -583,15 +637,15 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-      "sourceId": "robb-property",
-      "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
+      "sourceId": "sothebys-property",
+      "title": "Inside a Hidden Hills Hideaway",
       "collection": "mansions",
       "outcome": "quarantined-retry-exhausted",
       "failedAttempts": 5,
       "checks": 5,
       "nextAttemptAt": null,
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "reason": "HTTP Error 403: Forbidden",
       "duplicateOfArticleSlug": null
     },
     {
@@ -616,18 +670,6 @@
       "checks": 2,
       "nextAttemptAt": "2026-12-01T00:09:47.539967+00:00",
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "duplicateOfArticleSlug": null
-    },
-    {
-      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
-      "sourceId": "sothebys-property",
-      "title": "Inside a Hidden Hills Hideaway",
-      "collection": "mansions",
-      "outcome": "quarantined-retry-exhausted",
-      "failedAttempts": 5,
-      "checks": 5,
-      "nextAttemptAt": null,
-      "reason": "HTTP Error 403: Forbidden",
       "duplicateOfArticleSlug": null
     },
     {
@@ -724,7 +766,7 @@
     },
     {
       "name": "mansions",
-      "eligible": 9,
+      "eligible": 8,
       "newFeatures": 0,
       "status": "blocked-eligible-property"
     },
@@ -754,14 +796,14 @@
     }
   ],
   "status": "no-eligible-content",
-  "finishedAt": "2026-11-30T23:55:28.785485+00:00",
+  "finishedAt": "2026-12-01T00:01:32.130797+00:00",
   "queueProgress": {
-    "checkedAt": "2026-11-30T23:55:28.785485+00:00",
+    "checkedAt": "2026-12-01T00:01:32.130797+00:00",
     "runtimeState": "running",
     "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 99,
+    "feedItemsParsed": 109,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -778,9 +820,9 @@
         "itemsParsed": 10,
         "parseRejected": 0,
         "dispositions": {
-          "not-individual-property": 5,
+          "not-individual-property": 4,
           "candidate-admitted": 2,
-          "outside-lookback": 3
+          "outside-lookback": 4
         }
       },
       {
@@ -788,9 +830,9 @@
         "itemsParsed": 10,
         "parseRejected": 0,
         "dispositions": {
+          "not-individual-property": 5,
           "candidate-admitted": 3,
-          "not-individual-property": 4,
-          "already-published": 3
+          "already-published": 2
         }
       },
       {
@@ -815,10 +857,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 20,
+        "itemsParsed": 30,
         "parseRejected": 0,
         "dispositions": {
-          "discovery-original-link-required": 20
+          "discovery-original-link-required": 30
         }
       },
       {
@@ -826,20 +868,20 @@
         "itemsParsed": 29,
         "parseRejected": 1,
         "dispositions": {
-          "already-published": 10,
+          "already-published": 9,
           "not-individual-property": 4,
-          "outside-lookback": 15
+          "outside-lookback": 16
         }
       }
     ],
     "newCandidatesDiscovered": 0,
-    "candidatesConsidered": 15,
-    "inScopeQueueCandidates": 14,
+    "candidatesConsidered": 14,
+    "inScopeQueueCandidates": 13,
     "attemptedThisRun": 0,
-    "skippedThisRun": 15,
+    "skippedThisRun": 14,
     "outcomes": {
       "not-individual-property": 1,
-      "quarantined-retry-exhausted": 12,
+      "quarantined-retry-exhausted": 11,
       "retry-cooldown": 2
     },
     "newFeaturesStored": 0,
@@ -895,15 +937,15 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/villa-amari-peloponnese-greece-lists-1238836625",
-        "sourceId": "robb-property",
-        "title": "This $5.4 Million Home on Greece\u2019s Peloponnese Peninsula Hugs the Hillside Above the Ionian Sea",
+        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
+        "sourceId": "sothebys-property",
+        "title": "Inside a Hidden Hills Hideaway",
         "collection": "mansions",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
         "checks": 5,
         "nextAttemptAt": null,
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "reason": "HTTP Error 403: Forbidden",
         "duplicateOfArticleSlug": null
       },
       {
@@ -928,18 +970,6 @@
         "checks": 2,
         "nextAttemptAt": "2026-12-01T00:09:47.539967+00:00",
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
-        "sourceId": "sothebys-property",
-        "title": "Inside a Hidden Hills Hideaway",
-        "collection": "mansions",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
-        "reason": "HTTP Error 403: Forbidden",
         "duplicateOfArticleSlug": null
       },
       {
