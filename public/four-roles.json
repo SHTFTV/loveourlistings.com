@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-01T15:27:28.837890+00:00",
+  "checkedAt": "2026-12-01T15:33:34.251091+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "1b3bd47a912862b923140ce5eaa81b6098b9ba74",
+    "sourceCommit": "55c6824d30341c8d68ec5cfab76d60ee4fca10fb",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-01T15:25:43.355815+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
+      "checkedAt": "2026-12-01T15:33:16.804569+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46680306885",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "9b375ace5758f5e2be55b9ec9bcd201b5f02fbe1",
+        "sourceCommit": "18f24c7df49db875b5478a560bf4d8ffd75c89e6",
         "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
@@ -40,15 +40,15 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "published-and-verified-with-blockers",
+      "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-01T15:25:43.355815+00:00",
+        "checkedAt": "2026-12-01T15:33:16.804569+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
-        "feedsHealthy": 4,
-        "feedItemsParsed": 79,
+        "feedsHealthy": 5,
+        "feedItemsParsed": 107,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -57,10 +57,6 @@
           {
             "sourceId": "christies-property",
             "reason": "DTD/entity declarations rejected"
-          },
-          {
-            "sourceId": "google-waterfront",
-            "reason": "HTTP 429"
           }
         ],
         "sourceDispositions": [
@@ -80,8 +76,8 @@
             "parseRejected": 0,
             "dispositions": {
               "not-individual-property": 5,
-              "candidate-admitted": 3,
-              "already-published": 2
+              "already-published": 3,
+              "candidate-admitted": 2
             }
           },
           {
@@ -106,9 +102,11 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 0,
-            "parseRejected": 0,
-            "dispositions": {}
+            "itemsParsed": 28,
+            "parseRejected": 2,
+            "dispositions": {
+              "discovery-original-link-required": 28
+            }
           },
           {
             "sourceId": "countrylife-property",
@@ -121,18 +119,17 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 2,
-        "candidatesConsidered": 16,
-        "inScopeQueueCandidates": 15,
-        "attemptedThisRun": 4,
+        "newCandidatesDiscovered": 0,
+        "candidatesConsidered": 12,
+        "inScopeQueueCandidates": 11,
+        "attemptedThisRun": 0,
         "skippedThisRun": 12,
         "outcomes": {
           "not-individual-property": 1,
-          "quarantined-retry-exhausted": 11,
-          "stored-awaiting-verification": 4
+          "quarantined-retry-exhausted": 11
         },
-        "newFeaturesStored": 4,
-        "verifiedPublicationsThisRun": 4,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -172,27 +169,27 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.realtor.com/news/unique-homes/alfonso-fanjul-palm-beach-estate-120-million-most-expensive/",
-            "sourceId": "reviewed-realtor-property",
-            "title": "At 432 Park Avenue, ten-foot windows leave room above the view",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Hidden Hills Hideaway",
             "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
             "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
+            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.ekaestates.com/single-post/october-2026-market-report-two-montecito-estates-top-50-million-as-a-summerland-polo-ranch-sells-f",
-            "sourceId": "reviewed-ekaestates",
-            "title": "An island of palms marks the turn at 633 Picacho Lane",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
+            "sourceId": "robb-property",
+            "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
             "collection": "acreage",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
             "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -212,30 +209,6 @@
             "sourceId": "robb-property",
             "title": "This Luxe Penthouse on the Persian Gulf Comes With a Matching 65-Foot Yacht",
             "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Hidden Hills Hideaway",
-            "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
-            "sourceId": "robb-property",
-            "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
-            "collection": "acreage",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -280,18 +253,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/notting-hill-blue-door-london-home-lists-1238850057",
-            "sourceId": "robb-property",
-            "title": "The London Home Behind the Famous Blue Door in \u2018Notting Hill\u2019 Lists for $10 Million",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 5,
-            "checks": 6,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
             "sourceId": "robb-property",
             "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
@@ -314,24 +275,12 @@
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/kristen-wiig-house-pasadena-san-rafael-hills-1238867745",
-            "sourceId": "robb-property",
-            "title": "Kristen Wiig Takes a Loss on the $4.7 Million Sale of a Midcentury House in Pasadena",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 3,
-            "checks": 4,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
           }
         ]
       },
-      "operationalStatus": "published-and-verified-with-blockers",
+      "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-01T15:55:43.355815+00:00",
+      "expiresAt": "2026-12-01T16:03:16.804569+00:00",
       "green": false
     },
     "visual": {
@@ -339,20 +288,20 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-01T15:06:33.956Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46675016963",
+      "checkedAt": "2026-12-01T15:31:19.094Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46679260948",
       "trigger": "workflow_dispatch",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46674826400"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092"
       },
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "fb3385e8d611fad1394ebdd4aa340261e7a35462",
+        "sourceCommit": "1b3bd47a912862b923140ce5eaa81b6098b9ba74",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -382,8 +331,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
-                "alt": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm",
+                "src": "https://www.loveourlistings.com/images/source-properties/0c60d1f40179f6a300b2.jpg",
+                "alt": "Palm trees divide the broad paved entrance court at 633 Picacho Lane",
                 "native": [
                   1600,
                   900
@@ -410,8 +359,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/nps-rockefeller-preserve-1.jpg",
-                "alt": "Timber bench overlooking Phelps Lake and forested mountain slopes through branches",
+                "src": "https://www.loveourlistings.com/images/source-properties/07b5b4571890337bea26.jpg",
+                "alt": "May 2023 street photograph of the deep blue door framed by pale columns at 280 Westbourne Park Road",
                 "native": [
                   1600,
                   900
@@ -438,8 +387,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
-                "alt": "Outdoor sofas and chairs beside the glass railing on the rooftop terrace at 725 Middle River Drive",
+                "src": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
+                "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace",
                 "native": [
                   1600,
                   900
@@ -466,8 +415,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/6ea46c4ff27254cc65da.jpg",
-                "alt": "Palm trees flank the white symmetrical facade and hedged front lawn at 200 Via Palma",
+                "src": "https://www.loveourlistings.com/images/source-properties/5dc4e75b0eb38700ca03.jpg",
+                "alt": "The gridded tower at 432 Park Avenue rises above neighboring Manhattan buildings, photographed from the Top of the Rock",
                 "native": [
                   1600,
                   900
@@ -505,7 +454,7 @@
             ]
           },
           "screenshot": "desktop-home.jpg",
-          "screenshotSha256": "da5fe2d3efb02e98558bab144ca65d40ae722e921084214ff2c6c79542e44f24"
+          "screenshotSha256": "0ec210c4790b0ddd5abab7704fd5a0dae022f81c56d48c047c4339726881c9cb"
         },
         {
           "page": "journal",
@@ -530,8 +479,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
-                "alt": "'The cottage was tiny \u2014 there were only two bedrooms': Plum Sykes on her first country house in the 'Queen of the Cotswolds'",
+                "src": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
+                "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace",
                 "native": [
                   1600,
                   900
@@ -548,27 +497,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "5a1a257fd52f3ae0ac28c352c7764ca4647cee67dfd83015fd1cf79c1194d4e5"
+          "screenshotSha256": "3ab1f21542c52416ae9809c4673234bc5cc8dcd7f011641c786a2dc9e0ad4cf7"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
-            "h1": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
-            "description": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
-            "ogTitle": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
-            "ogDescription": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
-            "twitterTitle": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
-            "twitterDescription": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+            "title": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
+            "h1": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
+            "description": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
+            "ogTitle": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
+            "ogDescription": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
+            "twitterTitle": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
+            "twitterDescription": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -615,8 +564,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
-                "alt": "we love mansions 2026 12 01 7f65089c2e",
+                "src": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
+                "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace",
                 "native": [
                   1600,
                   900
@@ -633,33 +582,23 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/32336717a24ff8f6fc2c.jpg",
+            "src": "/images/source-properties/32f559628236fcc4217f.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "we love mansions 2026 12 01 7f65089c2e"
+            "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "5e5acd38733f8c91106f9703c61e21efcd42f8091b8577139e09e2701b793483",
+          "screenshotSha256": "ad1658285a4266964a0ad7ffde867de4877619f3172eb3aa49604c4cf685f8e4",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 298
+              "textLength": 380
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 287
-            },
-            {
-              "fontSize": 16,
-              "lineHeight": "normal",
-              "textLength": 268
-            },
-            {
-              "fontSize": 16,
-              "lineHeight": "normal",
-              "textLength": 269
+              "textLength": 472
             },
             {
               "fontSize": 16,
@@ -695,22 +634,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  27,
-                  34
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
-                "alt": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm",
+                "src": "https://www.loveourlistings.com/images/source-properties/0c60d1f40179f6a300b2.jpg",
+                "alt": "Palm trees divide the broad paved entrance court at 633 Picacho Lane",
                 "native": [
                   1600,
                   900
@@ -745,7 +670,7 @@
             ]
           },
           "screenshot": "phone-home.jpg",
-          "screenshotSha256": "ff1edce14f6b471f7161db2aff269615858352316474f43f2dc69e8674367628"
+          "screenshotSha256": "274747f2c85da3f79caa08ef51521c99a763b3557d352ae062302005d8513d6b"
         },
         {
           "page": "journal",
@@ -784,8 +709,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
-                "alt": "'The cottage was tiny \u2014 there were only two bedrooms': Plum Sykes on her first country house in the 'Queen of the Cotswolds'",
+                "src": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
+                "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace",
                 "native": [
                   1600,
                   900
@@ -798,8 +723,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
-                "alt": "Outdoor sofas and chairs beside the glass railing on the rooftop terrace at 725 Middle River Drive",
+                "src": "https://www.loveourlistings.com/images/source-properties/07b5b4571890337bea26.jpg",
+                "alt": "May 2023 street photograph of the deep blue door framed by pale columns at 280 Westbourne Park Road",
                 "native": [
                   1600,
                   900
@@ -816,27 +741,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "1aed81197ae853ffaf73bd5bd09747f1919b60ee0b06b4a25ea60c3688756098"
+          "screenshotSha256": "d51bdd8965eda2f3124820cbdaff54575efb3391335960ef9ffd2d865757821b"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
-            "h1": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
-            "description": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
-            "ogTitle": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
-            "ogDescription": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
-            "twitterTitle": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
-            "twitterDescription": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+            "title": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
+            "h1": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
+            "description": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
+            "ogTitle": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
+            "ogDescription": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
+            "twitterTitle": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
+            "twitterDescription": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -881,48 +806,24 @@
                   26
                 ],
                 "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
-                "alt": "we love mansions 2026 12 01 7f65089c2e",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  342,
-                  192
-                ],
-                "fit": "contain"
               }
             ],
             "captionFontSizes": [],
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/32336717a24ff8f6fc2c.jpg",
+            "src": "/images/source-properties/32f559628236fcc4217f.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "we love mansions 2026 12 01 7f65089c2e"
+            "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "23898cc295dc587918b823932ab04e670c14642f76c0381ebb1fb140020f30c3",
+          "screenshotSha256": "d7ae7ec7a653c78facd6da94cca88c6f02461c986a465989294639c914f0dae9",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 298
-            },
-            {
-              "fontSize": 16,
-              "lineHeight": "normal",
-              "textLength": 287
-            },
-            {
-              "fontSize": 16,
-              "lineHeight": "normal",
-              "textLength": 268
+              "textLength": 380
             }
           ],
           "bodyScreenshot": "phone-article-body.jpg"
@@ -938,11 +839,60 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-mansions-2026-12-01-7f65089c2e",
-        "publishedAt": "2026-12-01T02:11:33-07:00",
-        "image": "/images/source-properties/32336717a24ff8f6fc2c.jpg"
+        "slug": "we-love-mansions-2026-11-30-e2f011bcda",
+        "publishedAt": "2026-12-01T08:25:00-07:00",
+        "image": "/images/source-properties/32f559628236fcc4217f.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-mansions-2026-11-30-e2f011bcda",
+          "image": "/images/source-properties/32f559628236fcc4217f.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-mansions-2026-11-23-0cf7c4376b",
+          "image": "/images/source-properties/07b5b4571890337bea26.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-acreage-2026-11-30-aee45f5007",
+          "image": "/images/source-properties/0c60d1f40179f6a300b2.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-mansions-2026-12-01-488599b32c",
+          "image": "/images/source-properties/5dc4e75b0eb38700ca03.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-mansions-2026-11-30-4dc288d713",
+          "image": "/images/source-properties/d5e2f39560939e636631.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-acreage-2026-11-23-c4519b048c",
+          "image": "/images/source-properties/4aab39163dc5ab848a09.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-ranches-2026-11-30-cfc42f4d0b",
+          "image": "/images/source-properties/06787ce3da0870c4453d.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-mansions-2026-12-01-7f65089c2e",
           "image": "/images/source-properties/32336717a24ff8f6fc2c.jpg",
@@ -1896,23 +1846,23 @@
           "status": "passed"
         }
       ],
-      "artifactId": 15501758524,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46675016963/artifacts/15501708385",
+      "artifactId": 15504343214,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46679260948/artifacts/15504208455",
       "fresh": true,
-      "expiresAt": "2026-12-01T15:36:33.956000+00:00",
+      "expiresAt": "2026-12-01T16:01:19.094000+00:00",
       "green": false
     },
     "supervisor": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-01T15:12:06.881858+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676195733",
+      "checkedAt": "2026-12-01T15:27:37.516337+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46679270927",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "7a412d069d79523103f049cc2d5c90edd8911864",
+        "sourceCommit": "18f24c7df49db875b5478a560bf4d8ffd75c89e6",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
@@ -1920,28 +1870,27 @@
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676054054"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092"
       },
       "verified": false,
       "status": "failed",
       "findings": [
         "publisher-item-check-valves-held; intake-continues",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676054054",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676054054",
-      "publisherOutcome": "no-eligible-content",
-      "publisherReceiptAgeSeconds": 23.879249,
-      "publisherOperationalStatus": "no-eligible-content",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
+      "publisherOutcome": "published-and-verified-with-blockers",
+      "publisherReceiptAgeSeconds": 114.62806,
+      "publisherOperationalStatus": "published-and-verified-with-blockers",
       "queueProgress": {
-        "checkedAt": "2026-12-01T15:11:43.528539+00:00",
+        "checkedAt": "2026-12-01T15:25:43.355815+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "no-eligible-content",
+        "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
-        "feedsHealthy": 5,
-        "feedItemsParsed": 107,
+        "feedsHealthy": 4,
+        "feedItemsParsed": 79,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -1950,6 +1899,10 @@
           {
             "sourceId": "christies-property",
             "reason": "DTD/entity declarations rejected"
+          },
+          {
+            "sourceId": "google-waterfront",
+            "reason": "HTTP 429"
           }
         ],
         "sourceDispositions": [
@@ -1995,11 +1948,9 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 28,
-            "parseRejected": 2,
-            "dispositions": {
-              "discovery-original-link-required": 28
-            }
+            "itemsParsed": 0,
+            "parseRejected": 0,
+            "dispositions": {}
           },
           {
             "sourceId": "countrylife-property",
@@ -2012,18 +1963,18 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 0,
-        "candidatesConsidered": 14,
-        "inScopeQueueCandidates": 13,
-        "attemptedThisRun": 0,
-        "skippedThisRun": 14,
+        "newCandidatesDiscovered": 2,
+        "candidatesConsidered": 16,
+        "inScopeQueueCandidates": 15,
+        "attemptedThisRun": 4,
+        "skippedThisRun": 12,
         "outcomes": {
           "not-individual-property": 1,
-          "quarantined-retry-exhausted": 12,
-          "retry-cooldown": 1
+          "quarantined-retry-exhausted": 11,
+          "stored-awaiting-verification": 4
         },
-        "newFeaturesStored": 0,
-        "verifiedPublicationsThisRun": 0,
+        "newFeaturesStored": 4,
+        "verifiedPublicationsThisRun": 4,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -2039,10 +1990,10 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/glenborrodale-castle-scotland-for-sale-1238849485",
             "sourceId": "robb-property",
-            "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
-            "collection": "acreage",
+            "title": "This $5.2 Million Scottish Castle on 134 Waterfront Acres Comes With Two Private Islands",
+            "collection": "waterfront",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -2051,10 +2002,58 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/glenborrodale-castle-scotland-for-sale-1238849485",
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
             "sourceId": "robb-property",
-            "title": "This $5.2 Million Scottish Castle on 134 Waterfront Acres Comes With Two Private Islands",
+            "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.realtor.com/news/unique-homes/alfonso-fanjul-palm-beach-estate-120-million-most-expensive/",
+            "sourceId": "reviewed-realtor-property",
+            "title": "At 432 Park Avenue, ten-foot windows leave room above the view",
+            "collection": "mansions",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.ekaestates.com/single-post/october-2026-market-report-two-montecito-estates-top-50-million-as-a-summerland-polo-ranch-sells-f",
+            "sourceId": "reviewed-ekaestates",
+            "title": "An island of palms marks the turn at 633 Picacho Lane",
+            "collection": "acreage",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Singular Waterfront Villa in Palm Beach",
             "collection": "waterfront",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "HTTP Error 403: Forbidden",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+            "sourceId": "robb-property",
+            "title": "This Luxe Penthouse on the Persian Gulf Comes With a Matching 65-Foot Yacht",
+            "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -2075,27 +2074,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
             "sourceId": "robb-property",
-            "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
-            "collection": "penthouses",
+            "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
+            "collection": "acreage",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Singular Waterfront Villa in Palm Beach",
-            "collection": "waterfront",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2103,18 +2090,6 @@
             "sourceId": "robb-property",
             "title": "The Juilliard School\u2019s Namesake Family Built This $18 Million N.Y.C. Carriage House in 1893",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
-            "sourceId": "robb-property",
-            "title": "This Luxe Penthouse on the Persian Gulf Comes With a Matching 65-Foot Yacht",
-            "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -2151,11 +2126,11 @@
             "sourceId": "robb-property",
             "title": "The London Home Behind the Famous Blue Door in \u2018Notting Hill\u2019 Lists for $10 Million",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
+            "outcome": "stored-awaiting-verification",
             "failedAttempts": 5,
-            "checks": 5,
+            "checks": 6,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2187,50 +2162,51 @@
             "sourceId": "robb-property",
             "title": "Kristen Wiig Takes a Loss on the $4.7 Million Sale of a Midcentury House in Pasadena",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
+            "outcome": "stored-awaiting-verification",
             "failedAttempts": 3,
-            "checks": 3,
-            "nextAttemptAt": "2026-12-01T17:08:49.012283+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "checks": 4,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           }
         ]
       },
       "apiAccessReceipt": {
-        "runId": "46676054054",
+        "runId": "46678714092",
         "status": "passed",
-        "checkedAt": "2026-12-01T15:11:25.438320+00:00"
+        "checkedAt": "2026-12-01T15:24:57.537510+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
         "lastVerifiedPublication": {
-          "id": "loveourlistings.com:we-love-mansions-2026-12-01-7f65089c2e",
+          "id": "loveourlistings.com:we-love-mansions-2026-12-01-488599b32c",
           "site": "loveourlistings.com",
-          "title": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm",
-          "publishedAt": "2026-12-01T02:11:33-07:00",
-          "verifiedAt": "2026-12-01T09:13:15.783045+00:00",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
+          "title": "We Love This Listing: At 432 Park Avenue, ten-foot windows leave room above the view",
+          "publishedAt": "2026-12-01T08:25:00-07:00",
+          "verifiedAt": "2026-12-01T15:26:39.087674+00:00",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-488599b32c/",
           "status": "done",
-          "checkedAt": "2026-12-01T09:13:15.917933+00:00"
+          "checkedAt": "2026-12-01T15:26:39.305272+00:00"
         },
-        "ageSeconds": 21634.594052,
-        "inspectionRequired": true,
+        "ageSeconds": 158.217394,
+        "inspectionRequired": false,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
       "deployedSotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "5ab7f7c15a5377d00863aedd262608e046e796e2",
+        "sourceCommit": "9b375ace5758f5e2be55b9ec9bcd201b5f02fbe1",
         "trigger": "workflow_dispatch"
       },
-      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
+      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
       "matchedPublishedPage": true,
       "actualSourceApiDeploymentPublicationChecks": true,
       "sourceCount": 7,
       "sourceFailures": [
         "mansion-global",
-        "christies-property"
+        "christies-property",
+        "google-waterfront"
       ],
       "visualReceipt": {
         "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46675016963",
@@ -2246,19 +2222,19 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 15502538943,
-      "fresh": false,
-      "expiresAt": "2026-12-01T15:42:06.881858+00:00",
+      "artifactId": 15505486547,
+      "fresh": true,
+      "expiresAt": "2026-12-01T15:57:37.516337+00:00",
       "green": false
     },
     "watchdog": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "watchdog",
-      "checkedAt": "2026-12-01T15:15:37.406Z",
-      "runId": "dc9e64e0-3dd1-4af9-b8c8-fda915054a38",
+      "checkedAt": "2026-12-01T15:30:37.723Z",
+      "runId": "c782abc8-193e-44ae-bf73-6ced0ed9fe94",
       "runUrl": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "runRef": "vercel:dpl_JAo1JHQTMzfDU2wAtyeu9g6jMkHo:dc9e64e0-3dd1-4af9-b8c8-fda915054a38",
+      "runRef": "vercel:dpl_5C2VnKoEBias54UgrLZrxLighZpW:c782abc8-193e-44ae-bf73-6ced0ed9fe94",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "trigger": "managed-scheduler",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
@@ -2270,7 +2246,7 @@
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "308e43a27bcf72db4bdfccec726e8785025b18c5",
+        "sourceCommit": "18f24c7df49db875b5478a560bf4d8ffd75c89e6",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "status": "failed",
@@ -2285,8 +2261,8 @@
         "supervisor-reports-unresolved-failures"
       ],
       "workerAndSupervisorSilentDetection": true,
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676054054",
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46673822819",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676195733",
       "ownerAlertDelivery": {
         "verified": false,
         "receiptUrl": null,
@@ -2297,7 +2273,7 @@
       },
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "probeRunId": "dc9e64e0-3dd1-4af9-b8c8-fda915054a38",
+      "probeRunId": "c782abc8-193e-44ae-bf73-6ced0ed9fe94",
       "probeScope": "Private labeled controlled heartbeat test, not a production outage or publication recovery",
       "alerts": [
         {
@@ -2315,12 +2291,12 @@
           "owner": "Existing Command Center / owner alert receiver",
           "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
           "deliveryStatus": "pending-unverified",
-          "checkedAt": "2026-12-01T15:15:37.406Z"
+          "checkedAt": "2026-12-01T15:30:37.723Z"
         }
       ],
       "actualSilenceObserved": false,
       "fresh": true,
-      "expiresAt": "2026-12-01T15:45:37.406000+00:00",
+      "expiresAt": "2026-12-01T16:00:37.723000+00:00",
       "green": false
     }
   },
@@ -2343,24 +2319,24 @@
       "owner": "Existing Command Center / owner alert receiver",
       "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
       "deliveryStatus": "pending-unverified",
-      "checkedAt": "2026-12-01T15:15:37.406Z"
+      "checkedAt": "2026-12-01T15:30:37.723Z"
     }
   ],
   "receipts": [
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "9b375ace5758f5e2be55b9ec9bcd201b5f02fbe1",
+      "sourceCommit": "18f24c7df49db875b5478a560bf4d8ffd75c89e6",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T15:25:43.355815+00:00",
+      "observedAt": "2026-12-01T15:33:16.804569+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46680306885",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46680306885",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2382,22 +2358,22 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46680306885"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "fb3385e8d611fad1394ebdd4aa340261e7a35462",
+      "sourceCommit": "1b3bd47a912862b923140ce5eaa81b6098b9ba74",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T15:06:33.956Z",
+      "observedAt": "2026-12-01T15:31:19.094Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46675016963",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46675016963/artifacts/15501758524",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46679260948",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46679260948/artifacts/15504343214",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2410,56 +2386,55 @@
         "desktop/home: photo-credit-below12px",
         "phone/home: photo-credit-below12px"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46675016963/artifacts/15501708385",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46675016963/artifacts/15501708385",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46679260948/artifacts/15504208455",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46679260948/artifacts/15504208455",
       "pageUrls": [
-        "https://www.loveourlistings.com/",
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
-        "https://www.loveourlistings.com/journal/"
+        "https://www.loveourlistings.com/journal/",
+        "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
+        "https://www.loveourlistings.com/"
       ]
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "7a412d069d79523103f049cc2d5c90edd8911864",
+      "sourceCommit": "18f24c7df49db875b5478a560bf4d8ffd75c89e6",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T15:12:06.881858+00:00",
+      "observedAt": "2026-12-01T15:27:37.516337+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676195733",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676195733/artifacts/15502538943",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46679270927",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46679270927/artifacts/15505486547",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": false,
+      "fresh": true,
       "findings": [
         "publisher-item-check-valves-held; intake-continues",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676054054",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46678714092",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "308e43a27bcf72db4bdfccec726e8785025b18c5",
+      "sourceCommit": "18f24c7df49db875b5478a560bf4d8ffd75c89e6",
       "check": "role:independent-watchdog",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T15:15:37.406Z",
+      "observedAt": "2026-12-01T15:30:37.723Z",
       "actorId": "loveourlistings-independent-vercel-watchdog",
       "executionProvider": "Vercel Functions / Cron",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
-      "runRef": "vercel:dpl_JAo1JHQTMzfDU2wAtyeu9g6jMkHo:dc9e64e0-3dd1-4af9-b8c8-fda915054a38",
+      "runRef": "vercel:dpl_5C2VnKoEBias54UgrLZrxLighZpW:c782abc8-193e-44ae-bf73-6ced0ed9fe94",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
@@ -2472,7 +2447,7 @@
         "supervisor-reports-unresolved-failures",
         "actual-owner-alert-delivery-unverified"
       ],
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46673822819",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46676195733",
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "ownerDeliveryRef": null,
       "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
