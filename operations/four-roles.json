@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-01T21:01:31.567840+00:00",
+  "checkedAt": "2026-12-01T21:07:40.210885+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "eef6ccad96790ffc952ed8dd8b585cd1b82edb6a",
+    "sourceCommit": "d92ae0949ec9771fd7fd68d58361b3ee7910f71f",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-01T21:01:16.512847+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744053397",
+      "checkedAt": "2026-12-01T21:07:24.344448+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46745191011",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "9b48c56101ff273fa0ca7f2a63cc60f3e2368d3a",
+        "sourceCommit": "808497d962713ab352784dcc98c65650d91d81fe",
         "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
@@ -43,12 +43,12 @@
       "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-01T21:01:16.512847+00:00",
+        "checkedAt": "2026-12-01T21:07:24.344448+00:00",
         "runtimeState": "running",
         "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
-        "feedsHealthy": 5,
-        "feedItemsParsed": 100,
+        "feedsHealthy": 4,
+        "feedItemsParsed": 79,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -57,6 +57,10 @@
           {
             "sourceId": "christies-property",
             "reason": "DTD/entity declarations rejected"
+          },
+          {
+            "sourceId": "google-luxury",
+            "reason": "HTTP 429"
           }
         ],
         "sourceDispositions": [
@@ -94,18 +98,16 @@
           },
           {
             "sourceId": "google-luxury",
+            "itemsParsed": 0,
+            "parseRejected": 0,
+            "dispositions": {}
+          },
+          {
+            "sourceId": "google-waterfront",
             "itemsParsed": 30,
             "parseRejected": 0,
             "dispositions": {
               "discovery-original-link-required": 30
-            }
-          },
-          {
-            "sourceId": "google-waterfront",
-            "itemsParsed": 21,
-            "parseRejected": 0,
-            "dispositions": {
-              "discovery-original-link-required": 21
             }
           },
           {
@@ -119,16 +121,15 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 1,
+        "newCandidatesDiscovered": 0,
         "candidatesConsidered": 15,
         "inScopeQueueCandidates": 14,
-        "attemptedThisRun": 1,
-        "skippedThisRun": 14,
+        "attemptedThisRun": 0,
+        "skippedThisRun": 15,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 11,
-          "attempt-failed": 1,
-          "retry-cooldown": 2
+          "retry-cooldown": 3
         },
         "newFeaturesStored": 0,
         "verifiedPublicationsThisRun": 0,
@@ -159,18 +160,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/ski-retreat-colorado-vail-mirada-1238871631",
-            "sourceId": "robb-property",
-            "title": "This $36 Million Vail Retreat Has Its Own Hyperbaric Chamber and Oxygenated Rooms",
-            "collection": "mansions",
-            "outcome": "attempt-failed",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-02T03:00:51.481362+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/cesare-rovatti-designed-tuscan-villa-for-sale-1238836783",
             "sourceId": "robb-property",
             "title": "An 11-Acre Estate by Acclaimed Italian Designer Cesare Rovatti Can Now Be Yours for $4.3 Million",
@@ -195,10 +184,10 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
             "sourceId": "sothebys-property",
-            "title": "Inside a Singular Waterfront Villa in Palm Beach",
-            "collection": "waterfront",
+            "title": "Inside a Hidden Hills Hideaway",
+            "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -207,10 +196,10 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
             "sourceId": "sothebys-property",
-            "title": "Inside a Hidden Hills Hideaway",
-            "collection": "mansions",
+            "title": "Inside a Singular Waterfront Villa in Palm Beach",
+            "collection": "waterfront",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -313,12 +302,24 @@
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/ski-retreat-colorado-vail-mirada-1238871631",
+            "sourceId": "robb-property",
+            "title": "This $36 Million Vail Retreat Has Its Own Hyperbaric Chamber and Oxygenated Rooms",
+            "collection": "mansions",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-02T03:00:51.481362+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
           }
         ]
       },
       "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-01T21:31:16.512847+00:00",
+      "expiresAt": "2026-12-01T21:37:24.344448+00:00",
       "green": false
     },
     "visual": {
@@ -1894,13 +1895,13 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-01T20:49:09.512148+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46741894133",
+      "checkedAt": "2026-12-01T21:01:44.127939+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744241401",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "8939ac0abe5eafc8a8d33830f264ec09845527bc",
+        "sourceCommit": "808497d962713ab352784dcc98c65650d91d81fe",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
@@ -1908,7 +1909,7 @@
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46741722121"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744053397"
       },
       "verified": false,
       "status": "failed",
@@ -1918,18 +1919,18 @@
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46741722121",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46741722121",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744053397",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744053397",
       "publisherOutcome": "no-eligible-content",
-      "publisherReceiptAgeSeconds": 28.90441,
+      "publisherReceiptAgeSeconds": 28.390643,
       "publisherOperationalStatus": "no-eligible-content",
       "queueProgress": {
-        "checkedAt": "2026-12-01T20:48:41.169490+00:00",
+        "checkedAt": "2026-12-01T21:01:16.512847+00:00",
         "runtimeState": "running",
         "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 99,
+        "feedItemsParsed": 100,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -1956,9 +1957,9 @@
             "itemsParsed": 10,
             "parseRejected": 0,
             "dispositions": {
-              "candidate-admitted": 3,
+              "candidate-admitted": 4,
               "not-individual-property": 4,
-              "already-published": 3
+              "already-published": 2
             }
           },
           {
@@ -1983,10 +1984,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 20,
+            "itemsParsed": 21,
             "parseRejected": 0,
             "dispositions": {
-              "discovery-original-link-required": 20
+              "discovery-original-link-required": 21
             }
           },
           {
@@ -2000,14 +2001,15 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 0,
-        "candidatesConsidered": 14,
-        "inScopeQueueCandidates": 13,
-        "attemptedThisRun": 0,
+        "newCandidatesDiscovered": 1,
+        "candidatesConsidered": 15,
+        "inScopeQueueCandidates": 14,
+        "attemptedThisRun": 1,
         "skippedThisRun": 14,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 11,
+          "attempt-failed": 1,
           "retry-cooldown": 2
         },
         "newFeaturesStored": 0,
@@ -2039,15 +2041,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Hidden Hills Hideaway",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/ski-retreat-colorado-vail-mirada-1238871631",
+            "sourceId": "robb-property",
+            "title": "This $36 Million Vail Retreat Has Its Own Hyperbaric Chamber and Oxygenated Rooms",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
+            "outcome": "attempt-failed",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-02T03:00:51.481362+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2087,15 +2089,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/juilliard-carriage-house-new-york-manhattan-1238844109",
-            "sourceId": "robb-property",
-            "title": "The Juilliard School\u2019s Namesake Family Built This $18 Million N.Y.C. Carriage House in 1893",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Hidden Hills Hideaway",
             "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2123,9 +2125,9 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/juilliard-carriage-house-new-york-manhattan-1238844109",
             "sourceId": "robb-property",
-            "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
+            "title": "The Juilliard School\u2019s Namesake Family Built This $18 Million N.Y.C. Carriage House in 1893",
             "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -2143,6 +2145,18 @@
             "failedAttempts": 1,
             "checks": 1,
             "nextAttemptAt": "2026-12-02T01:04:04.090662+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
+            "sourceId": "robb-property",
+            "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
@@ -2185,9 +2199,9 @@
         ]
       },
       "apiAccessReceipt": {
-        "runId": "46741722121",
+        "runId": "46744053397",
         "status": "passed",
-        "checkedAt": "2026-12-01T20:48:15.554452+00:00"
+        "checkedAt": "2026-12-01T21:00:49.410742+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
@@ -2201,7 +2215,7 @@
           "status": "done",
           "checkedAt": "2026-12-01T15:26:39.305272+00:00"
         },
-        "ageSeconds": 19450.462914,
+        "ageSeconds": 20205.291587,
         "inspectionRequired": true,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
@@ -2209,7 +2223,7 @@
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "15b534dc7747ccb8bf96c7473e9f8b0386506006",
+        "sourceCommit": "8939ac0abe5eafc8a8d33830f264ec09845527bc",
         "trigger": "workflow_dispatch"
       },
       "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
@@ -2221,10 +2235,10 @@
         "christies-property"
       ],
       "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46738477650",
-        "checkedAt": "2026-12-01T20:34:11.394Z",
+        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46743082585",
+        "checkedAt": "2026-12-01T20:55:49.185Z",
         "status": "failed",
-        "artifactId": 15537630547
+        "artifactId": 15539278880
       },
       "checksExecuted": [
         "actual publisher run and durable receipt pairing",
@@ -2234,9 +2248,9 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 15538121976,
+      "artifactId": 15538243923,
       "fresh": true,
-      "expiresAt": "2026-12-01T21:19:09.512148+00:00",
+      "expiresAt": "2026-12-01T21:31:44.127939+00:00",
       "green": false
     },
     "watchdog": {
@@ -2334,17 +2348,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "9b48c56101ff273fa0ca7f2a63cc60f3e2368d3a",
+      "sourceCommit": "808497d962713ab352784dcc98c65650d91d81fe",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T21:01:16.512847+00:00",
+      "observedAt": "2026-12-01T21:07:24.344448+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744053397",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744053397",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46745191011",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46745191011",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2366,7 +2380,7 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744053397"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46745191011"
     },
     {
       "site": "loveourlistings.com",
@@ -2405,17 +2419,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "8939ac0abe5eafc8a8d33830f264ec09845527bc",
+      "sourceCommit": "808497d962713ab352784dcc98c65650d91d81fe",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T20:49:09.512148+00:00",
+      "observedAt": "2026-12-01T21:01:44.127939+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46741894133",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46741894133/artifacts/15538121976",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744241401",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744241401/artifacts/15538243923",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2428,7 +2442,7 @@
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46741722121",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46744053397",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
