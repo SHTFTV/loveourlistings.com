@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-01T09:14:02.760095+00:00",
+  "checkedAt": "2026-12-01T09:20:05.994948+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "7f3a7835478707c3402ff94c34a160c093738e09",
+    "sourceCommit": "a28ccca7dbbc97d926cdb64f34155a216903c671",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-01T09:12:24.173449+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46613932895",
+      "checkedAt": "2026-12-01T09:19:48.690475+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46615249559",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "ce16a2077e3e4ade97c90cc7eb425dd51f2b5d40",
+        "sourceCommit": "a35bdbbf71e97b9774f35acf296611c313e15c60",
         "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
@@ -40,15 +40,15 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "published-and-verified-with-blockers",
+      "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-01T09:12:24.173449+00:00",
+        "checkedAt": "2026-12-01T09:19:48.690475+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 107,
+        "feedItemsParsed": 94,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -102,10 +102,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 28,
-            "parseRejected": 2,
+            "itemsParsed": 15,
+            "parseRejected": 0,
             "dispositions": {
-              "discovery-original-link-required": 28
+              "discovery-original-link-required": 15
             }
           },
           {
@@ -113,26 +113,24 @@
             "itemsParsed": 29,
             "parseRejected": 1,
             "dispositions": {
-              "candidate-admitted": 1,
-              "already-published": 9,
+              "already-published": 10,
               "not-individual-property": 4,
               "outside-lookback": 15
             }
           }
         ],
-        "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 15,
-        "inScopeQueueCandidates": 14,
-        "attemptedThisRun": 1,
+        "newCandidatesDiscovered": 0,
+        "candidatesConsidered": 14,
+        "inScopeQueueCandidates": 13,
+        "attemptedThisRun": 0,
         "skippedThisRun": 14,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 11,
-          "stored-awaiting-verification": 1,
           "retry-cooldown": 2
         },
-        "newFeaturesStored": 1,
-        "verifiedPublicationsThisRun": 1,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -172,18 +170,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.countrylife.co.uk/property/cotswolds/we-did-forget-to-fill-the-heating-oil-tank-on-a-regular-basis-plum-sykes-on-her-first-country-house-in-the-queen-of-the-cotswolds",
-            "sourceId": "countrylife-property",
-            "title": "'The cottage was tiny \u2014 there were only two bedrooms': Plum Sykes on her first country house in the 'Queen of the Cotswolds'",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
             "sourceId": "robb-property",
             "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
@@ -196,10 +182,10 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
             "sourceId": "sothebys-property",
-            "title": "Inside a Singular Waterfront Villa in Palm Beach",
-            "collection": "waterfront",
+            "title": "Inside a Hidden Hills Hideaway",
+            "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -208,10 +194,10 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-hidden-hills-hideaway",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
             "sourceId": "sothebys-property",
-            "title": "Inside a Hidden Hills Hideaway",
-            "collection": "mansions",
+            "title": "Inside a Singular Waterfront Villa in Palm Beach",
+            "collection": "waterfront",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -317,9 +303,9 @@
           }
         ]
       },
-      "operationalStatus": "published-and-verified-with-blockers",
+      "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-01T09:42:24.173449+00:00",
+      "expiresAt": "2026-12-01T09:49:48.690475+00:00",
       "green": false
     },
     "visual": {
@@ -327,20 +313,20 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-01T08:54:33.712Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611178302",
+      "checkedAt": "2026-12-01T09:14:33.574Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46614402203",
       "trigger": "workflow_dispatch",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611042243"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46613932895"
       },
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "8faea19693221be5800af01049f6c224ed2359eb",
+        "sourceCommit": "7f3a7835478707c3402ff94c34a160c093738e09",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -370,8 +356,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/nps-rockefeller-preserve-1.jpg",
-                "alt": "Timber bench overlooking Phelps Lake and forested mountain slopes through branches",
+                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+                "alt": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm",
                 "native": [
                   1600,
                   900
@@ -380,6 +366,48 @@
                 "rendered": [
                   775,
                   436
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
+                "alt": "",
+                "native": [
+                  430,
+                  550
+                ],
+                "loaded": true,
+                "rendered": [
+                  14,
+                  19
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/source-properties/nps-rockefeller-preserve-1.jpg",
+                "alt": "Timber bench overlooking Phelps Lake and forested mountain slopes through branches",
+                "native": [
+                  1600,
+                  900
+                ],
+                "loaded": true,
+                "rendered": [
+                  170,
+                  96
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
+                "alt": "",
+                "native": [
+                  430,
+                  550
+                ],
+                "loaded": true,
+                "rendered": [
+                  14,
+                  19
                 ],
                 "fit": "contain"
               },
@@ -438,34 +466,6 @@
                   19
                 ],
                 "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/4f3135725613aebab2b7.jpg",
-                "alt": "Low chairs and a sofa face a fireplace set into a pale wall at 45 Seaview Drive",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  170,
-                  96
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  14,
-                  19
-                ],
-                "fit": "contain"
               }
             ],
             "captionFontSizes": [
@@ -479,7 +479,7 @@
             ]
           },
           "screenshot": "desktop-home.jpg",
-          "screenshotSha256": "9239b8c7082fec81930dbe1c5f1e6e996deff895ee6a694e50c24180dca3ebbc"
+          "screenshotSha256": "8d68948f8639f5efc22975e1713836d9feee4b844b9bbb209f6029328afb9a16"
         },
         {
           "page": "journal",
@@ -504,8 +504,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
-                "alt": "Outdoor sofas and chairs beside the glass railing on the rooftop terrace at 725 Middle River Drive",
+                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+                "alt": "'The cottage was tiny \u2014 there were only two bedrooms': Plum Sykes on her first country house in the 'Queen of the Cotswolds'",
                 "native": [
                   1600,
                   900
@@ -522,27 +522,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "9bbf8c724bee15274dcae51f2bf29304dda5132d19885b356a2b104a1000d1a7"
+          "screenshotSha256": "5a1a257fd52f3ae0ac28c352c7764ca4647cee67dfd83015fd1cf79c1194d4e5"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-19-970ec155ac/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: The roof at 725 Middle River Drive has room for company | Love Our Listings",
-            "h1": "We Love This Listing: The roof at 725 Middle River Drive has room for company",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-19-970ec155ac/",
-            "description": "A broad terrace above this Fort Lauderdale house offers a second gathering place away from the pool and dock.",
-            "ogTitle": "We Love This Listing: The roof at 725 Middle River Drive has room for company | Love Our Listings",
-            "ogDescription": "A broad terrace above this Fort Lauderdale house offers a second gathering place away from the pool and dock.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
-            "twitterTitle": "We Love This Listing: The roof at 725 Middle River Drive has room for company | Love Our Listings",
-            "twitterDescription": "A broad terrace above this Fort Lauderdale house offers a second gathering place away from the pool and dock.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
+            "title": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
+            "h1": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
+            "description": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
+            "ogTitle": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
+            "ogDescription": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+            "twitterTitle": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
+            "twitterDescription": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -589,8 +589,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
-                "alt": "Outdoor sofas and chairs beside the glass railing on the rooftop terrace at 725 Middle River Drive",
+                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+                "alt": "we love mansions 2026 12 01 7f65089c2e",
                 "native": [
                   1600,
                   900
@@ -607,23 +607,33 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/e850b94c16a58456125f.jpg",
+            "src": "/images/source-properties/32336717a24ff8f6fc2c.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Outdoor sofas and chairs beside the glass railing on the rooftop terrace at 725 Middle River Drive"
+            "alt": "we love mansions 2026 12 01 7f65089c2e"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "f497aba1f81805ce762d9afd9a8f4c62e2c2e47dfa5b26a959daf67dbb4e389b",
+          "screenshotSha256": "5e5acd38733f8c91106f9703c61e21efcd42f8091b8577139e09e2701b793483",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 520
+              "textLength": 298
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 418
+              "textLength": 287
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 268
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 269
             },
             {
               "fontSize": 16,
@@ -673,8 +683,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/nps-rockefeller-preserve-1.jpg",
-                "alt": "Timber bench overlooking Phelps Lake and forested mountain slopes through branches",
+                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+                "alt": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm",
                 "native": [
                   1600,
                   900
@@ -683,6 +693,20 @@
                 "rendered": [
                   350,
                   197
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
+                "alt": "",
+                "native": [
+                  430,
+                  550
+                ],
+                "loaded": true,
+                "rendered": [
+                  14,
+                  19
                 ],
                 "fit": "contain"
               }
@@ -695,7 +719,7 @@
             ]
           },
           "screenshot": "phone-home.jpg",
-          "screenshotSha256": "dd42106adaef1272e852a77902def86d8704e0b8eefd8aed649a67d9abe7c183"
+          "screenshotSha256": "ff1edce14f6b471f7161db2aff269615858352316474f43f2dc69e8674367628"
         },
         {
           "page": "journal",
@@ -734,8 +758,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
-                "alt": "Outdoor sofas and chairs beside the glass railing on the rooftop terrace at 725 Middle River Drive",
+                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+                "alt": "'The cottage was tiny \u2014 there were only two bedrooms': Plum Sykes on her first country house in the 'Queen of the Cotswolds'",
                 "native": [
                   1600,
                   900
@@ -748,8 +772,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/6ea46c4ff27254cc65da.jpg",
-                "alt": "Palm trees flank the white symmetrical facade and hedged front lawn at 200 Via Palma",
+                "src": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
+                "alt": "Outdoor sofas and chairs beside the glass railing on the rooftop terrace at 725 Middle River Drive",
                 "native": [
                   1600,
                   900
@@ -766,27 +790,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "65c49684e4328bd87c705691e8cf0593fa38ee6d8f90c601f26130a54510f118"
+          "screenshotSha256": "1aed81197ae853ffaf73bd5bd09747f1919b60ee0b06b4a25ea60c3688756098"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-19-970ec155ac/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: The roof at 725 Middle River Drive has room for company | Love Our Listings",
-            "h1": "We Love This Listing: The roof at 725 Middle River Drive has room for company",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-19-970ec155ac/",
-            "description": "A broad terrace above this Fort Lauderdale house offers a second gathering place away from the pool and dock.",
-            "ogTitle": "We Love This Listing: The roof at 725 Middle River Drive has room for company | Love Our Listings",
-            "ogDescription": "A broad terrace above this Fort Lauderdale house offers a second gathering place away from the pool and dock.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
-            "twitterTitle": "We Love This Listing: The roof at 725 Middle River Drive has room for company | Love Our Listings",
-            "twitterDescription": "A broad terrace above this Fort Lauderdale house offers a second gathering place away from the pool and dock.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
+            "title": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
+            "h1": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
+            "description": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
+            "ogTitle": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
+            "ogDescription": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+            "twitterTitle": "We Love This Listing: Cherry Hill\u2019s Small-Scale Cotswold Charm | Love Our Listings",
+            "twitterDescription": "Plum Sykes\u2019s Country Life recollection of a two-bedroom rental on the Hilles House estate puts modest proportions ahead of country-house grandeur.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -833,8 +857,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/e850b94c16a58456125f.jpg",
-                "alt": "Outdoor sofas and chairs beside the glass railing on the rooftop terrace at 725 Middle River Drive",
+                "src": "https://www.loveourlistings.com/images/source-properties/32336717a24ff8f6fc2c.jpg",
+                "alt": "we love mansions 2026 12 01 7f65089c2e",
                 "native": [
                   1600,
                   900
@@ -851,28 +875,28 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/e850b94c16a58456125f.jpg",
+            "src": "/images/source-properties/32336717a24ff8f6fc2c.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Outdoor sofas and chairs beside the glass railing on the rooftop terrace at 725 Middle River Drive"
+            "alt": "we love mansions 2026 12 01 7f65089c2e"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "f82f893fc6f68f1da7b3fa62ff7002f2d4538c6158dd39bbc9bf0a63fe9317f7",
+          "screenshotSha256": "23898cc295dc587918b823932ab04e670c14642f76c0381ebb1fb140020f30c3",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 520
+              "textLength": 298
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 418
+              "textLength": 287
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 258
+              "textLength": 268
             }
           ],
           "bodyScreenshot": "phone-article-body.jpg"
@@ -888,11 +912,18 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-mansions-2026-11-19-970ec155ac",
-        "publishedAt": "2026-11-30T08:18:33-07:00",
-        "image": "/images/source-properties/e850b94c16a58456125f.jpg"
+        "slug": "we-love-mansions-2026-12-01-7f65089c2e",
+        "publishedAt": "2026-12-01T02:11:33-07:00",
+        "image": "/images/source-properties/32336717a24ff8f6fc2c.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-mansions-2026-12-01-7f65089c2e",
+          "image": "/images/source-properties/32336717a24ff8f6fc2c.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-mansions-2026-11-19-970ec155ac",
           "image": "/images/source-properties/e850b94c16a58456125f.jpg",
@@ -1839,10 +1870,10 @@
           "status": "passed"
         }
       ],
-      "artifactId": 15469385168,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611178302/artifacts/15467424636",
+      "artifactId": 15470105502,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46614402203/artifacts/15469279955",
       "fresh": true,
-      "expiresAt": "2026-12-01T09:24:33.712000+00:00",
+      "expiresAt": "2026-12-01T09:44:33.574000+00:00",
       "green": false
     },
     "supervisor": {
@@ -2198,10 +2229,10 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "watchdog",
-      "checkedAt": "2026-12-01T09:00:37.867Z",
-      "runId": "881949c1-4e0e-43ee-95bd-3b7645c285c8",
+      "checkedAt": "2026-12-01T09:15:37.239Z",
+      "runId": "f39e67b5-4dc3-43ca-9553-28f9c8ee7a92",
       "runUrl": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "runRef": "vercel:dpl_AMKsZpNC4MuAeAJA5o8CyhoGVy3m:881949c1-4e0e-43ee-95bd-3b7645c285c8",
+      "runRef": "vercel:dpl_2HETN4FpEJUbrjpYKsodQFve3GkF:f39e67b5-4dc3-43ca-9553-28f9c8ee7a92",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "trigger": "managed-scheduler",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
@@ -2213,7 +2244,7 @@
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "61428e11ea8e8dbe4589da802ea87d202a0c004e",
+        "sourceCommit": "a35bdbbf71e97b9774f35acf296611c313e15c60",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "status": "failed",
@@ -2226,8 +2257,8 @@
         "supervisor-reports-unresolved-failures"
       ],
       "workerAndSupervisorSilentDetection": true,
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611994360",
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611185206",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46613932895",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46613089500",
       "ownerAlertDelivery": {
         "verified": false,
         "receiptUrl": null,
@@ -2238,7 +2269,7 @@
       },
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "probeRunId": "881949c1-4e0e-43ee-95bd-3b7645c285c8",
+      "probeRunId": "f39e67b5-4dc3-43ca-9553-28f9c8ee7a92",
       "probeScope": "Private labeled controlled heartbeat test, not a production outage or publication recovery",
       "alerts": [
         {
@@ -2255,12 +2286,12 @@
           "owner": "Existing Command Center / owner alert receiver",
           "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
           "deliveryStatus": "pending-unverified",
-          "checkedAt": "2026-12-01T09:00:37.867Z"
+          "checkedAt": "2026-12-01T09:15:37.239Z"
         }
       ],
       "actualSilenceObserved": false,
       "fresh": true,
-      "expiresAt": "2026-12-01T09:30:37.867000+00:00",
+      "expiresAt": "2026-12-01T09:45:37.239000+00:00",
       "green": false
     }
   },
@@ -2282,24 +2313,24 @@
       "owner": "Existing Command Center / owner alert receiver",
       "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
       "deliveryStatus": "pending-unverified",
-      "checkedAt": "2026-12-01T09:00:37.867Z"
+      "checkedAt": "2026-12-01T09:15:37.239Z"
     }
   ],
   "receipts": [
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "ce16a2077e3e4ade97c90cc7eb425dd51f2b5d40",
+      "sourceCommit": "a35bdbbf71e97b9774f35acf296611c313e15c60",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T09:12:24.173449+00:00",
+      "observedAt": "2026-12-01T09:19:48.690475+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46613932895",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46613932895",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46615249559",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46615249559",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2321,22 +2352,22 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46613932895"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46615249559"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "8faea19693221be5800af01049f6c224ed2359eb",
+      "sourceCommit": "7f3a7835478707c3402ff94c34a160c093738e09",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T08:54:33.712Z",
+      "observedAt": "2026-12-01T09:14:33.574Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611178302",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611178302/artifacts/15469385168",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46614402203",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46614402203/artifacts/15470105502",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2349,12 +2380,12 @@
         "desktop/home: photo-credit-below12px",
         "phone/home: photo-credit-below12px"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611178302/artifacts/15467424636",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611178302/artifacts/15467424636",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46614402203/artifacts/15469279955",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46614402203/artifacts/15469279955",
       "pageUrls": [
-        "https://www.loveourlistings.com/",
+        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-7f65089c2e/",
         "https://www.loveourlistings.com/journal/",
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-19-970ec155ac/"
+        "https://www.loveourlistings.com/"
       ]
     },
     {
@@ -2389,16 +2420,16 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "61428e11ea8e8dbe4589da802ea87d202a0c004e",
+      "sourceCommit": "a35bdbbf71e97b9774f35acf296611c313e15c60",
       "check": "role:independent-watchdog",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-01T09:00:37.867Z",
+      "observedAt": "2026-12-01T09:15:37.239Z",
       "actorId": "loveourlistings-independent-vercel-watchdog",
       "executionProvider": "Vercel Functions / Cron",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
-      "runRef": "vercel:dpl_AMKsZpNC4MuAeAJA5o8CyhoGVy3m:881949c1-4e0e-43ee-95bd-3b7645c285c8",
+      "runRef": "vercel:dpl_2HETN4FpEJUbrjpYKsodQFve3GkF:f39e67b5-4dc3-43ca-9553-28f9c8ee7a92",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
@@ -2410,7 +2441,7 @@
         "supervisor-reports-unresolved-failures",
         "actual-owner-alert-delivery-unverified"
       ],
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46611185206",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46613089500",
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "ownerDeliveryRef": null,
       "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
