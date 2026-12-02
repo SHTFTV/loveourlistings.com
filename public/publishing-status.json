@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:34:51.711274+00:00",
+  "updatedAt": "2026-12-02T00:40:46.746945+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,13 +7,13 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "c8b7545b56a0262c3979601a942c3c88cfe3364d",
+    "sourceCommit": "7a5f451bba257922252289d100fb0ac012f73807",
     "trigger": "workflow_dispatch"
   },
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46779240771",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46780103579",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -418,13 +418,6 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
-      "title": "Inside a Rare Napa Valley Compound",
-      "propertyId": null,
-      "collection": "acreage",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
       "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
       "propertyId": null,
       "collection": "penthouses",
@@ -441,6 +434,15 @@
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+      "propertyId": null,
+      "collection": "acreage",
+      "title": "Inside a Rare Napa Valley Compound",
+      "reason": "HTTP Error 403: Forbidden",
+      "retryStatus": "retry-cooldown",
+      "nextAttemptAt": "2026-12-02T06:34:33.195168+00:00"
     },
     {
       "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
@@ -523,7 +525,7 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-02T00:34:51.425981+00:00",
+    "checkedAt": "2026-12-02T00:40:46.575478+00:00",
     "runtimeState": "running",
     "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
@@ -602,13 +604,12 @@
     "newCandidatesDiscovered": 0,
     "candidatesConsidered": 13,
     "inScopeQueueCandidates": 12,
-    "attemptedThisRun": 1,
-    "skippedThisRun": 12,
+    "attemptedThisRun": 0,
+    "skippedThisRun": 13,
     "outcomes": {
       "not-individual-property": 1,
       "quarantined-retry-exhausted": 8,
-      "attempt-failed": 1,
-      "retry-cooldown": 3
+      "retry-cooldown": 4
     },
     "newFeaturesStored": 0,
     "verifiedPublicationsThisRun": 0,
@@ -639,18 +640,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
-        "sourceId": "sothebys-property",
-        "title": "Inside a Rare Napa Valley Compound",
-        "collection": "acreage",
-        "outcome": "attempt-failed",
-        "failedAttempts": 2,
-        "checks": 2,
-        "nextAttemptAt": "2026-12-02T06:34:33.195168+00:00",
-        "reason": "HTTP Error 403: Forbidden",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
         "sourceId": "robb-property",
         "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
@@ -672,6 +661,18 @@
         "checks": 5,
         "nextAttemptAt": null,
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+        "sourceId": "sothebys-property",
+        "title": "Inside a Rare Napa Valley Compound",
+        "collection": "acreage",
+        "outcome": "retry-cooldown",
+        "failedAttempts": 2,
+        "checks": 2,
+        "nextAttemptAt": "2026-12-02T06:34:33.195168+00:00",
+        "reason": "HTTP Error 403: Forbidden",
         "duplicateOfArticleSlug": null
       },
       {
@@ -772,49 +773,49 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-02T00:34:33.195168+00:00",
+  "lastRunAt": "2026-12-02T00:40:32.813633+00:00",
   "status": "no-eligible-content",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T00:34:33.195168+00:00",
+      "fetchedAt": "2026-12-02T00:40:32.813633+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T00:34:33.195168+00:00",
+      "fetchedAt": "2026-12-02T00:40:32.813633+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-02T00:34:33.195168+00:00",
+      "fetchedAt": "2026-12-02T00:40:32.813633+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-02T00:34:33.195168+00:00",
+      "fetchedAt": "2026-12-02T00:40:32.813633+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-02T00:34:33.195168+00:00",
+      "fetchedAt": "2026-12-02T00:40:32.813633+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-02T00:34:33.195168+00:00",
+      "fetchedAt": "2026-12-02T00:40:32.813633+00:00",
       "items": 22
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T00:34:33.195168+00:00",
+      "fetchedAt": "2026-12-02T00:40:32.813633+00:00",
       "items": 29
     }
   ],
@@ -858,7 +859,7 @@
   ],
   "googleDiscoveryItems": 0,
   "duplicatesFiltered": 118,
-  "quarantinedItems": 2,
+  "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-mansions-2026-12-01-488599b32c",
