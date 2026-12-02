@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:17:49.925989+00:00",
+  "updatedAt": "2026-12-02T17:24:05.013881+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,13 +7,13 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "1ed944d7442d45da3c3de76c588a2754a3b4f5b3",
+    "sourceCommit": "33746bb3559485a25b9cdb09ddce63efa34c94a4",
     "trigger": "workflow_dispatch"
   },
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46932301209",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46932727946",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -508,13 +508,6 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
-      "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
-      "propertyId": null,
-      "collection": "mansions",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
-    },
-    {
       "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/holly-madison-los-angeles-estate-price-cut-1238874529",
       "propertyId": null,
       "collection": "mansions",
@@ -522,6 +515,15 @@
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "retry-cooldown",
       "nextAttemptAt": "2026-12-02T22:00:43.670043+00:00"
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "retry-cooldown",
+      "nextAttemptAt": "2026-12-02T23:17:13.149452+00:00"
     }
   ],
   "health": "degraded",
@@ -532,7 +534,7 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-02T17:17:49.566250+00:00",
+    "checkedAt": "2026-12-02T17:24:04.732806+00:00",
     "runtimeState": "running",
     "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
@@ -611,13 +613,12 @@
     "newCandidatesDiscovered": 0,
     "candidatesConsidered": 14,
     "inScopeQueueCandidates": 13,
-    "attemptedThisRun": 1,
-    "skippedThisRun": 13,
+    "attemptedThisRun": 0,
+    "skippedThisRun": 14,
     "outcomes": {
       "not-individual-property": 1,
       "quarantined-retry-exhausted": 8,
-      "retry-cooldown": 4,
-      "attempt-failed": 1
+      "retry-cooldown": 5
     },
     "newFeaturesStored": 0,
     "verifiedPublicationsThisRun": 0,
@@ -768,18 +769,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
-        "sourceId": "robb-property",
-        "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
-        "collection": "mansions",
-        "outcome": "attempt-failed",
-        "failedAttempts": 4,
-        "checks": 4,
-        "nextAttemptAt": "2026-12-02T23:17:13.149452+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/holly-madison-los-angeles-estate-price-cut-1238874529",
         "sourceId": "robb-property",
         "title": "Holly Madison\u2019s Former L.A. Home Relists for a Reduced $9 Million",
@@ -790,52 +779,64 @@
         "nextAttemptAt": "2026-12-02T22:00:43.670043+00:00",
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+        "sourceId": "robb-property",
+        "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
+        "collection": "mansions",
+        "outcome": "retry-cooldown",
+        "failedAttempts": 4,
+        "checks": 4,
+        "nextAttemptAt": "2026-12-02T23:17:13.149452+00:00",
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-02T17:17:13.149452+00:00",
+  "lastRunAt": "2026-12-02T17:23:32.475093+00:00",
   "status": "no-eligible-content",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:17:13.149452+00:00",
+      "fetchedAt": "2026-12-02T17:23:32.475093+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:17:13.149452+00:00",
+      "fetchedAt": "2026-12-02T17:23:32.475093+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-02T17:17:13.149452+00:00",
+      "fetchedAt": "2026-12-02T17:23:32.475093+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-02T17:17:13.149452+00:00",
+      "fetchedAt": "2026-12-02T17:23:32.475093+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:17:13.149452+00:00",
+      "fetchedAt": "2026-12-02T17:23:32.475093+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:17:13.149452+00:00",
+      "fetchedAt": "2026-12-02T17:23:32.475093+00:00",
       "items": 30
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:17:13.149452+00:00",
+      "fetchedAt": "2026-12-02T17:23:32.475093+00:00",
       "items": 29
     }
   ],
@@ -879,7 +880,7 @@
   ],
   "googleDiscoveryItems": 0,
   "duplicatesFiltered": 133,
-  "quarantinedItems": 2,
+  "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-acreage-2026-11-30-4c4aa2bb0a",
