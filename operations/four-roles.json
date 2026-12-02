@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-02T09:04:28.114444+00:00",
+  "checkedAt": "2026-12-02T09:10:36.325726+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "c812d4aa15fe0b7372c677bf36b57bee7cbf8077",
+    "sourceCommit": "01c95d62787b7c07d9a4e30fd529b02b33142f7f",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-02T09:02:42.673340+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46846848243",
+      "checkedAt": "2026-12-02T09:10:19.161250+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46848171632",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "c795089017c4cfe3a038762ca87393b1e9d2ab0d",
+        "sourceCommit": "dcc40511feedd682ad2262cf0d161ffdfbe93e83",
         "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
@@ -40,15 +40,15 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "published-and-verified-with-blockers",
+      "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-02T09:02:42.673340+00:00",
+        "checkedAt": "2026-12-02T09:10:19.161250+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 98,
+        "feedItemsParsed": 109,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -102,10 +102,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 19,
+            "itemsParsed": 30,
             "parseRejected": 0,
             "dispositions": {
-              "discovery-original-link-required": 19
+              "discovery-original-link-required": 30
             }
           },
           {
@@ -113,27 +113,24 @@
             "itemsParsed": 29,
             "parseRejected": 1,
             "dispositions": {
-              "candidate-admitted": 1,
-              "already-published": 9,
+              "already-published": 10,
               "not-individual-property": 4,
               "outside-lookback": 15
             }
           }
         ],
-        "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 14,
-        "inScopeQueueCandidates": 13,
-        "attemptedThisRun": 2,
-        "skippedThisRun": 12,
+        "newCandidatesDiscovered": 0,
+        "candidatesConsidered": 13,
+        "inScopeQueueCandidates": 12,
+        "attemptedThisRun": 0,
+        "skippedThisRun": 13,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 8,
-          "stored-awaiting-verification": 1,
-          "retry-cooldown": 3,
-          "attempt-failed": 1
+          "retry-cooldown": 4
         },
-        "newFeaturesStored": 1,
-        "verifiedPublicationsThisRun": 1,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -161,18 +158,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.countrylife.co.uk/property/a-cambridgeshire-address-with-star-quality-for-sale",
-            "sourceId": "countrylife-property",
-            "title": "The pretty Cambridgeshire cottage where Sir David Attenborough's Oscar-winning brother once lived is for sale",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
             "sourceId": "sothebys-property",
             "title": "Inside a Rare Napa Valley Compound",
@@ -197,18 +182,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Singular Waterfront Villa in Palm Beach",
-            "collection": "waterfront",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
             "sourceId": "robb-property",
             "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
@@ -218,6 +191,18 @@
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Singular Waterfront Villa in Palm Beach",
+            "collection": "waterfront",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
@@ -281,18 +266,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/ski-retreat-colorado-vail-mirada-1238871631",
-            "sourceId": "robb-property",
-            "title": "This $36 Million Vail Retreat Has Its Own Hyperbaric Chamber and Oxygenated Rooms",
-            "collection": "mansions",
-            "outcome": "attempt-failed",
-            "failedAttempts": 3,
-            "checks": 3,
-            "nextAttemptAt": "2026-12-02T15:02:00.754240+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
             "sourceId": "robb-property",
             "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
@@ -303,12 +276,24 @@
             "nextAttemptAt": "2026-12-02T11:08:27.552513+00:00",
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/ski-retreat-colorado-vail-mirada-1238871631",
+            "sourceId": "robb-property",
+            "title": "This $36 Million Vail Retreat Has Its Own Hyperbaric Chamber and Oxygenated Rooms",
+            "collection": "mansions",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-02T15:02:00.754240+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
           }
         ]
       },
-      "operationalStatus": "published-and-verified-with-blockers",
+      "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-02T09:32:42.673340+00:00",
+      "expiresAt": "2026-12-02T09:40:19.161250+00:00",
       "green": false
     },
     "visual": {
@@ -316,20 +301,20 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-02T08:45:18.005Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46843999920",
+      "checkedAt": "2026-12-02T09:05:11.066Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46847320155",
       "trigger": "workflow_dispatch",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46843851805"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46846848243"
       },
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "724a20c74bf5864e7e8f72ab9385d1e153ae26a6",
+        "sourceCommit": "dcc40511feedd682ad2262cf0d161ffdfbe93e83",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -359,8 +344,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/0c60d1f40179f6a300b2.jpg",
-                "alt": "Palm trees divide the broad paved entrance court at 633 Picacho Lane",
+                "src": "https://www.loveourlistings.com/images/source-properties/f48b956045b962fd0a8c.jpg",
+                "alt": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection",
                 "native": [
                   1600,
                   900
@@ -369,6 +354,34 @@
                 "rendered": [
                   775,
                   436
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
+                "alt": "",
+                "native": [
+                  430,
+                  550
+                ],
+                "loaded": true,
+                "rendered": [
+                  14,
+                  19
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/source-properties/0c60d1f40179f6a300b2.jpg",
+                "alt": "Palm trees divide the broad paved entrance court at 633 Picacho Lane",
+                "native": [
+                  1600,
+                  900
+                ],
+                "loaded": true,
+                "rendered": [
+                  170,
+                  96
                 ],
                 "fit": "contain"
               },
@@ -417,34 +430,6 @@
               {
                 "src": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
                 "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  170,
-                  96
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  14,
-                  19
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/5dc4e75b0eb38700ca03.jpg",
-                "alt": "The gridded tower at 432 Park Avenue rises above neighboring Manhattan buildings, photographed from the Top of the Rock",
                 "native": [
                   1600,
                   900
@@ -482,7 +467,7 @@
             ]
           },
           "screenshot": "desktop-home.jpg",
-          "screenshotSha256": "0ec210c4790b0ddd5abab7704fd5a0dae022f81c56d48c047c4339726881c9cb"
+          "screenshotSha256": "f336e75914682e95a0f04a89e8b160498be309a4086fc0f07ca880560950b87f"
         },
         {
           "page": "journal",
@@ -507,8 +492,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
-                "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace",
+                "src": "https://www.loveourlistings.com/images/source-properties/f48b956045b962fd0a8c.jpg",
+                "alt": "The pretty Cambridgeshire cottage where Sir David Attenborough's Oscar-winning brother once lived is for sale",
                 "native": [
                   1600,
                   900
@@ -525,27 +510,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "3ab1f21542c52416ae9809c4673234bc5cc8dcd7f011641c786a2dc9e0ad4cf7"
+          "screenshotSha256": "f1829b8e9c7fe6671d056e264a4e084e270fd96584b40c2e69582c81757af731"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-02-5ab0bdf285/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
-            "h1": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
-            "description": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
-            "ogTitle": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
-            "ogDescription": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
-            "twitterTitle": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
-            "twitterDescription": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
+            "title": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection | Love Our Listings",
+            "h1": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-02-5ab0bdf285/",
+            "description": "Opposite Midsummer Common, No 9, Brunswick Walk pairs a listed Georgian setting with a walled courtyard and a reported link to Richard Attenborough\u2019s earliest days.",
+            "ogTitle": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection | Love Our Listings",
+            "ogDescription": "Opposite Midsummer Common, No 9, Brunswick Walk pairs a listed Georgian setting with a walled courtyard and a reported link to Richard Attenborough\u2019s earliest days.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/f48b956045b962fd0a8c.jpg",
+            "twitterTitle": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection | Love Our Listings",
+            "twitterDescription": "Opposite Midsummer Common, No 9, Brunswick Walk pairs a listed Georgian setting with a walled courtyard and a reported link to Richard Attenborough\u2019s earliest days.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/f48b956045b962fd0a8c.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -592,8 +577,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
-                "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace",
+                "src": "https://www.loveourlistings.com/images/source-properties/f48b956045b962fd0a8c.jpg",
+                "alt": "we love mansions 2026 12 02 5ab0bdf285",
                 "native": [
                   1600,
                   900
@@ -610,23 +595,33 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/32f559628236fcc4217f.jpg",
+            "src": "/images/source-properties/f48b956045b962fd0a8c.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace"
+            "alt": "we love mansions 2026 12 02 5ab0bdf285"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "ad1658285a4266964a0ad7ffde867de4877619f3172eb3aa49604c4cf685f8e4",
+          "screenshotSha256": "9e1dcee7cfe78725c22ed8463a5e597497229bdd9c1bf99ba07b5c654d07f836",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 380
+              "textLength": 308
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 472
+              "textLength": 330
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 302
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 337
             },
             {
               "fontSize": 16,
@@ -662,8 +657,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/0c60d1f40179f6a300b2.jpg",
-                "alt": "Palm trees divide the broad paved entrance court at 633 Picacho Lane",
+                "src": "https://www.loveourlistings.com/images/source-properties/f48b956045b962fd0a8c.jpg",
+                "alt": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection",
                 "native": [
                   1600,
                   900
@@ -698,7 +693,7 @@
             ]
           },
           "screenshot": "phone-home.jpg",
-          "screenshotSha256": "274747f2c85da3f79caa08ef51521c99a763b3557d352ae062302005d8513d6b"
+          "screenshotSha256": "f0e72a475c5b04c3d4025a1fef84265aa159dd2da13686131645b2b3a1e3bfca"
         },
         {
           "page": "journal",
@@ -737,8 +732,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
-                "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace",
+                "src": "https://www.loveourlistings.com/images/source-properties/f48b956045b962fd0a8c.jpg",
+                "alt": "The pretty Cambridgeshire cottage where Sir David Attenborough's Oscar-winning brother once lived is for sale",
                 "native": [
                   1600,
                   900
@@ -751,8 +746,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/07b5b4571890337bea26.jpg",
-                "alt": "May 2023 street photograph of the deep blue door framed by pale columns at 280 Westbourne Park Road",
+                "src": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
+                "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace",
                 "native": [
                   1600,
                   900
@@ -769,27 +764,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "d51bdd8965eda2f3124820cbdaff54575efb3391335960ef9ffd2d865757821b"
+          "screenshotSha256": "c314f05475abf560b78ae2dbddde8a05057442bff431b1973ee768d7e9badd74"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-02-5ab0bdf285/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
-            "h1": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
-            "description": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
-            "ogTitle": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
-            "ogDescription": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
-            "twitterTitle": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home | Love Our Listings",
-            "twitterDescription": "The 1965 hillside house has a sunken living room, a dining deck among the trees and a winding garden laid out by Kenneth Nakaba.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/32f559628236fcc4217f.jpg",
+            "title": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection | Love Our Listings",
+            "h1": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-02-5ab0bdf285/",
+            "description": "Opposite Midsummer Common, No 9, Brunswick Walk pairs a listed Georgian setting with a walled courtyard and a reported link to Richard Attenborough\u2019s earliest days.",
+            "ogTitle": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection | Love Our Listings",
+            "ogDescription": "Opposite Midsummer Common, No 9, Brunswick Walk pairs a listed Georgian setting with a walled courtyard and a reported link to Richard Attenborough\u2019s earliest days.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/f48b956045b962fd0a8c.jpg",
+            "twitterTitle": "We Love This Listing: A Georgian Cambridge House with an Attenborough Connection | Love Our Listings",
+            "twitterDescription": "Opposite Midsummer Common, No 9, Brunswick Walk pairs a listed Georgian setting with a walled courtyard and a reported link to Richard Attenborough\u2019s earliest days.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/f48b956045b962fd0a8c.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -840,18 +835,23 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/32f559628236fcc4217f.jpg",
+            "src": "/images/source-properties/f48b956045b962fd0a8c.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace"
+            "alt": "we love mansions 2026 12 02 5ab0bdf285"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "0dde4be2b4d7790b903036b687e9b5ebb8f3144d76a5129f3c79b5308a86884a",
+          "screenshotSha256": "96824e28aaabbf4b04288d735ff7006b30c7d41c588afa9b86624ba934112bff",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 380
+              "textLength": 308
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 330
             }
           ],
           "bodyScreenshot": "phone-article-body.jpg"
@@ -867,11 +867,18 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-mansions-2026-11-30-e2f011bcda",
-        "publishedAt": "2026-12-01T08:25:00-07:00",
-        "image": "/images/source-properties/32f559628236fcc4217f.jpg"
+        "slug": "we-love-mansions-2026-12-02-5ab0bdf285",
+        "publishedAt": "2026-12-02T02:02:00-07:00",
+        "image": "/images/source-properties/f48b956045b962fd0a8c.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-mansions-2026-12-02-5ab0bdf285",
+          "image": "/images/source-properties/f48b956045b962fd0a8c.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-mansions-2026-11-30-e2f011bcda",
           "image": "/images/source-properties/32f559628236fcc4217f.jpg",
@@ -1874,10 +1881,10 @@
           "status": "passed"
         }
       ],
-      "artifactId": 15586415125,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46843999920/artifacts/15585397202",
+      "artifactId": 15587781931,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46847320155/artifacts/15587752022",
       "fresh": true,
-      "expiresAt": "2026-12-02T09:15:18.005000+00:00",
+      "expiresAt": "2026-12-02T09:35:11.066000+00:00",
       "green": false
     },
     "supervisor": {
@@ -2316,17 +2323,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "c795089017c4cfe3a038762ca87393b1e9d2ab0d",
+      "sourceCommit": "dcc40511feedd682ad2262cf0d161ffdfbe93e83",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-02T09:02:42.673340+00:00",
+      "observedAt": "2026-12-02T09:10:19.161250+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46846848243",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46846848243",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46848171632",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46848171632",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2348,22 +2355,22 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46846848243"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46848171632"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "724a20c74bf5864e7e8f72ab9385d1e153ae26a6",
+      "sourceCommit": "dcc40511feedd682ad2262cf0d161ffdfbe93e83",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-02T08:45:18.005Z",
+      "observedAt": "2026-12-02T09:05:11.066Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46843999920",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46843999920/artifacts/15586415125",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46847320155",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46847320155/artifacts/15587781931",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2376,11 +2383,11 @@
         "desktop/home: photo-credit-below12px",
         "phone/home: photo-credit-below12px"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46843999920/artifacts/15585397202",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46843999920/artifacts/15585397202",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46847320155/artifacts/15587752022",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46847320155/artifacts/15587752022",
       "pageUrls": [
+        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-02-5ab0bdf285/",
         "https://www.loveourlistings.com/",
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
         "https://www.loveourlistings.com/journal/"
       ]
     },
