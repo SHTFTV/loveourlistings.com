@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:59:10.430315+00:00",
+  "updatedAt": "2026-12-02T01:05:16.466748+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,13 +7,13 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "5322ce281b8daed9604815662e89c5186d171670",
+    "sourceCommit": "17d0ea55cfd7a413e20aea5d5cc37994ad39abe0",
     "trigger": "workflow_dispatch"
   },
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46782643090",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46783496390",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -473,12 +473,10 @@
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+      "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
       "propertyId": null,
       "collection": "penthouses",
-      "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-02T01:04:04.090662+00:00"
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
@@ -525,12 +523,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-02T00:59:10.119071+00:00",
+    "checkedAt": "2026-12-02T01:05:16.298762+00:00",
     "runtimeState": "running",
     "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
-    "feedsHealthy": 5,
-    "feedItemsParsed": 109,
+    "feedsHealthy": 4,
+    "feedItemsParsed": 71,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -539,6 +537,10 @@
       {
         "sourceId": "christies-property",
         "reason": "DTD/entity declarations rejected"
+      },
+      {
+        "sourceId": "google-luxury",
+        "reason": "HTTP 429"
       }
     ],
     "sourceDispositions": [
@@ -576,18 +578,16 @@
       },
       {
         "sourceId": "google-luxury",
-        "itemsParsed": 30,
+        "itemsParsed": 0,
         "parseRejected": 0,
-        "dispositions": {
-          "discovery-original-link-required": 30
-        }
+        "dispositions": {}
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 30,
+        "itemsParsed": 22,
         "parseRejected": 0,
         "dispositions": {
-          "discovery-original-link-required": 30
+          "discovery-original-link-required": 22
         }
       },
       {
@@ -604,12 +604,13 @@
     "newCandidatesDiscovered": 0,
     "candidatesConsidered": 13,
     "inScopeQueueCandidates": 12,
-    "attemptedThisRun": 0,
-    "skippedThisRun": 13,
+    "attemptedThisRun": 1,
+    "skippedThisRun": 12,
     "outcomes": {
       "not-individual-property": 1,
       "quarantined-retry-exhausted": 8,
-      "retry-cooldown": 4
+      "retry-cooldown": 3,
+      "attempt-failed": 1
     },
     "newFeaturesStored": 0,
     "verifiedPublicationsThisRun": 0,
@@ -716,10 +717,10 @@
         "sourceId": "robb-property",
         "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
         "collection": "penthouses",
-        "outcome": "retry-cooldown",
-        "failedAttempts": 1,
-        "checks": 1,
-        "nextAttemptAt": "2026-12-02T01:04:04.090662+00:00",
+        "outcome": "attempt-failed",
+        "failedAttempts": 2,
+        "checks": 2,
+        "nextAttemptAt": "2026-12-02T07:04:52.762344+00:00",
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
@@ -773,49 +774,49 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-02T00:58:51.884554+00:00",
+  "lastRunAt": "2026-12-02T01:04:52.762344+00:00",
   "status": "no-eligible-content",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T00:58:51.884554+00:00",
+      "fetchedAt": "2026-12-02T01:04:52.762344+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T00:58:51.884554+00:00",
+      "fetchedAt": "2026-12-02T01:04:52.762344+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-02T00:58:51.884554+00:00",
+      "fetchedAt": "2026-12-02T01:04:52.762344+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-02T00:58:51.884554+00:00",
+      "fetchedAt": "2026-12-02T01:04:52.762344+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
-      "status": "ok",
-      "fetchedAt": "2026-12-02T00:58:51.884554+00:00",
-      "items": 30
+      "status": "error",
+      "fetchedAt": "2026-12-02T01:04:52.762344+00:00",
+      "items": 0
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-02T00:58:51.884554+00:00",
-      "items": 30
+      "fetchedAt": "2026-12-02T01:04:52.762344+00:00",
+      "items": 22
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T00:58:51.884554+00:00",
+      "fetchedAt": "2026-12-02T01:04:52.762344+00:00",
       "items": 29
     }
   ],
@@ -858,8 +859,8 @@
     }
   ],
   "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 126,
-  "quarantinedItems": 1,
+  "duplicatesFiltered": 88,
+  "quarantinedItems": 2,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-mansions-2026-12-01-488599b32c",
