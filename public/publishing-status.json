@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:23:11.034233+00:00",
+  "updatedAt": "2026-12-02T15:30:12.056861+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,13 +7,13 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "4c46ef0e01b09ccb4b1095026afd3f06f5783217",
+    "sourceCommit": "5f008d4596ef85cf56221b6d13b240cbf373438e",
     "trigger": "workflow_dispatch"
   },
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46912463630",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46914064693",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -436,6 +436,15 @@
       "nextAttemptAt": null
     },
     {
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+      "propertyId": null,
+      "collection": "acreage",
+      "title": "Inside a Rare Napa Valley Compound",
+      "reason": "HTTP Error 403: Forbidden",
+      "retryStatus": "retry-cooldown",
+      "nextAttemptAt": "2026-12-02T18:44:17.624698+00:00"
+    },
+    {
       "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
       "propertyId": null,
       "collection": "waterfront",
@@ -461,15 +470,6 @@
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
-    },
-    {
-      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
-      "propertyId": null,
-      "collection": "acreage",
-      "title": "Inside a Rare Napa Valley Compound",
-      "reason": "HTTP Error 403: Forbidden",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-02T18:44:17.624698+00:00"
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
@@ -525,12 +525,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-02T15:22:11.933379+00:00",
+    "checkedAt": "2026-12-02T15:30:11.911275+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 99,
+    "feedItemsParsed": 100,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -558,8 +558,8 @@
         "parseRejected": 0,
         "dispositions": {
           "not-individual-property": 5,
-          "candidate-admitted": 4,
-          "already-published": 1
+          "candidate-admitted": 3,
+          "already-published": 2
         }
       },
       {
@@ -584,10 +584,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 20,
+        "itemsParsed": 21,
         "parseRejected": 0,
         "dispositions": {
-          "discovery-original-link-required": 20
+          "discovery-original-link-required": 21
         }
       },
       {
@@ -601,19 +601,18 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 1,
-    "candidatesConsidered": 15,
-    "inScopeQueueCandidates": 14,
-    "attemptedThisRun": 2,
+    "newCandidatesDiscovered": 0,
+    "candidatesConsidered": 13,
+    "inScopeQueueCandidates": 12,
+    "attemptedThisRun": 0,
     "skippedThisRun": 13,
     "outcomes": {
       "not-individual-property": 1,
       "quarantined-retry-exhausted": 8,
-      "stored-awaiting-verification": 2,
       "retry-cooldown": 4
     },
-    "newFeaturesStored": 2,
-    "verifiedPublicationsThisRun": 2,
+    "newFeaturesStored": 0,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -665,15 +664,15 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.ekaestates.com/single-post/october-2026-market-report-two-montecito-estates-top-50-million-as-a-summerland-polo-ranch-sells-f",
-        "sourceId": "reviewed-ekaestates",
-        "title": "The reception room at Far Afield gives the garden a front-row seat",
+        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+        "sourceId": "sothebys-property",
+        "title": "Inside a Rare Napa Valley Compound",
         "collection": "acreage",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
+        "outcome": "retry-cooldown",
+        "failedAttempts": 4,
+        "checks": 4,
+        "nextAttemptAt": "2026-12-02T18:44:17.624698+00:00",
+        "reason": "HTTP Error 403: Forbidden",
         "duplicateOfArticleSlug": null
       },
       {
@@ -710,18 +709,6 @@
         "checks": 5,
         "nextAttemptAt": null,
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
-        "sourceId": "sothebys-property",
-        "title": "Inside a Rare Napa Valley Compound",
-        "collection": "acreage",
-        "outcome": "retry-cooldown",
-        "failedAttempts": 4,
-        "checks": 4,
-        "nextAttemptAt": "2026-12-02T18:44:17.624698+00:00",
-        "reason": "HTTP Error 403: Forbidden",
         "duplicateOfArticleSlug": null
       },
       {
@@ -783,64 +770,52 @@
         "nextAttemptAt": "2026-12-02T17:12:05.066070+00:00",
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/ski-retreat-colorado-vail-mirada-1238871631",
-        "sourceId": "robb-property",
-        "title": "This $36 Million Vail Retreat Has Its Own Hyperbaric Chamber and Oxygenated Rooms",
-        "collection": "mansions",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 4,
-        "checks": 5,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-02T15:21:36.352299+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-02T15:29:41.006503+00:00",
+  "status": "no-eligible-content",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T15:21:36.352299+00:00",
+      "fetchedAt": "2026-12-02T15:29:41.006503+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T15:21:36.352299+00:00",
+      "fetchedAt": "2026-12-02T15:29:41.006503+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-02T15:21:36.352299+00:00",
+      "fetchedAt": "2026-12-02T15:29:41.006503+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-02T15:21:36.352299+00:00",
+      "fetchedAt": "2026-12-02T15:29:41.006503+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-02T15:21:36.352299+00:00",
+      "fetchedAt": "2026-12-02T15:29:41.006503+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-02T15:21:36.352299+00:00",
-      "items": 20
+      "fetchedAt": "2026-12-02T15:29:41.006503+00:00",
+      "items": 21
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T15:21:36.352299+00:00",
+      "fetchedAt": "2026-12-02T15:29:41.006503+00:00",
       "items": 29
     }
   ],
@@ -853,9 +828,9 @@
     },
     {
       "name": "mansions",
-      "eligible": 6,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 5,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "penthouses",
@@ -871,9 +846,9 @@
     },
     {
       "name": "acreage",
-      "eligible": 2,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 1,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "beach-properties",
@@ -882,8 +857,8 @@
       "status": "blocked-eligible-property"
     }
   ],
-  "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 120,
+  "googleDiscoveryItems": 1,
+  "duplicatesFiltered": 123,
   "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
