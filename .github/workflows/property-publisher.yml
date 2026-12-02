@@ -131,20 +131,6 @@ jobs:
             printf '\n```\n' >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      - name: Continue existing bounded automatic recovery even when a property is held
-        if: always()
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          python3 scripts/continue-recovery.py
-          git config user.name SHTFTV
-          git config user.email 264305872+SHTFTV@users.noreply.github.com
-          git add operations/recovery-handoff.json public/automatic-recovery.json
-          if ! git diff --cached --quiet; then
-            git commit -m 'Record same-publisher automatic recovery handoff'
-            git push origin HEAD:main
-          fi
-
       - name: Recover stale visual checker and supervisor without duplicating publishers
         if: always()
         env:
