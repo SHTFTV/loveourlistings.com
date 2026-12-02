@@ -104,7 +104,12 @@ def main(root=ROOT,fetch=get,now=None):
  archive_records=load_reviewed(root);archive_queue=state.setdefault('archiveMediaRepairQueue',{});archive_policy=cfg.get('retryPolicy',{});archive_attempted=0
  for a in state['articles']:
   record=archive_records.get(a['source']['url'])
-  if not record or not record.get('archiveMediaRepair') or (a.get('sourceImage',{}).get('width')==1600 and a.get('sourceImage',{}).get('height')==900):continue
+  if not record or not record.get('archiveMediaRepair'):continue
+  current_image=a.get('sourceImage') or {}
+  expected_image=record.get('replaceImageSha256')
+  if expected_image:
+   if expected_image!=current_image.get('imageSha256'):continue
+  elif current_image.get('width')==1600 and current_image.get('height')==900:continue
   tracker=archive_queue.setdefault(a['slug'],{});revision=hashlib.sha256(json.dumps(record,sort_keys=True).encode()).hexdigest();changed=tracker.get('revision')!=revision
   cooling=bool(tracker.get('lastAttemptAt') and now-datetime.fromisoformat(tracker['lastAttemptAt'])<timedelta(hours=archive_policy.get('cooldownHours',6)))
   if not changed and (tracker.get('attempts',0)>=archive_policy.get('maxAttempts',5) or cooling):
@@ -119,6 +124,9 @@ def main(root=ROOT,fetch=get,now=None):
     if actual!=reviewed.get('qaContentHash'):raise MediaUnavailable('Archive media QA must bind exact unchanged editorial content')
    tracker.update(status='verified',lastError=None)
    a.update(image=media['imageUrl'],imageAlt=media['sourceImageAlt'],imageCredit=media['credit'],sourceImage=media)
+   for citation in reviewed.get('supportingSources',[]):
+    supporting=a['source'].setdefault('supportingSources',[])
+    if citation not in supporting:supporting.append(citation)
    report.setdefault('mediaRepairs',[]).append({'slug':a['slug'],'image':a['image'],'publishedAt':a['publishedAt'],'sourceUrl':a['source']['url'],'originalImageUrl':media['originalImageUrl'],'nativeWidth':media['originalWidth'],'nativeHeight':media['originalHeight']})
   except Exception as e:
    tracker.update(status='retry',lastError=str(e));report.setdefault('publicationBlocks',[]).append({'sourceUrl':a['source']['url'],'title':a['title'],'reason':'Archive media repair: '+str(e)})

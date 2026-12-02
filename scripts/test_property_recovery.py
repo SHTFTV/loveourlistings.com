@@ -88,6 +88,24 @@ class ArchiveMediaRepair(unittest.TestCase):
    self.assertEqual(report['articles'],[]);self.assertEqual(report['status'],'built-for-media-repair');self.assertEqual(len(report['mediaRepairs']),1)
    after=json.loads((root/'operations/publisher-state.json').read_text())['articles'];self.assertEqual(len(after),1);self.assertEqual(after[0]['publishedAt'],original_date);self.assertEqual(after[0]['image'],repaired['imageUrl'])
 
+ def test_hash_bound_repair_replaces_correct_size_image_once(self):
+  from publish_properties import feature
+  from rss_runtime import parse_feed
+  with tempfile.TemporaryDirectory() as tmp:
+   root=Path(tmp);TestPublisher().fixture(root,[])
+   raw=rss('Malibu Home With a Private Observatory','https://robbreport.com/home','An ocean-view residence pairs organic modernism with sweeping coastal views.')
+   item=parse_feed(raw,DIRECT,NOW)[0][0];a=feature(item,'waterfront',NOW,{'timezone':'America/Vancouver','version':7},MEDIA);a['sourceImage']={**MEDIA,'width':1600,'height':900,'imageSha256':'old'}
+   original_date=a['publishedAt'];state={'articles':[a],'runs':[{'productionVerified':True,'articles':[{'slug':a['slug']}]}],'quarantine':[],'discovery':[]}
+   (root/'operations/publisher-state.json').write_text(json.dumps(state));(root/'operations/reviewed-properties.json').write_text(json.dumps({'items':{item['url']:{'archiveMediaRepair':True,'replaceImageSha256':'old','supportingSources':[{'name':'License','url':'https://license.example'}],'summaryHash':item['summaryHash'],'mediaOnly':True}}}))
+   repaired={**MEDIA,'imageSha256':'new','width':1600,'height':900,'originalWidth':2151,'originalHeight':1200,'originalImageUrl':'https://source.example/original.jpg','sourceImageAlt':'Same property','imageUrl':'/images/source-properties/repaired.jpg'}
+   with patch('publish_properties.reviewed_media',return_value=repaired):report=main(root,lambda _:b'',NOW)
+   self.assertEqual(report['articles'],[]);self.assertEqual(report['status'],'built-for-media-repair');self.assertEqual(len(report['mediaRepairs']),1)
+   after=json.loads((root/'operations/publisher-state.json').read_text())['articles'];self.assertEqual(len(after),1);self.assertEqual(after[0]['publishedAt'],original_date);self.assertEqual(after[0]['image'],repaired['imageUrl'])
+   self.assertEqual(after[0]['source']['supportingSources'],[{'name':'License','url':'https://license.example'}])
+   with patch('publish_properties.reviewed_media') as resolver:
+    with self.assertRaisesRegex(RuntimeError,'All direct property sources failed'):main(root,lambda _:b'',NOW)
+   resolver.assert_not_called()
+
 class ArchiveRepairRetryBound(unittest.TestCase):
  def test_failed_archive_media_is_cooled_and_exhausted_without_repeated_fetch(self):
   from publish_properties import feature
