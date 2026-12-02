@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-02T13:15:53.705281+00:00",
+  "checkedAt": "2026-12-02T13:22:13.249515+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "4b5fab08ee8855b0e6ad3fe9dd2d815b4978032a",
+    "sourceCommit": "c1b35f2eb733c28ff34106e2bbcbdbcf47b8b3a8",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-02T13:15:37.570488+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889466326",
+      "checkedAt": "2026-12-02T13:21:54.927711+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46890522082",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "3c366110ee2e2634af505a3c5cee14819f68aa81",
+        "sourceCommit": "6ee325762854a6576dad264bb6dc5d8abf1af833",
         "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
@@ -43,12 +43,12 @@
       "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-02T13:15:37.570488+00:00",
+        "checkedAt": "2026-12-02T13:21:54.927711+00:00",
         "runtimeState": "running",
         "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
-        "feedsHealthy": 5,
-        "feedItemsParsed": 99,
+        "feedsHealthy": 4,
+        "feedItemsParsed": 79,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -57,6 +57,10 @@
           {
             "sourceId": "christies-property",
             "reason": "DTD/entity declarations rejected"
+          },
+          {
+            "sourceId": "google-luxury",
+            "reason": "HTTP 429"
           }
         ],
         "sourceDispositions": [
@@ -94,18 +98,16 @@
           },
           {
             "sourceId": "google-luxury",
+            "itemsParsed": 0,
+            "parseRejected": 0,
+            "dispositions": {}
+          },
+          {
+            "sourceId": "google-waterfront",
             "itemsParsed": 30,
             "parseRejected": 0,
             "dispositions": {
               "discovery-original-link-required": 30
-            }
-          },
-          {
-            "sourceId": "google-waterfront",
-            "itemsParsed": 20,
-            "parseRejected": 0,
-            "dispositions": {
-              "discovery-original-link-required": 20
             }
           },
           {
@@ -122,13 +124,12 @@
         "newCandidatesDiscovered": 0,
         "candidatesConsidered": 13,
         "inScopeQueueCandidates": 12,
-        "attemptedThisRun": 1,
-        "skippedThisRun": 12,
+        "attemptedThisRun": 0,
+        "skippedThisRun": 13,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 8,
-          "retry-cooldown": 3,
-          "attempt-failed": 1
+          "retry-cooldown": 4
         },
         "newFeaturesStored": 0,
         "verifiedPublicationsThisRun": 0,
@@ -151,18 +152,6 @@
             "sourceId": "robb-property",
             "title": "This $5.2 Million Scottish Castle on 134 Waterfront Acres Comes With Two Private Islands",
             "collection": "waterfront",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
-            "sourceId": "robb-property",
-            "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
-            "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -195,6 +184,18 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
+            "sourceId": "robb-property",
+            "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
             "sourceId": "sothebys-property",
             "title": "Inside a Singular Waterfront Villa in Palm Beach",
@@ -204,18 +205,6 @@
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
-            "sourceId": "robb-property",
-            "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
-            "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -231,14 +220,14 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
             "sourceId": "robb-property",
-            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+            "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
             "collection": "penthouses",
-            "outcome": "attempt-failed",
-            "failedAttempts": 4,
-            "checks": 4,
-            "nextAttemptAt": "2026-12-02T19:15:18.091817+00:00",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
@@ -251,6 +240,18 @@
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+            "sourceId": "robb-property",
+            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+            "collection": "penthouses",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": "2026-12-02T19:15:18.091817+00:00",
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
@@ -294,7 +295,7 @@
       },
       "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-02T13:45:37.570488+00:00",
+      "expiresAt": "2026-12-02T13:51:54.927711+00:00",
       "green": false
     },
     "visual": {
@@ -1892,13 +1893,13 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-02T13:03:50.678821+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887464435",
+      "checkedAt": "2026-12-02T13:16:03.796019+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889620900",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "eb4c1f857f44d010b8aa70f9f24e6dcf1d726c3d",
+        "sourceCommit": "6ee325762854a6576dad264bb6dc5d8abf1af833",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
@@ -1906,7 +1907,7 @@
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887243957"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889466326"
       },
       "verified": false,
       "status": "failed",
@@ -1916,18 +1917,18 @@
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887243957",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887243957",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889466326",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889466326",
       "publisherOutcome": "no-eligible-content",
-      "publisherReceiptAgeSeconds": 28.149187,
+      "publisherReceiptAgeSeconds": 26.72725,
       "publisherOperationalStatus": "no-eligible-content",
       "queueProgress": {
-        "checkedAt": "2026-12-02T13:03:23.172572+00:00",
+        "checkedAt": "2026-12-02T13:15:37.570488+00:00",
         "runtimeState": "running",
         "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
-        "feedsHealthy": 3,
-        "feedItemsParsed": 49,
+        "feedsHealthy": 5,
+        "feedItemsParsed": 99,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -1936,14 +1937,6 @@
           {
             "sourceId": "christies-property",
             "reason": "DTD/entity declarations rejected"
-          },
-          {
-            "sourceId": "google-luxury",
-            "reason": "HTTP 503"
-          },
-          {
-            "sourceId": "google-waterfront",
-            "reason": "HTTP 503"
           }
         ],
         "sourceDispositions": [
@@ -1981,15 +1974,19 @@
           },
           {
             "sourceId": "google-luxury",
-            "itemsParsed": 0,
+            "itemsParsed": 30,
             "parseRejected": 0,
-            "dispositions": {}
+            "dispositions": {
+              "discovery-original-link-required": 30
+            }
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 0,
+            "itemsParsed": 20,
             "parseRejected": 0,
-            "dispositions": {}
+            "dispositions": {
+              "discovery-original-link-required": 20
+            }
           },
           {
             "sourceId": "countrylife-property",
@@ -2005,12 +2002,13 @@
         "newCandidatesDiscovered": 0,
         "candidatesConsidered": 13,
         "inScopeQueueCandidates": 12,
-        "attemptedThisRun": 0,
-        "skippedThisRun": 13,
+        "attemptedThisRun": 1,
+        "skippedThisRun": 12,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 8,
-          "retry-cooldown": 4
+          "retry-cooldown": 3,
+          "attempt-failed": 1
         },
         "newFeaturesStored": 0,
         "verifiedPublicationsThisRun": 0,
@@ -2117,10 +2115,10 @@
             "sourceId": "robb-property",
             "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
             "collection": "penthouses",
-            "outcome": "retry-cooldown",
-            "failedAttempts": 3,
-            "checks": 3,
-            "nextAttemptAt": "2026-12-02T13:09:20.577503+00:00",
+            "outcome": "attempt-failed",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": "2026-12-02T19:15:18.091817+00:00",
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
@@ -2175,9 +2173,9 @@
         ]
       },
       "apiAccessReceipt": {
-        "runId": "46887243957",
+        "runId": "46889466326",
         "status": "passed",
-        "checkedAt": "2026-12-02T13:02:37.570914+00:00"
+        "checkedAt": "2026-12-02T13:15:16.075073+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
@@ -2191,7 +2189,7 @@
           "status": "done",
           "checkedAt": "2026-12-02T09:03:41.892734+00:00"
         },
-        "ageSeconds": 14511.844069,
+        "ageSeconds": 15244.487883,
         "inspectionRequired": true,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
@@ -2199,7 +2197,7 @@
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "85724077ebcc3a24fc8a550b2574b2718cdac009",
+        "sourceCommit": "eb4c1f857f44d010b8aa70f9f24e6dcf1d726c3d",
         "trigger": "workflow_dispatch"
       },
       "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-02-5ab0bdf285/",
@@ -2208,15 +2206,13 @@
       "sourceCount": 7,
       "sourceFailures": [
         "mansion-global",
-        "christies-property",
-        "google-luxury",
-        "google-waterfront"
+        "christies-property"
       ],
       "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46884247624",
-        "checkedAt": "2026-12-02T12:45:41.391Z",
+        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887453693",
+        "checkedAt": "2026-12-02T13:04:09.422Z",
         "status": "failed",
-        "artifactId": 15603133102
+        "artifactId": 15608571729
       },
       "checksExecuted": [
         "actual publisher run and durable receipt pairing",
@@ -2226,9 +2222,9 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 15606307508,
+      "artifactId": 15608188218,
       "fresh": true,
-      "expiresAt": "2026-12-02T13:33:50.678821+00:00",
+      "expiresAt": "2026-12-02T13:46:03.796019+00:00",
       "green": false
     },
     "watchdog": {
@@ -2326,17 +2322,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "3c366110ee2e2634af505a3c5cee14819f68aa81",
+      "sourceCommit": "6ee325762854a6576dad264bb6dc5d8abf1af833",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-02T13:15:37.570488+00:00",
+      "observedAt": "2026-12-02T13:21:54.927711+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889466326",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889466326",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46890522082",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46890522082",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2358,7 +2354,7 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889466326"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46890522082"
     },
     {
       "site": "loveourlistings.com",
@@ -2389,25 +2385,25 @@
       "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887453693/artifacts/15608821257",
       "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887453693/artifacts/15608821257",
       "pageUrls": [
-        "https://www.loveourlistings.com/",
+        "https://www.loveourlistings.com/journal/",
         "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-02-5ab0bdf285/",
-        "https://www.loveourlistings.com/journal/"
+        "https://www.loveourlistings.com/"
       ]
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "eb4c1f857f44d010b8aa70f9f24e6dcf1d726c3d",
+      "sourceCommit": "6ee325762854a6576dad264bb6dc5d8abf1af833",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-02T13:03:50.678821+00:00",
+      "observedAt": "2026-12-02T13:16:03.796019+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887464435",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887464435/artifacts/15606307508",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889620900",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889620900/artifacts/15608188218",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2420,7 +2416,7 @@
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887243957",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46889466326",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
