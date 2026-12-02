@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-02T15:24:02.077972+00:00",
+  "checkedAt": "2026-12-02T15:30:31.016924+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "54e5c665e3a45656415e012f27701b1cd3763ecc",
+    "sourceCommit": "d209d4ba47fd6fa22729c0fe58c3e1e3284f43e3",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-02T15:22:11.933379+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46913533702",
+      "checkedAt": "2026-12-02T15:30:11.911275+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46915142157",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "4c46ef0e01b09ccb4b1095026afd3f06f5783217",
+        "sourceCommit": "5f008d4596ef85cf56221b6d13b240cbf373438e",
         "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
@@ -40,15 +40,15 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "published-and-verified-with-blockers",
+      "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-02T15:22:11.933379+00:00",
+        "checkedAt": "2026-12-02T15:30:11.911275+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 99,
+        "feedItemsParsed": 100,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -76,8 +76,8 @@
             "parseRejected": 0,
             "dispositions": {
               "not-individual-property": 5,
-              "candidate-admitted": 4,
-              "already-published": 1
+              "candidate-admitted": 3,
+              "already-published": 2
             }
           },
           {
@@ -102,10 +102,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 20,
+            "itemsParsed": 21,
             "parseRejected": 0,
             "dispositions": {
-              "discovery-original-link-required": 20
+              "discovery-original-link-required": 21
             }
           },
           {
@@ -119,19 +119,18 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 15,
-        "inScopeQueueCandidates": 14,
-        "attemptedThisRun": 2,
+        "newCandidatesDiscovered": 0,
+        "candidatesConsidered": 13,
+        "inScopeQueueCandidates": 12,
+        "attemptedThisRun": 0,
         "skippedThisRun": 13,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 8,
-          "stored-awaiting-verification": 2,
           "retry-cooldown": 4
         },
-        "newFeaturesStored": 2,
-        "verifiedPublicationsThisRun": 2,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -183,15 +182,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.ekaestates.com/single-post/october-2026-market-report-two-montecito-estates-top-50-million-as-a-summerland-polo-ranch-sells-f",
-            "sourceId": "reviewed-ekaestates",
-            "title": "The reception room at Far Afield gives the garden a front-row seat",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Rare Napa Valley Compound",
             "collection": "acreage",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": "2026-12-02T18:44:17.624698+00:00",
+            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
@@ -228,18 +227,6 @@
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Rare Napa Valley Compound",
-            "collection": "acreage",
-            "outcome": "retry-cooldown",
-            "failedAttempts": 4,
-            "checks": 4,
-            "nextAttemptAt": "2026-12-02T18:44:17.624698+00:00",
-            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
@@ -301,24 +288,12 @@
             "nextAttemptAt": "2026-12-02T17:12:05.066070+00:00",
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/ski-retreat-colorado-vail-mirada-1238871631",
-            "sourceId": "robb-property",
-            "title": "This $36 Million Vail Retreat Has Its Own Hyperbaric Chamber and Oxygenated Rooms",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 4,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
           }
         ]
       },
-      "operationalStatus": "published-and-verified-with-blockers",
+      "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-02T15:52:11.933379+00:00",
+      "expiresAt": "2026-12-02T16:00:11.911275+00:00",
       "green": false
     },
     "visual": {
@@ -2467,17 +2442,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "4c46ef0e01b09ccb4b1095026afd3f06f5783217",
+      "sourceCommit": "5f008d4596ef85cf56221b6d13b240cbf373438e",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-02T15:22:11.933379+00:00",
+      "observedAt": "2026-12-02T15:30:11.911275+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46913533702",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46913533702",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46915142157",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46915142157",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
       "rawTrigger": "workflow_dispatch",
@@ -2499,7 +2474,7 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46913533702"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46915142157"
     },
     {
       "site": "loveourlistings.com",
@@ -2530,9 +2505,9 @@
       "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46912480487/artifacts/15623415945",
       "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46912480487/artifacts/15623415945",
       "pageUrls": [
+        "https://www.loveourlistings.com/journal/",
         "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-19-b214dcec49/",
-        "https://www.loveourlistings.com/",
-        "https://www.loveourlistings.com/journal/"
+        "https://www.loveourlistings.com/"
       ]
     },
     {
