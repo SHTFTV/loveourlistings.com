@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:03:23.448334+00:00",
+  "updatedAt": "2026-12-02T13:09:39.045175+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,13 +7,13 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "e28ea0945b643dba9baf2102e964443fa7b0903f",
+    "sourceCommit": "eb4c1f857f44d010b8aa70f9f24e6dcf1d726c3d",
     "trigger": "workflow_dispatch"
   },
   "automaticTriggerProof": {
     "verified": true,
     "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46886303826",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46887439608",
     "originEvent": "workflow_dispatch",
     "reason": "Verified repository health workflow and GitHub Actions bot"
   },
@@ -525,12 +525,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-02T13:03:23.172572+00:00",
+    "checkedAt": "2026-12-02T13:09:38.850599+00:00",
     "runtimeState": "running",
     "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
-    "feedsHealthy": 3,
-    "feedItemsParsed": 49,
+    "feedsHealthy": 5,
+    "feedItemsParsed": 109,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -539,14 +539,6 @@
       {
         "sourceId": "christies-property",
         "reason": "DTD/entity declarations rejected"
-      },
-      {
-        "sourceId": "google-luxury",
-        "reason": "HTTP 503"
-      },
-      {
-        "sourceId": "google-waterfront",
-        "reason": "HTTP 503"
       }
     ],
     "sourceDispositions": [
@@ -584,15 +576,19 @@
       },
       {
         "sourceId": "google-luxury",
-        "itemsParsed": 0,
+        "itemsParsed": 30,
         "parseRejected": 0,
-        "dispositions": {}
+        "dispositions": {
+          "discovery-original-link-required": 30
+        }
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 0,
+        "itemsParsed": 30,
         "parseRejected": 0,
-        "dispositions": {}
+        "dispositions": {
+          "discovery-original-link-required": 30
+        }
       },
       {
         "sourceId": "countrylife-property",
@@ -777,49 +773,49 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-02T13:02:39.883129+00:00",
+  "lastRunAt": "2026-12-02T13:09:10.051158+00:00",
   "status": "no-eligible-content",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T13:02:39.883129+00:00",
+      "fetchedAt": "2026-12-02T13:09:10.051158+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T13:02:39.883129+00:00",
+      "fetchedAt": "2026-12-02T13:09:10.051158+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-02T13:02:39.883129+00:00",
+      "fetchedAt": "2026-12-02T13:09:10.051158+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-02T13:02:39.883129+00:00",
+      "fetchedAt": "2026-12-02T13:09:10.051158+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
-      "status": "error",
-      "fetchedAt": "2026-12-02T13:02:39.883129+00:00",
-      "items": 0
+      "status": "ok",
+      "fetchedAt": "2026-12-02T13:09:10.051158+00:00",
+      "items": 30
     },
     {
       "id": "google-waterfront",
-      "status": "error",
-      "fetchedAt": "2026-12-02T13:02:39.883129+00:00",
-      "items": 0
+      "status": "ok",
+      "fetchedAt": "2026-12-02T13:09:10.051158+00:00",
+      "items": 30
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T13:02:39.883129+00:00",
+      "fetchedAt": "2026-12-02T13:09:10.051158+00:00",
       "items": 29
     }
   ],
@@ -862,7 +858,7 @@
     }
   ],
   "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 67,
+  "duplicatesFiltered": 127,
   "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
