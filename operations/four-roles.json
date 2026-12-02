@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-02T07:10:04.765769+00:00",
+  "checkedAt": "2026-12-02T07:16:10.183854+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-    "sourceCommit": "5cc58642a5ced5cc83312d4e59aa998a01cc59dc",
+    "sourceCommit": "c4526f263224ee3f176fda34b84a8d8e4275a1e5",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-02T07:09:49.304331+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830282806",
+      "checkedAt": "2026-12-02T07:15:53.432493+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46831131694",
       "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "29dff5366444db670df49fe693c55d2d83c8fc1c",
+        "sourceCommit": "cf5fbd0ff3a03153f81c617909dae47d7d37f730",
         "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
@@ -43,12 +43,12 @@
       "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-02T07:09:49.304331+00:00",
+        "checkedAt": "2026-12-02T07:15:53.432493+00:00",
         "runtimeState": "running",
         "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 109,
+        "feedItemsParsed": 98,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -102,10 +102,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 30,
+            "itemsParsed": 19,
             "parseRejected": 0,
             "dispositions": {
-              "discovery-original-link-required": 30
+              "discovery-original-link-required": 19
             }
           },
           {
@@ -122,13 +122,12 @@
         "newCandidatesDiscovered": 0,
         "candidatesConsidered": 13,
         "inScopeQueueCandidates": 12,
-        "attemptedThisRun": 1,
-        "skippedThisRun": 12,
+        "attemptedThisRun": 0,
+        "skippedThisRun": 13,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 8,
-          "retry-cooldown": 3,
-          "attempt-failed": 1
+          "retry-cooldown": 4
         },
         "newFeaturesStored": 0,
         "verifiedPublicationsThisRun": 0,
@@ -151,18 +150,6 @@
             "sourceId": "robb-property",
             "title": "This $5.2 Million Scottish Castle on 134 Waterfront Acres Comes With Two Private Islands",
             "collection": "waterfront",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
-            "sourceId": "robb-property",
-            "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
-            "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -195,6 +182,18 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
+            "sourceId": "robb-property",
+            "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
             "sourceId": "sothebys-property",
             "title": "Inside a Singular Waterfront Villa in Palm Beach",
@@ -204,18 +203,6 @@
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
-            "sourceId": "robb-property",
-            "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
-            "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -231,14 +218,14 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
             "sourceId": "robb-property",
-            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+            "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
             "collection": "penthouses",
-            "outcome": "attempt-failed",
-            "failedAttempts": 3,
-            "checks": 3,
-            "nextAttemptAt": "2026-12-02T13:09:20.577503+00:00",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
@@ -251,6 +238,18 @@
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+            "sourceId": "robb-property",
+            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+            "collection": "penthouses",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-02T13:09:20.577503+00:00",
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
@@ -294,7 +293,7 @@
       },
       "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-02T07:39:49.304331+00:00",
+      "expiresAt": "2026-12-02T07:45:53.432493+00:00",
       "green": false
     },
     "visual": {
@@ -302,20 +301,20 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-02T06:52:19.037Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46827950672",
+      "checkedAt": "2026-12-02T07:10:32.632Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830422992",
       "trigger": "workflow_dispatch",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46827863485"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830282806"
       },
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "31095e6ff1f8455d7e579f68630b58b6ce9c3abb",
+        "sourceCommit": "5cc58642a5ced5cc83312d4e59aa998a01cc59dc",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -832,7 +831,7 @@
             "alt": "White-brick hearth between tall windows in the redwood-lined living room at 954 Hillside Terrace"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "d7ae7ec7a653c78facd6da94cca88c6f02461c986a465989294639c914f0dae9",
+          "screenshotSha256": "0dde4be2b4d7790b903036b687e9b5ebb8f3144d76a5129f3c79b5308a86884a",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
@@ -1860,10 +1859,10 @@
           "status": "passed"
         }
       ],
-      "artifactId": 15578945989,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46827950672/artifacts/15578831192",
+      "artifactId": 15578514438,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830422992/artifacts/15578384612",
       "fresh": true,
-      "expiresAt": "2026-12-02T07:22:19.037000+00:00",
+      "expiresAt": "2026-12-02T07:40:32.632000+00:00",
       "green": false
     },
     "supervisor": {
@@ -2207,10 +2206,10 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "watchdog",
-      "checkedAt": "2026-12-02T07:00:37.238Z",
-      "runId": "a841993e-e9ab-4c9c-86c0-95c191db0487",
+      "checkedAt": "2026-12-02T07:15:37.347Z",
+      "runId": "c26b86cb-47bc-4616-b9f0-15afffcede4f",
       "runUrl": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "runRef": "vercel:dpl_GPs48Aaz1sUB3SASKvbqgLkMe1aJ:a841993e-e9ab-4c9c-86c0-95c191db0487",
+      "runRef": "vercel:dpl_8WQ8uC6Azd2LdcRYG1M4ED61nDj3:c26b86cb-47bc-4616-b9f0-15afffcede4f",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "trigger": "managed-scheduler",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
@@ -2222,7 +2221,7 @@
       "sotLoad": {
         "version": 13,
         "sha256": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
-        "sourceCommit": "da21f004b4ba2c3deb5b8572209968668b1065f8",
+        "sourceCommit": "cf5fbd0ff3a03153f81c617909dae47d7d37f730",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "status": "failed",
@@ -2235,8 +2234,8 @@
         "supervisor-reports-unresolved-failures"
       ],
       "workerAndSupervisorSilentDetection": true,
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46828643563",
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46827956703",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830282806",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46829583297",
       "ownerAlertDelivery": {
         "verified": false,
         "receiptUrl": null,
@@ -2247,7 +2246,7 @@
       },
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "probeRunId": "a841993e-e9ab-4c9c-86c0-95c191db0487",
+      "probeRunId": "c26b86cb-47bc-4616-b9f0-15afffcede4f",
       "probeScope": "Private labeled controlled heartbeat test, not a production outage or publication recovery",
       "alerts": [
         {
@@ -2264,12 +2263,12 @@
           "owner": "Existing Command Center / owner alert receiver",
           "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
           "deliveryStatus": "pending-unverified",
-          "checkedAt": "2026-12-02T07:00:37.238Z"
+          "checkedAt": "2026-12-02T07:15:37.347Z"
         }
       ],
       "actualSilenceObserved": false,
       "fresh": true,
-      "expiresAt": "2026-12-02T07:30:37.238000+00:00",
+      "expiresAt": "2026-12-02T07:45:37.347000+00:00",
       "green": false
     }
   },
@@ -2291,24 +2290,24 @@
       "owner": "Existing Command Center / owner alert receiver",
       "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
       "deliveryStatus": "pending-unverified",
-      "checkedAt": "2026-12-02T07:00:37.238Z"
+      "checkedAt": "2026-12-02T07:15:37.347Z"
     }
   ],
   "receipts": [
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "29dff5366444db670df49fe693c55d2d83c8fc1c",
+      "sourceCommit": "cf5fbd0ff3a03153f81c617909dae47d7d37f730",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-02T07:09:49.304331+00:00",
+      "observedAt": "2026-12-02T07:15:53.432493+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830282806",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830282806",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46831131694",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46831131694",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2330,22 +2329,22 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830282806"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46831131694"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "31095e6ff1f8455d7e579f68630b58b6ce9c3abb",
+      "sourceCommit": "5cc58642a5ced5cc83312d4e59aa998a01cc59dc",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-02T06:52:19.037Z",
+      "observedAt": "2026-12-02T07:10:32.632Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46827950672",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46827950672/artifacts/15578945989",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830422992",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830422992/artifacts/15578514438",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
       "rawTrigger": "workflow_dispatch",
@@ -2358,8 +2357,8 @@
         "desktop/home: photo-credit-below12px",
         "phone/home: photo-credit-below12px"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46827950672/artifacts/15578831192",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46827950672/artifacts/15578831192",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830422992/artifacts/15578384612",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46830422992/artifacts/15578384612",
       "pageUrls": [
         "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-30-e2f011bcda/",
         "https://www.loveourlistings.com/",
@@ -2398,16 +2397,16 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "da21f004b4ba2c3deb5b8572209968668b1065f8",
+      "sourceCommit": "cf5fbd0ff3a03153f81c617909dae47d7d37f730",
       "check": "role:independent-watchdog",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-02T07:00:37.238Z",
+      "observedAt": "2026-12-02T07:15:37.347Z",
       "actorId": "loveourlistings-independent-vercel-watchdog",
       "executionProvider": "Vercel Functions / Cron",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
-      "runRef": "vercel:dpl_GPs48Aaz1sUB3SASKvbqgLkMe1aJ:a841993e-e9ab-4c9c-86c0-95c191db0487",
+      "runRef": "vercel:dpl_8WQ8uC6Azd2LdcRYG1M4ED61nDj3:c26b86cb-47bc-4616-b9f0-15afffcede4f",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "loadedRevision": 13,
       "loadedHash": "547c3b136f768241883a74bb85c4085a5c7c3d8e2ca788400e731184e41d9c72",
@@ -2419,7 +2418,7 @@
         "supervisor-reports-unresolved-failures",
         "actual-owner-alert-delivery-unverified"
       ],
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46827956703",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46829583297",
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "ownerDeliveryRef": null,
       "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
