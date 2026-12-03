@@ -1,27 +1,27 @@
 {
-  "startedAt": "2026-12-02T17:56:08.125763+00:00",
+  "startedAt": "2026-12-03T13:49:15.674262+00:00",
   "sopVersion": 13,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "9a543e043f0651d13a08b41d05a056c90c67887f",
-    "trigger": "workflow_dispatch"
+    "sourceCommit": "1b2a650caf9c8910cfcea23f273cfaa9012dc570",
+    "trigger": "schedule"
   },
-  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46935074434",
+  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47119688775",
   "sources": [
     {
       "id": "sothebys-property",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:56:08.125763+00:00",
+      "fetchedAt": "2026-12-03T13:49:15.674262+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
         "candidate-admitted": 2,
-        "not-individual-property": 4,
-        "outside-lookback": 4
+        "not-individual-property": 3,
+        "outside-lookback": 5
       },
       "errors": [],
       "finalUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/"
@@ -30,14 +30,14 @@
       "id": "robb-property",
       "url": "https://robbreport.com/shelter/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:56:08.125763+00:00",
+      "fetchedAt": "2026-12-03T13:49:15.674262+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
-        "candidate-admitted": 4,
         "not-individual-property": 4,
-        "already-published": 2
+        "candidate-admitted": 5,
+        "already-published": 1
       },
       "errors": [],
       "finalUrl": "https://robbreport.com/shelter/feed/"
@@ -46,21 +46,21 @@
       "id": "mansion-global",
       "url": "https://www.mansionglobal.com/rss/luxury-real-estate-news",
       "status": "error",
-      "fetchedAt": "2026-12-02T17:56:08.125763+00:00",
+      "fetchedAt": "2026-12-03T13:49:15.674262+00:00",
       "error": "HTTP 404"
     },
     {
       "id": "christies-property",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "status": "error",
-      "fetchedAt": "2026-12-02T17:56:08.125763+00:00",
+      "fetchedAt": "2026-12-03T13:49:15.674262+00:00",
       "error": "DTD/entity declarations rejected"
     },
     {
       "id": "google-luxury",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:56:08.125763+00:00",
+      "fetchedAt": "2026-12-03T13:49:15.674262+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": true,
@@ -74,12 +74,12 @@
       "id": "google-waterfront",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:56:08.125763+00:00",
-      "items": 30,
+      "fetchedAt": "2026-12-03T13:49:15.674262+00:00",
+      "items": 19,
       "parseRejected": 0,
       "discoveryOnly": true,
       "dispositions": {
-        "discovery-original-link-required": 30
+        "discovery-original-link-required": 19
       },
       "errors": [],
       "finalUrl": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
@@ -88,35 +88,27 @@
       "id": "countrylife-property",
       "url": "https://www.countrylife.co.uk/feeds/tag/property",
       "status": "ok",
-      "fetchedAt": "2026-12-02T17:56:08.125763+00:00",
-      "items": 29,
-      "parseRejected": 1,
+      "fetchedAt": "2026-12-03T13:49:15.674262+00:00",
+      "items": 30,
+      "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
-        "already-published": 10,
-        "not-individual-property": 4,
-        "outside-lookback": 15
+        "not-individual-property": 5,
+        "already-published": 9,
+        "outside-lookback": 16
       },
-      "errors": [
-        {
-          "title": " From a Lake District hotel to one of the finest houses in Oxfordshire, here are the best properties for sale in Country Life this week ",
-          "reason": "Missing substantive source summary"
-        }
-      ],
+      "errors": [],
       "finalUrl": "https://www.countrylife.co.uk/feeds/tag/property"
     }
   ],
   "articles": [],
-  "duplicates": 133,
-  "quarantined": 1,
-  "discovered": 0,
+  "duplicates": 108,
+  "quarantined": 4,
+  "discovered": 6,
   "productionVerified": false,
   "automaticTriggerProof": {
-    "verified": true,
-    "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/46934782892",
-    "originEvent": "workflow_dispatch",
-    "reason": "Verified repository health workflow and GitHub Actions bot"
+    "verified": false,
+    "reason": "Not an automatic recovery request"
   },
   "publicationBlocks": [
     {
@@ -160,6 +152,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://www.countrylife.co.uk/property/home-counties/sir-terry-farrells-home-goes-up-for-sale-in-a-lutyens-designed-home-that-inspired-the-secret-garden",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "We Love This Listing: An Architect\u2019s Apartment at Great Maytham Hall",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://www.countrylife.co.uk/property/scotland/portmore-victrian",
       "propertyId": null,
       "collection": "acreage",
@@ -171,6 +170,20 @@
       "propertyId": null,
       "collection": "mansions",
       "title": "We Love This Listing: Guy Dreier\u2019s Desert Geometry at Bighorn",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/george-sherman-house-florida-miami-beach-1238844775",
+      "propertyId": null,
+      "collection": "waterfront",
+      "title": "We Love This Listing: La Gorce Island\u2019s Broad Bayfront Perspective",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://www.coldwellbankerluxury.com/editorial/tour-this-sprawling-arcadia-estate-with-a-waterfall-koi-pond-customizable-sport-court-and-private-elevator",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "We Love This Listing: An Arcadia Compound with Room to Gather",
       "reason": "Reviewed property source outside current lookback"
     },
     {
@@ -258,6 +271,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/kevin-durant-house-arizona-paradise-valley-1238846772",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "We Love This Listing: Concrete and water frame a Paradise Valley home",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://www.conciergeauctions.com/blog/le-paradis-a-one-of-a-kind-st-john-estate-steps-from-cinnamon-bay-on-the-north-shore-to-sell-via-concierge-auctions",
       "propertyId": null,
       "collection": "beach-properties",
@@ -269,6 +289,13 @@
       "propertyId": null,
       "collection": "ranches",
       "title": "We Love This Listing: Creston Manor puts five residences to work on a California ranch",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://thespaces.com/christine-mcvie-s-former-country-home-is-for-sale-in-kent/",
+      "propertyId": null,
+      "collection": "acreage",
+      "title": "We Love This Listing: The Quaives keeps a working garden beside a musician\u2019s retreat",
       "reason": "Reviewed property source outside current lookback"
     },
     {
@@ -475,6 +502,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carnegie-hill-townhouse-new-york-city-1238845941",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "We Love This Listing: A garden separates two very different rooms on East 91st Street",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://theweek.com/culture-life/property/6-homes-for-big-family-dinners",
       "propertyId": "919-hill-road-winnetka-illinois",
       "collection": "mansions",
@@ -529,21 +563,17 @@
     },
     {
       "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+      "title": "Inside a Rare Napa Valley Compound",
       "propertyId": null,
       "collection": "acreage",
-      "title": "Inside a Rare Napa Valley Compound",
-      "reason": "HTTP Error 403: Forbidden",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-02T18:44:17.624698+00:00"
+      "reason": "HTTP Error 403: Forbidden"
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+      "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
       "propertyId": null,
       "collection": "mansions",
-      "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
     },
     {
       "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
@@ -564,6 +594,22 @@
       "nextAttemptAt": null
     },
     {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+      "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+      "propertyId": null,
+      "collection": "penthouses",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
+    },
+    {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/dana-point-oceanfront-estate-1238852052",
       "propertyId": null,
       "collection": "mansions",
@@ -573,13 +619,11 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+      "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
       "propertyId": null,
       "collection": "penthouses",
-      "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-02T19:15:18.091817+00:00"
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
@@ -591,15 +635,6 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
-      "propertyId": null,
-      "collection": "penthouses",
-      "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-02T20:05:10.791625+00:00"
-    },
-    {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/la-reve-jae-omar-beverly-hills-estate-1238858451",
       "propertyId": null,
       "collection": "mansions",
@@ -607,28 +642,10 @@
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/holly-madison-los-angeles-estate-price-cut-1238874529",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "Holly Madison\u2019s Former L.A. Home Relists for a Reduced $9 Million",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-02T22:00:43.670043+00:00"
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-02T23:17:13.149452+00:00"
     }
   ],
-  "reviewedCandidateIntake": 61,
-  "newCandidatesDiscovered": 0,
+  "reviewedCandidateIntake": 55,
+  "newCandidatesDiscovered": 1,
   "candidateChecks": [
     {
       "sourceUrl": "https://robbreport.com/shelter/art-collectibles/renaissance-church-facade-spain-reward-1238834153",
@@ -671,22 +688,22 @@
       "sourceId": "sothebys-property",
       "title": "Inside a Rare Napa Valley Compound",
       "collection": "acreage",
-      "outcome": "retry-cooldown",
-      "failedAttempts": 4,
-      "checks": 4,
-      "nextAttemptAt": "2026-12-02T18:44:17.624698+00:00",
+      "outcome": "attempt-failed",
+      "failedAttempts": 5,
+      "checks": 5,
+      "nextAttemptAt": null,
       "reason": "HTTP Error 403: Forbidden",
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
       "sourceId": "robb-property",
-      "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
+      "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
       "collection": "mansions",
-      "outcome": "quarantined-retry-exhausted",
-      "failedAttempts": 5,
-      "checks": 5,
-      "nextAttemptAt": null,
+      "outcome": "attempt-failed",
+      "failedAttempts": 1,
+      "checks": 1,
+      "nextAttemptAt": "2026-12-03T19:49:15.674262+00:00",
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "duplicateOfArticleSlug": null
     },
@@ -715,9 +732,9 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/dana-point-oceanfront-estate-1238852052",
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
       "sourceId": "robb-property",
-      "title": "This $65 Million California Mansion Comes With Over 100 Feet of Beach Frontage",
+      "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
       "collection": "mansions",
       "outcome": "quarantined-retry-exhausted",
       "failedAttempts": 5,
@@ -731,17 +748,17 @@
       "sourceId": "robb-property",
       "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
       "collection": "penthouses",
-      "outcome": "retry-cooldown",
-      "failedAttempts": 4,
-      "checks": 4,
-      "nextAttemptAt": "2026-12-02T19:15:18.091817+00:00",
+      "outcome": "attempt-failed",
+      "failedAttempts": 5,
+      "checks": 5,
+      "nextAttemptAt": null,
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/dana-point-oceanfront-estate-1238852052",
       "sourceId": "robb-property",
-      "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+      "title": "This $65 Million California Mansion Comes With Over 100 Feet of Beach Frontage",
       "collection": "mansions",
       "outcome": "quarantined-retry-exhausted",
       "failedAttempts": 5,
@@ -755,10 +772,22 @@
       "sourceId": "robb-property",
       "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
       "collection": "penthouses",
-      "outcome": "retry-cooldown",
-      "failedAttempts": 1,
-      "checks": 1,
-      "nextAttemptAt": "2026-12-02T20:05:10.791625+00:00",
+      "outcome": "attempt-failed",
+      "failedAttempts": 2,
+      "checks": 2,
+      "nextAttemptAt": "2026-12-03T19:49:15.674262+00:00",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+      "sourceId": "robb-property",
+      "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+      "collection": "mansions",
+      "outcome": "quarantined-retry-exhausted",
+      "failedAttempts": 5,
+      "checks": 5,
+      "nextAttemptAt": null,
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "duplicateOfArticleSlug": null
     },
@@ -779,11 +808,11 @@
       "sourceId": "robb-property",
       "title": "Holly Madison\u2019s Former L.A. Home Relists for a Reduced $9 Million",
       "collection": "mansions",
-      "outcome": "retry-cooldown",
+      "outcome": "deferred-attempt-budget",
       "failedAttempts": 1,
       "checks": 1,
-      "nextAttemptAt": "2026-12-02T22:00:43.670043+00:00",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "nextAttemptAt": "2026-12-03T13:49:15.674262+00:00",
+      "reason": "Bounded run budget; durable rotation resumes another item next cycle",
       "duplicateOfArticleSlug": null
     },
     {
@@ -791,11 +820,11 @@
       "sourceId": "robb-property",
       "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
       "collection": "mansions",
-      "outcome": "retry-cooldown",
+      "outcome": "deferred-attempt-budget",
       "failedAttempts": 4,
       "checks": 4,
-      "nextAttemptAt": "2026-12-02T23:17:13.149452+00:00",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "nextAttemptAt": "2026-12-03T13:49:15.674262+00:00",
+      "reason": "Bounded run budget; durable rotation resumes another item next cycle",
       "duplicateOfArticleSlug": null
     }
   ],
@@ -808,7 +837,7 @@
     },
     {
       "name": "mansions",
-      "eligible": 6,
+      "eligible": 7,
       "newFeatures": 0,
       "status": "blocked-eligible-property"
     },
@@ -838,14 +867,14 @@
     }
   ],
   "status": "no-eligible-content",
-  "finishedAt": "2026-12-02T17:56:57.137520+00:00",
+  "finishedAt": "2026-12-03T13:50:10.905856+00:00",
   "queueProgress": {
-    "checkedAt": "2026-12-02T17:56:57.137520+00:00",
+    "checkedAt": "2026-12-03T13:50:10.905856+00:00",
     "runtimeState": "running",
     "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 109,
+    "feedItemsParsed": 99,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -863,8 +892,8 @@
         "parseRejected": 0,
         "dispositions": {
           "candidate-admitted": 2,
-          "not-individual-property": 4,
-          "outside-lookback": 4
+          "not-individual-property": 3,
+          "outside-lookback": 5
         }
       },
       {
@@ -872,9 +901,9 @@
         "itemsParsed": 10,
         "parseRejected": 0,
         "dispositions": {
-          "candidate-admitted": 4,
           "not-individual-property": 4,
-          "already-published": 2
+          "candidate-admitted": 5,
+          "already-published": 1
         }
       },
       {
@@ -899,32 +928,33 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 30,
+        "itemsParsed": 19,
         "parseRejected": 0,
         "dispositions": {
-          "discovery-original-link-required": 30
+          "discovery-original-link-required": 19
         }
       },
       {
         "sourceId": "countrylife-property",
-        "itemsParsed": 29,
-        "parseRejected": 1,
+        "itemsParsed": 30,
+        "parseRejected": 0,
         "dispositions": {
-          "already-published": 10,
-          "not-individual-property": 4,
-          "outside-lookback": 15
+          "not-individual-property": 5,
+          "already-published": 9,
+          "outside-lookback": 16
         }
       }
     ],
-    "newCandidatesDiscovered": 0,
-    "candidatesConsidered": 14,
-    "inScopeQueueCandidates": 13,
-    "attemptedThisRun": 0,
-    "skippedThisRun": 14,
+    "newCandidatesDiscovered": 1,
+    "candidatesConsidered": 15,
+    "inScopeQueueCandidates": 14,
+    "attemptedThisRun": 4,
+    "skippedThisRun": 11,
     "outcomes": {
       "not-individual-property": 1,
       "quarantined-retry-exhausted": 8,
-      "retry-cooldown": 5
+      "attempt-failed": 4,
+      "deferred-attempt-budget": 2
     },
     "newFeaturesStored": 0,
     "verifiedPublicationsThisRun": 0,
@@ -971,22 +1001,22 @@
         "sourceId": "sothebys-property",
         "title": "Inside a Rare Napa Valley Compound",
         "collection": "acreage",
-        "outcome": "retry-cooldown",
-        "failedAttempts": 4,
-        "checks": 4,
-        "nextAttemptAt": "2026-12-02T18:44:17.624698+00:00",
+        "outcome": "attempt-failed",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
         "reason": "HTTP Error 403: Forbidden",
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
         "sourceId": "robb-property",
-        "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
+        "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
         "collection": "mansions",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
+        "outcome": "attempt-failed",
+        "failedAttempts": 1,
+        "checks": 1,
+        "nextAttemptAt": "2026-12-03T19:49:15.674262+00:00",
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
@@ -1015,9 +1045,9 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/dana-point-oceanfront-estate-1238852052",
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
         "sourceId": "robb-property",
-        "title": "This $65 Million California Mansion Comes With Over 100 Feet of Beach Frontage",
+        "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
         "collection": "mansions",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
@@ -1031,17 +1061,17 @@
         "sourceId": "robb-property",
         "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
         "collection": "penthouses",
-        "outcome": "retry-cooldown",
-        "failedAttempts": 4,
-        "checks": 4,
-        "nextAttemptAt": "2026-12-02T19:15:18.091817+00:00",
+        "outcome": "attempt-failed",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/dana-point-oceanfront-estate-1238852052",
         "sourceId": "robb-property",
-        "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+        "title": "This $65 Million California Mansion Comes With Over 100 Feet of Beach Frontage",
         "collection": "mansions",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
@@ -1055,10 +1085,22 @@
         "sourceId": "robb-property",
         "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
         "collection": "penthouses",
-        "outcome": "retry-cooldown",
-        "failedAttempts": 1,
-        "checks": 1,
-        "nextAttemptAt": "2026-12-02T20:05:10.791625+00:00",
+        "outcome": "attempt-failed",
+        "failedAttempts": 2,
+        "checks": 2,
+        "nextAttemptAt": "2026-12-03T19:49:15.674262+00:00",
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+        "sourceId": "robb-property",
+        "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+        "collection": "mansions",
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
@@ -1079,11 +1121,11 @@
         "sourceId": "robb-property",
         "title": "Holly Madison\u2019s Former L.A. Home Relists for a Reduced $9 Million",
         "collection": "mansions",
-        "outcome": "retry-cooldown",
+        "outcome": "deferred-attempt-budget",
         "failedAttempts": 1,
         "checks": 1,
-        "nextAttemptAt": "2026-12-02T22:00:43.670043+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "nextAttemptAt": "2026-12-03T13:49:15.674262+00:00",
+        "reason": "Bounded run budget; durable rotation resumes another item next cycle",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1091,11 +1133,11 @@
         "sourceId": "robb-property",
         "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
         "collection": "mansions",
-        "outcome": "retry-cooldown",
+        "outcome": "deferred-attempt-budget",
         "failedAttempts": 4,
         "checks": 4,
-        "nextAttemptAt": "2026-12-02T23:17:13.149452+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "nextAttemptAt": "2026-12-03T13:49:15.674262+00:00",
+        "reason": "Bounded run budget; durable rotation resumes another item next cycle",
         "duplicateOfArticleSlug": null
       }
     ]
