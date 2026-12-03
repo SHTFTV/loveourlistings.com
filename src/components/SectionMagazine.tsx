@@ -1,4 +1,5 @@
 import articleIndex from "@/data/articleIndex.json";
+import coverage from "../../operations/seo-category-coverage.json";
 import { ArticleFeatureCard } from "./ArticleFeatureCard";
 import "./section-magazine.css";
 
@@ -50,8 +51,12 @@ export function SectionMagazine({ collection, title, intro, id, pageHeading = fa
   const section = collection ?? "latest";
   const allChoices = collection ? orderedStories.filter((story) => story.collections.includes(collection)) : orderedStories;
   const choices = collection ? featuredStories.filter((story) => story.collections.includes(collection)) : featuredStories;
-  const [lead, ...rail] = choices.slice(0, 4);
-  const selectedSlugs = new Set(choices.slice(0, 4).map((story) => story.slug));
+  const coverageSlug = collection ? coverage.collections.find((entry) => entry.collection === collection)?.articleSlug : undefined;
+  const featured = choices.slice(0, 4);
+  const coverageStory = coverageSlug ? allChoices.find((story) => story.slug === coverageSlug) : undefined;
+  const shown = coverageStory && !featured.some((story) => story.slug === coverageStory.slug) ? [...featured, coverageStory] : featured;
+  const [lead, ...rail] = shown;
+  const selectedSlugs = new Set(shown.map((story) => story.slug));
   const older = showArchive ? allChoices.filter((story) => !selectedSlugs.has(story.slug)) : [];
   const Heading = pageHeading ? "h1" : "h2";
   const archive = collection ? '/collections/' + collection + '#archive' : "/journal/";
@@ -65,9 +70,9 @@ export function SectionMagazine({ collection, title, intro, id, pageHeading = fa
         {intro && <p>{intro}</p>}
       </header>
       {lead && <div className="lol-section-magazine__layout">
-        <ArticleFeatureCard article={lead} large magazine priority={pageHeading} />
+        <ArticleFeatureCard article={lead} large magazine priority={pageHeading} collectionFeature={lead.slug === coverageSlug ? collection : undefined} />
         <div className="lol-section-magazine__rail">
-          {rail.map((story) => <ArticleFeatureCard article={story} key={story.slug} magazine />)}
+          {rail.map((story) => <ArticleFeatureCard article={story} key={story.slug} magazine collectionFeature={story.slug === coverageSlug ? collection : undefined} />)}
         </div>
       </div>}
       <footer className="lol-section-magazine__archive">
