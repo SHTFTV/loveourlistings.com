@@ -5,6 +5,7 @@ on:
     paths:
       - 'operations/reviewed-properties.json'
   schedule:
+    # Hourly check on the default branch. A missed hour is not replayed.
     - cron: '43 * * * *'
   workflow_dispatch:
     inputs:
