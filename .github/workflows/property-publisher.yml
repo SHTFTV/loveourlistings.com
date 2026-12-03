@@ -1,5 +1,9 @@
 name: Love Our Listings RSS to verified publication
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'operations/reviewed-properties.json'
   schedule:
     - cron: '43 * * * *'
   workflow_dispatch:
