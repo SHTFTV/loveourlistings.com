@@ -4,10 +4,11 @@ export type FeatureArticle = typeof articleIndex[number];
 export function ArticleFeatureCard({article:a,large=false,magazine=false,priority=false}:{article:FeatureArticle;large?:boolean;magazine?:boolean;priority?:boolean}){
  const photos=(magazine?[a.image]:a.photos?.length?a.photos:[a.image]).filter((src):src is string=>Boolean(src)).slice(0,6);
  const title=magazine?a.title.replace(/^We Love This Listing:\s*/i,''):a.title;
+ const price='price' in a && typeof a.price==='string'?a.price:'';
  return <article className={'lol-story-card lol-article-feature'+(large?' is-lead':'')} data-article-slug={a.slug}>
   {a.image&&!magazine&&<div className="lol-source-media-brand"><img src="/images/love-logo-clean-v6.webp" alt="" width="20" height="26"/><span>WE LOVE THIS LISTING</span></div>}
   {photos.length>0&&<a className="lol-photo-set" href={a.canonicalPath} aria-label={magazine?title:undefined}>{photos.map(src=><img key={src} src={src} alt={magazine?a.imageAlt||'':''} width={magazine?a.imageWidth:undefined} height={magazine?a.imageHeight:undefined} loading={priority?'eager':'lazy'} fetchPriority={priority?'high':undefined}/>)}{magazine&&(!a.rasterBranded||!large)&&<span className="lol-magazine-photo-brand" aria-label="Love Our Listings"><img src="/images/love-logo-clean-v6.webp" alt="" width="14" height="19"/><span>LOL</span></span>}</a>}
-  <div className="lol-story-card-copy"><p className="lol-mag-kicker">{a.collection.replaceAll('-',' ')}</p><h3><a href={a.canonicalPath}>{title}</a></h3>{(!magazine||large)&&<p>{a.deck}</p>}<time dateTime={a.publishedAt}>{a.dateLabel}</time>
+  <div className="lol-story-card-copy"><p className="lol-mag-kicker">{a.collection.replaceAll('-',' ')}</p><h3><a href={a.canonicalPath}>{title}</a></h3>{price&&<p className="lol-listing-price">{price}</p>}{(!magazine||large)&&<p>{a.deck}</p>}<time dateTime={a.publishedAt}>{a.dateLabel}</time>
    {a.image&&a.imageCredit&&<p className="lol-listing-photo-credit"><a href={a.imageSourceUrl||a.canonicalPath} target="_blank" rel="noopener noreferrer">{a.imageCredit}{a.sourceMediaKind==="original-editorial-illustration"?" · Story source":a.sourceMediaKind?.includes("tour-host")?" · Original tour preview":" · Property image source"} ↗</a></p>}
    {a.watchUrl&&a.tourCredit&&<p className="lol-listing-photo-credit">Original tour: {a.tourCredit}</p>}
    {(!magazine||large)&&<div className="lol-article-actions"><a href={a.canonicalPath}>Read the story ↗</a>{a.watchUrl&&<a href={a.watchUrl} target="_blank" rel="noopener noreferrer">Watch the original tour ↗</a>}</div>}
