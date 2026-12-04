@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:09:53.647551+00:00",
+  "updatedAt": "2026-12-04T15:12:37.262446+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,7 +7,7 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "4477959e88c30a45bab813f9b0c13f8b890b62a2",
+    "sourceCommit": "4da05a007ffc8029cbe7aa5eb6265770fd99047e",
     "trigger": "push"
   },
   "automaticTriggerProof": {
@@ -508,6 +508,13 @@
       "nextAttemptAt": null
     },
     {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
+      "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+      "propertyId": null,
+      "collection": "mansions",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
+    },
+    {
       "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
       "propertyId": null,
       "collection": "waterfront",
@@ -535,20 +542,20 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
-      "propertyId": null,
-      "collection": "penthouses",
-      "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
-    },
-    {
       "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
       "propertyId": null,
       "collection": "acreage",
       "title": "Inside a Rare Napa Valley Compound",
       "reason": "HTTP Error 403: Forbidden",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+      "propertyId": null,
+      "collection": "penthouses",
+      "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
     },
@@ -588,12 +595,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-04T15:08:52.856852+00:00",
+    "checkedAt": "2026-12-04T15:12:37.028359+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 110,
+    "feedItemsParsed": 102,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -620,7 +627,8 @@
         "itemsParsed": 10,
         "parseRejected": 0,
         "dispositions": {
-          "candidate-admitted": 7,
+          "candidate-admitted": 6,
+          "already-published": 1,
           "not-individual-property": 3
         }
       },
@@ -646,10 +654,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 30,
+        "itemsParsed": 22,
         "parseRejected": 0,
         "dispositions": {
-          "discovery-original-link-required": 30
+          "discovery-original-link-required": 22
         }
       },
       {
@@ -663,19 +671,20 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 4,
-    "candidatesConsidered": 23,
-    "inScopeQueueCandidates": 22,
+    "newCandidatesDiscovered": 2,
+    "candidatesConsidered": 21,
+    "inScopeQueueCandidates": 20,
     "attemptedThisRun": 4,
-    "skippedThisRun": 19,
+    "skippedThisRun": 17,
     "outcomes": {
       "not-individual-property": 1,
       "quarantined-retry-exhausted": 10,
-      "stored-awaiting-verification": 4,
-      "deferred-article-limit": 8
+      "attempt-failed": 1,
+      "stored-awaiting-verification": 3,
+      "deferred-article-limit": 6
     },
-    "newFeaturesStored": 4,
-    "verifiedPublicationsThisRun": 4,
+    "newFeaturesStored": 3,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -703,18 +712,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://thespaces.com/h-ctor-barroso-designs-a-rammed-earth-villa-on-mexico-s-pacific-coast/",
-        "sourceId": "reviewed-the-spaces",
-        "title": "A sunken bench makes room under the canopy at Salara",
-        "collection": "beach-properties",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
         "sourceId": "robb-property",
         "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
@@ -727,9 +724,21 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://thespaces.com/an-entire-art-centre-on-gotland-is-for-sale/",
-        "sourceId": "reviewed-the-spaces",
-        "title": "At K\u00f6rsb\u00e4rsg\u00e5rden, the sculpture gallery continues onto the lawn",
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
+        "sourceId": "robb-property",
+        "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+        "collection": "mansions",
+        "outcome": "attempt-failed",
+        "failedAttempts": 1,
+        "checks": 1,
+        "nextAttemptAt": "2026-12-04T21:11:46.066607+00:00",
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.irishexaminer.com/property/residential/arid-41944629.html",
+        "sourceId": "reviewed-irish-examiner",
+        "title": "A tower at the end of the terrace at Coolmain Castle",
         "collection": "acreage",
         "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
@@ -739,15 +748,15 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
-        "sourceId": "robb-property",
-        "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
-        "collection": "mansions",
-        "outcome": "deferred-article-limit",
+        "sourceUrl": "https://theweek.com/culture-life/property/properties-of-the-week-houses-with-spectacular-views",
+        "sourceId": "reviewed-the-week-property",
+        "title": "A gate in the terrace wall leads to Castle Beach at East Rock House",
+        "collection": "beach-properties",
+        "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
-        "checks": 0,
-        "nextAttemptAt": "2026-12-04T15:08:09.041788+00:00",
-        "reason": "Per-run article limit; independent queued item remains eligible",
+        "checks": 1,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -775,46 +784,10 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://montecito-realestate.com/blog/the-art-of-self-sufficiency",
-        "sourceId": "reviewed-riskin",
-        "title": "A window follows the canyon to the ocean at Easy Way Farm",
-        "collection": "acreage",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/billy-joel-property-portfolio-1238846548",
         "sourceId": "robb-property",
         "title": "Inside Billy Joel\u2019s Expansive Property Portfolio",
         "collection": "mansions",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
-        "sourceId": "robb-property",
-        "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
-        "collection": "waterfront",
-        "outcome": "deferred-article-limit",
-        "failedAttempts": 1,
-        "checks": 1,
-        "nextAttemptAt": "2026-12-04T15:08:09.041788+00:00",
-        "reason": "Per-run article limit; independent queued item remains eligible",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
-        "sourceId": "robb-property",
-        "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
-        "collection": "penthouses",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
         "checks": 5,
@@ -835,6 +808,30 @@
         "duplicateOfArticleSlug": null
       },
       {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
+        "sourceId": "robb-property",
+        "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
+        "collection": "waterfront",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 1,
+        "checks": 1,
+        "nextAttemptAt": "2026-12-04T15:11:46.066607+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+        "sourceId": "robb-property",
+        "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+        "collection": "penthouses",
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
+      },
+      {
         "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/dana-point-oceanfront-estate-1238852052",
         "sourceId": "robb-property",
         "title": "This $65 Million California Mansion Comes With Over 100 Feet of Beach Frontage",
@@ -847,18 +844,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
-        "sourceId": "robb-property",
-        "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
-        "collection": "penthouses",
-        "outcome": "deferred-article-limit",
-        "failedAttempts": 3,
-        "checks": 3,
-        "nextAttemptAt": "2026-12-04T15:08:09.041788+00:00",
-        "reason": "Per-run article limit; independent queued item remains eligible",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/jim-fetzer-estate-northern-california-1238878534",
         "sourceId": "robb-property",
         "title": "Wine Pioneer Jim Fetzer\u2019s 165-Acre NorCal Estate Lists for $12.8 Million",
@@ -866,7 +851,19 @@
         "outcome": "deferred-article-limit",
         "failedAttempts": 1,
         "checks": 1,
-        "nextAttemptAt": "2026-12-04T15:08:09.041788+00:00",
+        "nextAttemptAt": "2026-12-04T15:11:46.066607+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+        "sourceId": "robb-property",
+        "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+        "collection": "penthouses",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 3,
+        "checks": 3,
+        "nextAttemptAt": "2026-12-04T15:11:46.066607+00:00",
         "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
@@ -902,7 +899,7 @@
         "outcome": "deferred-article-limit",
         "failedAttempts": 1,
         "checks": 1,
-        "nextAttemptAt": "2026-12-04T15:08:09.041788+00:00",
+        "nextAttemptAt": "2026-12-04T15:11:46.066607+00:00",
         "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
@@ -914,7 +911,7 @@
         "outcome": "deferred-article-limit",
         "failedAttempts": 4,
         "checks": 4,
-        "nextAttemptAt": "2026-12-04T15:08:09.041788+00:00",
+        "nextAttemptAt": "2026-12-04T15:11:46.066607+00:00",
         "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
@@ -926,20 +923,8 @@
         "outcome": "deferred-article-limit",
         "failedAttempts": 1,
         "checks": 1,
-        "nextAttemptAt": "2026-12-04T15:08:09.041788+00:00",
+        "nextAttemptAt": "2026-12-04T15:11:46.066607+00:00",
         "reason": "Per-run article limit; independent queued item remains eligible",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/nyc-ritz-carlton-residences-unit-29-lists-1238878308",
-        "sourceId": "robb-property",
-        "title": "Inside a $29.5 Million Apartment at N.Y.C.\u2019s Ritz-Carlton Residences on Central Park South",
-        "collection": "mansions",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 1,
-        "checks": 2,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -947,58 +932,58 @@
         "sourceId": "robb-property",
         "title": "A 17th-Century Townhouse in the Heart of London\u2019s Covent Garden Lists for $4.3 Million",
         "collection": "mansions",
-        "outcome": "deferred-article-limit",
+        "outcome": "stored-awaiting-verification",
         "failedAttempts": 1,
-        "checks": 1,
-        "nextAttemptAt": "2026-12-04T15:08:09.041788+00:00",
-        "reason": "Per-run article limit; independent queued item remains eligible",
+        "checks": 2,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-04T15:08:09.041788+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-04T15:11:46.066607+00:00",
+  "status": "built-for-publication",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-04T15:08:09.041788+00:00",
+      "fetchedAt": "2026-12-04T15:11:46.066607+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-04T15:08:09.041788+00:00",
+      "fetchedAt": "2026-12-04T15:11:46.066607+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-04T15:08:09.041788+00:00",
+      "fetchedAt": "2026-12-04T15:11:46.066607+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-04T15:08:09.041788+00:00",
+      "fetchedAt": "2026-12-04T15:11:46.066607+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-04T15:08:09.041788+00:00",
+      "fetchedAt": "2026-12-04T15:11:46.066607+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-04T15:08:09.041788+00:00",
-      "items": 30
+      "fetchedAt": "2026-12-04T15:11:46.066607+00:00",
+      "items": 22
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-04T15:08:09.041788+00:00",
+      "fetchedAt": "2026-12-04T15:11:46.066607+00:00",
       "items": 30
     }
   ],
@@ -1011,7 +996,7 @@
     },
     {
       "name": "mansions",
-      "eligible": 10,
+      "eligible": 9,
       "newFeatures": 1,
       "status": "built-for-publication"
     },
@@ -1029,8 +1014,8 @@
     },
     {
       "name": "acreage",
-      "eligible": 4,
-      "newFeatures": 2,
+      "eligible": 3,
+      "newFeatures": 1,
       "status": "built-for-publication"
     },
     {
@@ -1040,9 +1025,9 @@
       "status": "built-for-publication"
     }
   ],
-  "googleDiscoveryItems": 6,
-  "duplicatesFiltered": 118,
-  "quarantinedItems": 0,
+  "googleDiscoveryItems": 0,
+  "duplicatesFiltered": 121,
+  "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-beach-properties-2026-12-03-f0e0b2d229",
