@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-08T15:07:47.786168+00:00",
+  "checkedAt": "2026-12-08T15:11:55.399752+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "48c5755c882a4b70a8675ae97c6e5c14507a2c9b",
+    "sourceCommit": "57f222f231fc20eb479d4182384036359fdaedf7",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-08T15:05:37.333582+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338",
+      "checkedAt": "2026-12-08T15:10:00.606475+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089900163",
       "trigger": "push",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "4a3c9d5c81177cf71bc791aea2d68aeb7f791d5f",
+        "sourceCommit": "e50b33aa272d9b5f744ea1f1edb1c304b5744ab8",
         "trigger": "push"
       },
       "runtimeVerified": true,
@@ -43,12 +43,12 @@
       "outcome": "published-and-verified-with-blockers",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-08T15:05:37.333582+00:00",
+        "checkedAt": "2026-12-08T15:10:00.606475+00:00",
         "runtimeState": "running",
         "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 108,
+        "feedItemsParsed": 110,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -76,8 +76,8 @@
             "parseRejected": 0,
             "dispositions": {
               "not-individual-property": 3,
-              "candidate-admitted": 5,
-              "already-published": 2
+              "candidate-admitted": 4,
+              "already-published": 3
             }
           },
           {
@@ -102,10 +102,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 28,
-            "parseRejected": 2,
+            "itemsParsed": 30,
+            "parseRejected": 0,
             "dispositions": {
-              "discovery-original-link-required": 28
+              "discovery-original-link-required": 30
             }
           },
           {
@@ -121,16 +121,18 @@
           }
         ],
         "newCandidatesDiscovered": 4,
-        "candidatesConsidered": 23,
-        "inScopeQueueCandidates": 22,
+        "candidatesConsidered": 24,
+        "inScopeQueueCandidates": 23,
         "attemptedThisRun": 4,
-        "skippedThisRun": 19,
+        "skippedThisRun": 20,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 13,
           "stored-awaiting-verification": 3,
-          "deferred-article-limit": 5,
-          "attempt-failed": 1
+          "attempt-failed": 1,
+          "deferred-attempt-budget": 1,
+          "deferred-article-limit": 4,
+          "retry-cooldown": 1
         },
         "newFeaturesStored": 3,
         "verifiedPublicationsThisRun": 3,
@@ -161,10 +163,10 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
-            "sourceId": "reviewed-cityrealty",
-            "title": "Three river-facing windows at Brooklyn\u2019s Austin Nichols House",
-            "collection": "waterfront",
+            "sourceUrl": "https://www.realestate.com.au/news/late-art-dealer-rod-menzies-grand-noorilim-estate-sold/",
+            "sourceId": "reviewed-realestate-au",
+            "title": "At Noorilim, the front door sits beneath a sixty-foot tower",
+            "collection": "acreage",
             "outcome": "stored-awaiting-verification",
             "failedAttempts": 0,
             "checks": 1,
@@ -173,21 +175,21 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Rare Napa Valley Compound",
-            "collection": "acreage",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+            "sourceId": "robb-property",
+            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "collection": "waterfront",
+            "outcome": "attempt-failed",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-08T21:09:06.701999+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
-            "sourceId": "reviewed-cityrealty",
-            "title": "At the Plaza, two apartments share one long park view",
+            "sourceUrl": "https://thespaces.com/contemporary-danish-design-meets-rural-island-life-in-this-1877-farmhouse/",
+            "sourceId": "reviewed-the-spaces",
+            "title": "A farm building fills the living-room window on Langeland",
             "collection": "mansions",
             "outcome": "stored-awaiting-verification",
             "failedAttempts": 0,
@@ -209,39 +211,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
-            "sourceId": "robb-property",
-            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
-            "collection": "waterfront",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 0,
-            "checks": 0,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
-            "sourceId": "reviewed-cityrealty",
-            "title": "Nineteen casement windows above Chelsea at London Terrace",
-            "collection": "mansions",
-            "outcome": "attempt-failed",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-08T21:05:06.541152+00:00",
-            "reason": "No usable exact-source featured photo: HTTP Error 429: Too many requests (f061ab2)",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
-            "sourceId": "robb-property",
-            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
-            "collection": "penthouses",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Rare Napa Valley Compound",
+            "collection": "acreage",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
@@ -257,21 +235,21 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
-            "sourceId": "robb-property",
-            "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+            "sourceUrl": "https://www.thepropertydaily.co.uk/article/2026/11/28/britain%E2%80%99s-ultimate-christmas-homes-currently-market",
+            "sourceId": "reviewed-the-property-daily",
+            "title": "A wooden staircase still leads guests upstairs at Moresby Hall",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
             "sourceId": "robb-property",
-            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
             "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -293,9 +271,33 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/la-reve-jae-omar-beverly-hills-estate-1238858451",
+            "sourceUrl": "https://www.thepropertydaily.co.uk/article/2026/11/28/britain%E2%80%99s-ultimate-christmas-homes-currently-market",
+            "sourceId": "reviewed-the-property-daily",
+            "title": "Battlements for a country retreat at Augill Castle",
+            "collection": "mansions",
+            "outcome": "deferred-attempt-budget",
+            "failedAttempts": 0,
+            "checks": 0,
+            "nextAttemptAt": "2026-12-08T15:09:06.701999+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
             "sourceId": "robb-property",
-            "title": "Inside a $24 Million Beverly Hills Estate Inspired by Designer Jae Omar\u2019s Time in Paris",
+            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+            "sourceId": "robb-property",
+            "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
             "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -317,15 +319,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/fendi-chateau-miami-condo-1238891038",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/la-reve-jae-omar-beverly-hills-estate-1238858451",
             "sourceId": "robb-property",
-            "title": "At Miami\u2019s Fendi Chateau, This $13.4 Million Residence Is Anchored by a 600-Gallon Aquarium",
-            "collection": "waterfront",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 1,
-            "checks": 2,
+            "title": "Inside a $24 Million Beverly Hills Estate Inspired by Designer Jae Omar\u2019s Time in Paris",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
             "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -372,7 +374,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 1,
             "checks": 1,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "nextAttemptAt": "2026-12-08T15:09:06.701999+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
@@ -384,7 +386,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 1,
             "checks": 1,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "nextAttemptAt": "2026-12-08T15:09:06.701999+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
@@ -396,7 +398,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 4,
             "checks": 4,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "nextAttemptAt": "2026-12-08T15:09:06.701999+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
@@ -408,15 +410,27 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 2,
             "checks": 2,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "nextAttemptAt": "2026-12-08T15:09:06.701999+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
+            "sourceId": "reviewed-cityrealty",
+            "title": "Nineteen casement windows above Chelsea at London Terrace",
+            "collection": "mansions",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-08T21:05:06.541152+00:00",
+            "reason": "No usable exact-source featured photo: HTTP Error 429: Too many requests (f061ab2)",
             "duplicateOfArticleSlug": null
           }
         ]
       },
       "operationalStatus": "published-and-verified-with-blockers",
       "fresh": true,
-      "expiresAt": "2026-12-08T15:35:37.333582+00:00",
+      "expiresAt": "2026-12-08T15:40:00.606475+00:00",
       "green": false
     },
     "visual": {
@@ -424,19 +438,20 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-08T07:42:03.372Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48012806856",
-      "trigger": "schedule",
+      "checkedAt": "2026-12-08T15:08:23.031Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747",
+      "trigger": "workflow_dispatch",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "schedule"
+        "kind": "verified-same-publisher-dispatch",
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338"
       },
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "acf27e8f484cc7f24621ee2a6028b28d3832a481",
+        "sourceCommit": "48c5755c882a4b70a8675ae97c6e5c14507a2c9b",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -466,8 +481,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
-                "alt": "Upper floors of One Madison with projecting glass bays along the edge of the tower",
+                "src": "https://www.loveourlistings.com/images/source-properties/ea9e76e7f43e050cbddd.jpg",
+                "alt": "Stone facade and upper windows of the Plaza overlooking Central Park South",
                 "native": [
                   1600,
                   900
@@ -494,8 +509,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/10c9df8b6ec50c94ab79.jpg",
-                "alt": "A stone fountain faces the tiled front porch and white walls across the courtyard at 549 Hot Springs Road",
+                "src": "https://www.loveourlistings.com/images/source-properties/82c19b2d58e69e052fd2.jpg",
+                "alt": "The pale former Austin Nichols warehouse above the Williamsburg waterfront",
                 "native": [
                   1600,
                   900
@@ -522,8 +537,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/7599456c11891f48cfdb.jpg",
-                "alt": "A break in the hedge opens across a broad lawn to the low roof of the Ranch House at Dos Pueblos",
+                "src": "https://www.loveourlistings.com/images/source-properties/086d80d706e807a22c2a.jpg",
+                "alt": "Fendi Ch\u00e2teau and its curved balconies along the Atlantic shoreline in Surfside",
                 "native": [
                   1600,
                   900
@@ -550,8 +565,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/727a2910d22e90feb711.jpg",
-                "alt": "Tables and white parasols sit in a courtyard between tile-roofed buildings at the Hacienda at Ce\u00e0go, with wooded hills beyond",
+                "src": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
+                "alt": "Upper floors of One Madison with projecting glass bays along the edge of the tower",
                 "native": [
                   1600,
                   900
@@ -589,7 +604,7 @@
             ]
           },
           "screenshot": "desktop-home.jpg",
-          "screenshotSha256": "62a41f2f5e6e8760d6081d6f9455fd221d63c8ce210f59fd63f08b4ed415d161"
+          "screenshotSha256": "a2939cbef3840f58cf0210c315b3f6ca8f193e8a0e28b93ff4858411e07e94d7"
         },
         {
           "page": "journal",
@@ -614,8 +629,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
-                "alt": "Upper floors of One Madison with projecting glass bays along the edge of the tower",
+                "src": "https://www.loveourlistings.com/images/source-properties/086d80d706e807a22c2a.jpg",
+                "alt": "Fendi Ch\u00e2teau and its curved balconies along the Atlantic shoreline in Surfside",
                 "native": [
                   1600,
                   900
@@ -632,27 +647,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "617d50945ea4a10c8a408e9a1d88bbd11688fa8a698a2ac57828f9ac806a8cc3"
+          "screenshotSha256": "dbeff13acf6a8f0333ca5533fd99957c2b0edab07397a2a459c77fa38939c35c"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-9e886fad96/",
+          "url": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-07-3c59381d35/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower | Love Our Listings",
-            "h1": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-9e886fad96/",
-            "description": "At Residence 8A, the outdoor space wraps around a full floor and opens a view toward the Met Life Clocktower.",
-            "ogTitle": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower | Love Our Listings",
-            "ogDescription": "At Residence 8A, the outdoor space wraps around a full floor and opens a view toward the Met Life Clocktower.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
-            "twitterTitle": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower | Love Our Listings",
-            "twitterDescription": "At Residence 8A, the outdoor space wraps around a full floor and opens a view toward the Met Life Clocktower.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
+            "title": "We Love This Listing: Two views of the ocean at Fendi Ch\u00e2teau in Surfside | Love Our Listings",
+            "h1": "We Love This Listing: Two views of the ocean at Fendi Ch\u00e2teau in Surfside",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-07-3c59381d35/",
+            "description": "One view comes from a balcony on the Atlantic. The other, inside the second-floor home, takes the shape of a 600-gallon marine aquarium.",
+            "ogTitle": "We Love This Listing: Two views of the ocean at Fendi Ch\u00e2teau in Surfside | Love Our Listings",
+            "ogDescription": "One view comes from a balcony on the Atlantic. The other, inside the second-floor home, takes the shape of a 600-gallon marine aquarium.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/086d80d706e807a22c2a.jpg",
+            "twitterTitle": "We Love This Listing: Two views of the ocean at Fendi Ch\u00e2teau in Surfside | Love Our Listings",
+            "twitterDescription": "One view comes from a balcony on the Atlantic. The other, inside the second-floor home, takes the shape of a 600-gallon marine aquarium.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/086d80d706e807a22c2a.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -699,8 +714,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
-                "alt": "Upper floors of One Madison with projecting glass bays along the edge of the tower",
+                "src": "https://www.loveourlistings.com/images/source-properties/086d80d706e807a22c2a.jpg",
+                "alt": "Fendi Ch\u00e2teau and its curved balconies along the Atlantic shoreline in Surfside",
                 "native": [
                   1600,
                   900
@@ -717,23 +732,23 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/f611c8fa2e575a4da27b.jpg",
+            "src": "/images/source-properties/086d80d706e807a22c2a.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Upper floors of One Madison with projecting glass bays along the edge of the tower"
+            "alt": "Fendi Ch\u00e2teau and its curved balconies along the Atlantic shoreline in Surfside"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "28699d7801bfb04df030b65d18225624fcbb53efa2e8e0dd773d5167c9bdba07",
+          "screenshotSha256": "0b1b0452d4111322133ee41d9cf2005ffcd0b0853f3ae07eaa659800661cfe87",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 384
+              "textLength": 390
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 444
+              "textLength": 456
             },
             {
               "fontSize": 16,
@@ -769,8 +784,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
-                "alt": "Upper floors of One Madison with projecting glass bays along the edge of the tower",
+                "src": "https://www.loveourlistings.com/images/source-properties/ea9e76e7f43e050cbddd.jpg",
+                "alt": "Stone facade and upper windows of the Plaza overlooking Central Park South",
                 "native": [
                   1600,
                   900
@@ -805,7 +820,7 @@
             ]
           },
           "screenshot": "phone-home.jpg",
-          "screenshotSha256": "604896418c559c6557d4b01098eccf06ae91141c36fce783427f21193d2dd856"
+          "screenshotSha256": "359dda924cc3aad09f1ec012edbcab55795f024e9c10723f4f03a06ca3f6bc14"
         },
         {
           "page": "journal",
@@ -844,8 +859,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
-                "alt": "Upper floors of One Madison with projecting glass bays along the edge of the tower",
+                "src": "https://www.loveourlistings.com/images/source-properties/086d80d706e807a22c2a.jpg",
+                "alt": "Fendi Ch\u00e2teau and its curved balconies along the Atlantic shoreline in Surfside",
                 "native": [
                   1600,
                   900
@@ -858,8 +873,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/editorial-illustrations/owner-44dad8313b.jpg",
-                "alt": "Conceptual illustration of a beach compound and a pale pool; not a photograph of Triton on Long Bay Beach",
+                "src": "https://www.loveourlistings.com/images/source-properties/ea9e76e7f43e050cbddd.jpg",
+                "alt": "Stone facade and upper windows of the Plaza overlooking Central Park South",
                 "native": [
                   1600,
                   900
@@ -876,27 +891,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "b1e665ceb13f97cd2b51031a14cbaad69692cc1f145ea785eb02c5996c564efe"
+          "screenshotSha256": "b174e5405fa8c0611a030a796a87b640666877abadf263883d0856924ff99e10"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-9e886fad96/",
+          "url": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-07-3c59381d35/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower | Love Our Listings",
-            "h1": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-9e886fad96/",
-            "description": "At Residence 8A, the outdoor space wraps around a full floor and opens a view toward the Met Life Clocktower.",
-            "ogTitle": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower | Love Our Listings",
-            "ogDescription": "At Residence 8A, the outdoor space wraps around a full floor and opens a view toward the Met Life Clocktower.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
-            "twitterTitle": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower | Love Our Listings",
-            "twitterDescription": "At Residence 8A, the outdoor space wraps around a full floor and opens a view toward the Met Life Clocktower.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/f611c8fa2e575a4da27b.jpg",
+            "title": "We Love This Listing: Two views of the ocean at Fendi Ch\u00e2teau in Surfside | Love Our Listings",
+            "h1": "We Love This Listing: Two views of the ocean at Fendi Ch\u00e2teau in Surfside",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-07-3c59381d35/",
+            "description": "One view comes from a balcony on the Atlantic. The other, inside the second-floor home, takes the shape of a 600-gallon marine aquarium.",
+            "ogTitle": "We Love This Listing: Two views of the ocean at Fendi Ch\u00e2teau in Surfside | Love Our Listings",
+            "ogDescription": "One view comes from a balcony on the Atlantic. The other, inside the second-floor home, takes the shape of a 600-gallon marine aquarium.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/086d80d706e807a22c2a.jpg",
+            "twitterTitle": "We Love This Listing: Two views of the ocean at Fendi Ch\u00e2teau in Surfside | Love Our Listings",
+            "twitterDescription": "One view comes from a balcony on the Atlantic. The other, inside the second-floor home, takes the shape of a 600-gallon marine aquarium.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/086d80d706e807a22c2a.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -941,24 +956,48 @@
                   26
                 ],
                 "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/source-properties/086d80d706e807a22c2a.jpg",
+                "alt": "Fendi Ch\u00e2teau and its curved balconies along the Atlantic shoreline in Surfside",
+                "native": [
+                  1600,
+                  900
+                ],
+                "loaded": true,
+                "rendered": [
+                  342,
+                  192
+                ],
+                "fit": "contain"
               }
             ],
             "captionFontSizes": [],
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/f611c8fa2e575a4da27b.jpg",
+            "src": "/images/source-properties/086d80d706e807a22c2a.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Upper floors of One Madison with projecting glass bays along the edge of the tower"
+            "alt": "Fendi Ch\u00e2teau and its curved balconies along the Atlantic shoreline in Surfside"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "9aafda0a3c0fb05ff63f932332f9ef9f79d20ccd997d613c3246a50e448f1cbc",
+          "screenshotSha256": "06c76d49875665ec23cd837c441e280d95c6dddc82ab1400f730e9dd810650f6",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 384
+              "textLength": 390
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 456
+            },
+            {
+              "fontSize": 16,
+              "lineHeight": "normal",
+              "textLength": 258
             }
           ],
           "bodyScreenshot": "phone-article-body.jpg"
@@ -974,11 +1013,32 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-mansions-2026-12-01-9e886fad96",
-        "publishedAt": "2026-12-07T19:06:10-07:00",
-        "image": "/images/source-properties/f611c8fa2e575a4da27b.jpg"
+        "slug": "we-love-waterfront-2026-12-07-3c59381d35",
+        "publishedAt": "2026-12-08T08:05:06-07:00",
+        "image": "/images/source-properties/086d80d706e807a22c2a.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-waterfront-2026-12-07-3c59381d35",
+          "image": "/images/source-properties/086d80d706e807a22c2a.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-mansions-2026-12-04-c683df35ec",
+          "image": "/images/source-properties/ea9e76e7f43e050cbddd.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-waterfront-2026-12-04-7264513bb0",
+          "image": "/images/source-properties/82c19b2d58e69e052fd2.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-mansions-2026-12-01-9e886fad96",
           "image": "/images/source-properties/f611c8fa2e575a4da27b.jpg",
@@ -2289,51 +2349,52 @@
           "status": "passed"
         }
       ],
-      "artifactId": 16146840410,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48012806856/artifacts/16146336756",
-      "fresh": false,
-      "expiresAt": "2026-12-08T08:12:03.372000+00:00",
+      "artifactId": 16179459795,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747/artifacts/16181341660",
+      "fresh": true,
+      "expiresAt": "2026-12-08T15:38:23.031000+00:00",
       "green": false
     },
     "supervisor": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-08T05:28:21.232281+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47994479207",
-      "trigger": "workflow_run",
+      "checkedAt": "2026-12-08T15:08:04.833967+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089713874",
+      "trigger": "workflow_dispatch",
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "acf27e8f484cc7f24621ee2a6028b28d3832a481",
+        "sourceCommit": "aa67119f57b1f01db04946f161d3822b75278795",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "workflow_run"
+        "kind": "verified-same-publisher-dispatch",
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338"
       },
       "verified": false,
       "status": "failed",
       "findings": [
+        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47993971183",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47993971183",
-      "publisherOutcome": "no-eligible-content",
-      "publisherReceiptAgeSeconds": 200.467888,
-      "publisherOperationalStatus": "no-eligible-content",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338",
+      "publisherOutcome": "published-and-verified-with-blockers",
+      "publisherReceiptAgeSeconds": 148.385082,
+      "publisherOperationalStatus": "published-and-verified-with-blockers",
       "queueProgress": {
-        "checkedAt": "2026-12-08T05:25:01.311848+00:00",
+        "checkedAt": "2026-12-08T15:05:37.333582+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "no-eligible-content",
+        "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 110,
+        "feedItemsParsed": 108,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -2360,8 +2421,8 @@
             "itemsParsed": 10,
             "parseRejected": 0,
             "dispositions": {
-              "candidate-admitted": 5,
               "not-individual-property": 3,
+              "candidate-admitted": 5,
               "already-published": 2
             }
           },
@@ -2387,10 +2448,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 30,
-            "parseRejected": 0,
+            "itemsParsed": 28,
+            "parseRejected": 2,
             "dispositions": {
-              "discovery-original-link-required": 30
+              "discovery-original-link-required": 28
             }
           },
           {
@@ -2398,26 +2459,27 @@
             "itemsParsed": 30,
             "parseRejected": 0,
             "dispositions": {
+              "not-individual-property": 6,
               "candidate-admitted": 1,
-              "not-individual-property": 5,
               "already-published": 7,
-              "outside-lookback": 17
+              "outside-lookback": 16
             }
           }
         ],
-        "newCandidatesDiscovered": 0,
-        "candidatesConsidered": 19,
-        "inScopeQueueCandidates": 18,
-        "attemptedThisRun": 2,
-        "skippedThisRun": 17,
+        "newCandidatesDiscovered": 4,
+        "candidatesConsidered": 23,
+        "inScopeQueueCandidates": 22,
+        "attemptedThisRun": 4,
+        "skippedThisRun": 19,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 13,
-          "attempt-failed": 2,
-          "retry-cooldown": 3
+          "stored-awaiting-verification": 3,
+          "deferred-article-limit": 5,
+          "attempt-failed": 1
         },
-        "newFeaturesStored": 0,
-        "verifiedPublicationsThisRun": 0,
+        "newFeaturesStored": 3,
+        "verifiedPublicationsThisRun": 3,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -2445,10 +2507,22 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Singular Waterfront Villa in Palm Beach",
+            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
+            "sourceId": "reviewed-cityrealty",
+            "title": "Three river-facing windows at Brooklyn\u2019s Austin Nichols House",
             "collection": "waterfront",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Rare Napa Valley Compound",
+            "collection": "acreage",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -2457,10 +2531,70 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
+            "sourceId": "reviewed-cityrealty",
+            "title": "At the Plaza, two apartments share one long park view",
+            "collection": "mansions",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+            "sourceId": "robb-property",
+            "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+            "sourceId": "robb-property",
+            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "collection": "waterfront",
+            "outcome": "deferred-article-limit",
+            "failedAttempts": 0,
+            "checks": 0,
+            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
+            "sourceId": "reviewed-cityrealty",
+            "title": "Nineteen casement windows above Chelsea at London Terrace",
+            "collection": "mansions",
+            "outcome": "attempt-failed",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-08T21:05:06.541152+00:00",
+            "reason": "No usable exact-source featured photo: HTTP Error 429: Too many requests (f061ab2)",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+            "sourceId": "robb-property",
+            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
             "sourceId": "sothebys-property",
-            "title": "Inside a Rare Napa Valley Compound",
-            "collection": "acreage",
+            "title": "Inside a Singular Waterfront Villa in Palm Beach",
+            "collection": "waterfront",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -2481,9 +2615,9 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
             "sourceId": "robb-property",
-            "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
+            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
             "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -2517,15 +2651,27 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
             "sourceId": "robb-property",
-            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+            "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
             "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/fendi-chateau-miami-condo-1238891038",
+            "sourceId": "robb-property",
+            "title": "At Miami\u2019s Fendi Chateau, This $13.4 Million Residence Is Anchored by a 600-Gallon Aquarium",
+            "collection": "waterfront",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 1,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2533,18 +2679,6 @@
             "sourceId": "robb-property",
             "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
-            "sourceId": "robb-property",
-            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
-            "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -2565,18 +2699,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
-            "sourceId": "robb-property",
-            "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
-            "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
             "sourceId": "robb-property",
             "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
@@ -2589,39 +2711,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
-            "sourceId": "robb-property",
-            "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
-            "collection": "mansions",
-            "outcome": "attempt-failed",
-            "failedAttempts": 4,
-            "checks": 4,
-            "nextAttemptAt": "2026-12-08T11:24:28.905965+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
-            "sourceId": "countrylife-property",
-            "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
-            "collection": "mansions",
-            "outcome": "attempt-failed",
-            "failedAttempts": 2,
-            "checks": 2,
-            "nextAttemptAt": "2026-12-08T11:24:28.905965+00:00",
-            "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
             "sourceId": "robb-property",
             "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
+            "outcome": "deferred-article-limit",
             "failedAttempts": 1,
             "checks": 1,
-            "nextAttemptAt": "2026-12-08T08:06:10.040422+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2629,56 +2727,68 @@
             "sourceId": "robb-property",
             "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
+            "outcome": "deferred-article-limit",
             "failedAttempts": 1,
             "checks": 1,
-            "nextAttemptAt": "2026-12-08T08:06:10.040422+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/fendi-chateau-miami-condo-1238891038",
+            "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
             "sourceId": "robb-property",
-            "title": "At Miami\u2019s Fendi Chateau, This $13.4 Million Residence Is Anchored by a 600-Gallon Aquarium",
+            "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-08T08:06:10.040422+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "outcome": "deferred-article-limit",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+            "sourceId": "countrylife-property",
+            "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
+            "collection": "mansions",
+            "outcome": "deferred-article-limit",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           }
         ]
       },
       "apiAccessReceipt": {
-        "runId": "47993971183",
+        "runId": "48089090338",
         "status": "passed",
-        "checkedAt": "2026-12-08T05:24:26.818771+00:00"
+        "checkedAt": "2026-12-08T15:05:03.653175+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
         "lastVerifiedPublication": {
-          "id": "loveourlistings.com:we-love-mansions-2026-12-01-9e886fad96",
+          "id": "loveourlistings.com:we-love-waterfront-2026-12-04-7264513bb0",
           "site": "loveourlistings.com",
-          "title": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower",
-          "publishedAt": "2026-12-07T19:06:10-07:00",
-          "verifiedAt": "2026-12-08T02:07:44.528835+00:00",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-9e886fad96/",
+          "title": "We Love This Listing: Three river-facing windows at Brooklyn\u2019s Austin Nichols House",
+          "publishedAt": "2026-12-08T08:05:06-07:00",
+          "verifiedAt": "2026-12-08T15:06:48.651326+00:00",
+          "url": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-04-7264513bb0/",
           "status": "done",
-          "checkedAt": "2026-12-08T02:07:44.928329+00:00"
+          "checkedAt": "2026-12-08T15:06:49.132003+00:00"
         },
-        "ageSeconds": 12132.051888,
-        "inspectionRequired": true,
+        "ageSeconds": 180.01685,
+        "inspectionRequired": false,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
       "deployedSotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "b74e1f707c6b62fac1b9e9d8a63df202a03fdde3",
-        "trigger": "schedule"
+        "sourceCommit": "4a3c9d5c81177cf71bc791aea2d68aeb7f791d5f",
+        "trigger": "push"
       },
-      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-9e886fad96/",
+      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-07-3c59381d35/",
       "matchedPublishedPage": true,
       "actualSourceApiDeploymentPublicationChecks": true,
       "sourceCount": 7,
@@ -2687,10 +2797,10 @@
         "christies-property"
       ],
       "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47994100814",
-        "checkedAt": "2026-12-08T05:25:53.319Z",
+        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48012806856",
+        "checkedAt": "2026-12-08T07:42:03.372Z",
         "status": "failed",
-        "artifactId": 16138401077
+        "artifactId": 16146840410
       },
       "checksExecuted": [
         "actual publisher run and durable receipt pairing",
@@ -2700,9 +2810,9 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 16137154995,
-      "fresh": false,
-      "expiresAt": "2026-12-08T05:58:21.232281+00:00",
+      "artifactId": 16180213497,
+      "fresh": true,
+      "expiresAt": "2026-12-08T15:38:04.833967+00:00",
       "green": false
     },
     "watchdog": {
@@ -2808,17 +2918,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "4a3c9d5c81177cf71bc791aea2d68aeb7f791d5f",
+      "sourceCommit": "e50b33aa272d9b5f744ea1f1edb1c304b5744ab8",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-08T15:05:37.333582+00:00",
+      "observedAt": "2026-12-08T15:10:00.606475+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089900163",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089900163",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
       "rawTrigger": "push",
@@ -2840,38 +2950,38 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089900163"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "acf27e8f484cc7f24621ee2a6028b28d3832a481",
+      "sourceCommit": "48c5755c882a4b70a8675ae97c6e5c14507a2c9b",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-08T07:42:03.372Z",
+      "observedAt": "2026-12-08T15:08:23.031Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48012806856",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48012806856/artifacts/16146840410",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747/artifacts/16179459795",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "schedule",
+      "rawTrigger": "workflow_dispatch",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": false,
+      "fresh": true,
       "findings": [
         "published-archive/we-love-beach-properties-2026-11-24-fa9163f778: native-below1600x900",
         "published-archive/we-love-penthouses-2026-11-18-4317cc04a6: nonstandard1600x900-output",
         "desktop/home: photo-credit-below12px",
         "phone/home: photo-credit-below12px"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48012806856/artifacts/16146336756",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48012806856/artifacts/16146336756",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747/artifacts/16181341660",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747/artifacts/16181341660",
       "pageUrls": [
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-01-9e886fad96/",
+        "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-07-3c59381d35/",
         "https://www.loveourlistings.com/journal/",
         "https://www.loveourlistings.com/"
       ]
@@ -2879,30 +2989,30 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "acf27e8f484cc7f24621ee2a6028b28d3832a481",
+      "sourceCommit": "aa67119f57b1f01db04946f161d3822b75278795",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-08T05:28:21.232281+00:00",
+      "observedAt": "2026-12-08T15:08:04.833967+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47994479207",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47994479207/artifacts/16137154995",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089713874",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089713874/artifacts/16180213497",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "workflow_run",
+      "rawTrigger": "workflow_dispatch",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": false,
+      "fresh": true,
       "findings": [
+        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47993971183",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
