@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-08T15:15:27.083971+00:00",
+  "checkedAt": "2026-12-08T17:09:05.394410+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "43161c38eaa078be68dfcbbcc584ba9434f28d9b",
+    "sourceCommit": "7db49809090983705ced6c9085d62feebba2873a",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,20 +13,21 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-08T15:13:18.982170+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48090690816",
-      "trigger": "push",
+      "checkedAt": "2026-12-08T17:08:48.045003+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48114466323",
+      "trigger": "schedule",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "23e4aab0e15194147c3d017a9e744140f2cd11f2",
-        "trigger": "push"
+        "sourceCommit": "20847fd6a981a5105e968865b6f7510a1f0eaf52",
+        "trigger": "schedule"
       },
       "runtimeVerified": true,
-      "unattendedExecution": false,
+      "unattendedExecution": true,
       "automaticOriginProof": {
-        "verified": false
+        "verified": true,
+        "kind": "schedule"
       },
       "verified": false,
       "status": "failed",
@@ -40,12 +41,12 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "published-and-verified-with-blockers",
+      "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-08T15:13:18.982170+00:00",
+        "checkedAt": "2026-12-08T17:08:48.045003+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
         "feedItemsParsed": 110,
@@ -65,9 +66,9 @@
             "itemsParsed": 10,
             "parseRejected": 0,
             "dispositions": {
+              "candidate-admitted": 3,
               "not-individual-property": 3,
-              "candidate-admitted": 2,
-              "outside-lookback": 5
+              "outside-lookback": 4
             }
           },
           {
@@ -121,19 +122,19 @@
           }
         ],
         "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 22,
-        "inScopeQueueCandidates": 21,
-        "attemptedThisRun": 2,
-        "skippedThisRun": 20,
+        "candidatesConsidered": 21,
+        "inScopeQueueCandidates": 20,
+        "attemptedThisRun": 4,
+        "skippedThisRun": 17,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 13,
-          "stored-awaiting-verification": 2,
+          "attempt-failed": 4,
           "retry-cooldown": 2,
-          "deferred-article-limit": 4
+          "deferred-attempt-budget": 1
         },
-        "newFeaturesStored": 2,
-        "verifiedPublicationsThisRun": 2,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -161,39 +162,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://timesofindia.indiatimes.com/science/nature/in-2014-california-approved-a-185-home-development-on-ferrini-ranch-12-years-later-15-million-in-state-grants-will-help-protect-the-869-acre-property-and-link-more-than-20000-acres-of-protected-land/articleshow/136473755.cms",
-            "sourceId": "reviewed-times-of-india",
-            "title": "At Ferrini Ranch, 869 acres connect two stretches of Monterey County habitat",
-            "collection": "ranches",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
             "sourceId": "sothebys-property",
-            "title": "Inside a Singular Waterfront Villa in Palm Beach",
+            "title": "Inside a Quintessential Hamptons Estate",
             "collection": "waterfront",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.thepropertydaily.co.uk/article/2026/11/28/britain%E2%80%99s-ultimate-christmas-homes-currently-market",
-            "sourceId": "reviewed-the-property-daily",
-            "title": "Battlements for a country retreat at Augill Castle",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
+            "outcome": "attempt-failed",
+            "failedAttempts": 1,
             "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
+            "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
+            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
@@ -209,6 +186,18 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+            "sourceId": "robb-property",
+            "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
             "sourceId": "robb-property",
             "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
@@ -221,21 +210,21 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
-            "sourceId": "robb-property",
-            "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Singular Waterfront Villa in Palm Beach",
             "collection": "waterfront",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/la-reve-jae-omar-beverly-hills-estate-1238858451",
             "sourceId": "robb-property",
-            "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+            "title": "Inside a $24 Million Beverly Hills Estate Inspired by Designer Jae Omar\u2019s Time in Paris",
             "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -257,21 +246,21 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
             "sourceId": "robb-property",
-            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
             "collection": "waterfront",
-            "outcome": "retry-cooldown",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-08T21:09:06.701999+00:00",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/la-reve-jae-omar-beverly-hills-estate-1238858451",
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
             "sourceId": "robb-property",
-            "title": "Inside a $24 Million Beverly Hills Estate Inspired by Designer Jae Omar\u2019s Time in Paris",
+            "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
             "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -293,9 +282,21 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
             "sourceId": "robb-property",
-            "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
+            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "collection": "waterfront",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-08T21:09:06.701999+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
+            "sourceId": "robb-property",
+            "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
             "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -309,18 +310,6 @@
             "sourceId": "robb-property",
             "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
             "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
-            "sourceId": "robb-property",
-            "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
-            "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -345,11 +334,11 @@
             "sourceId": "robb-property",
             "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
             "collection": "mansions",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-08T15:12:54.570686+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
+            "outcome": "attempt-failed",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -357,11 +346,11 @@
             "sourceId": "robb-property",
             "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
             "collection": "mansions",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-08T15:12:54.570686+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
+            "outcome": "attempt-failed",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -369,11 +358,11 @@
             "sourceId": "robb-property",
             "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
             "collection": "mansions",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 4,
-            "checks": 4,
-            "nextAttemptAt": "2026-12-08T15:12:54.570686+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
+            "outcome": "attempt-failed",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -381,11 +370,11 @@
             "sourceId": "countrylife-property",
             "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
             "collection": "mansions",
-            "outcome": "deferred-article-limit",
+            "outcome": "deferred-attempt-budget",
             "failedAttempts": 2,
             "checks": 2,
-            "nextAttemptAt": "2026-12-08T15:12:54.570686+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
+            "nextAttemptAt": "2026-12-08T17:08:11.101470+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
             "duplicateOfArticleSlug": null
           },
           {
@@ -402,9 +391,9 @@
           }
         ]
       },
-      "operationalStatus": "published-and-verified-with-blockers",
+      "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-08T15:43:18.982170+00:00",
+      "expiresAt": "2026-12-08T17:38:48.045003+00:00",
       "green": false
     },
     "visual": {
@@ -2325,7 +2314,7 @@
       ],
       "artifactId": 16179459795,
       "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747/artifacts/16181341660",
-      "fresh": true,
+      "fresh": false,
       "expiresAt": "2026-12-08T15:38:23.031000+00:00",
       "green": false
     },
@@ -2333,42 +2322,42 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-08T15:08:04.833967+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089713874",
-      "trigger": "workflow_dispatch",
+      "checkedAt": "2026-12-08T16:52:27.737194+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48111264929",
+      "trigger": "schedule",
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "aa67119f57b1f01db04946f161d3822b75278795",
+        "sourceCommit": "20847fd6a981a5105e968865b6f7510a1f0eaf52",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338"
+        "kind": "schedule"
       },
       "verified": false,
       "status": "failed",
       "findings": [
+        "publisher-heartbeat-stale-or-missing",
         "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48090690816",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48090690816",
       "publisherOutcome": "published-and-verified-with-blockers",
-      "publisherReceiptAgeSeconds": 148.385082,
+      "publisherReceiptAgeSeconds": 5949.592447,
       "publisherOperationalStatus": "published-and-verified-with-blockers",
       "queueProgress": {
-        "checkedAt": "2026-12-08T15:05:37.333582+00:00",
+        "checkedAt": "2026-12-08T15:13:18.982170+00:00",
         "runtimeState": "running",
         "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 108,
+        "feedItemsParsed": 110,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -2396,8 +2385,8 @@
             "parseRejected": 0,
             "dispositions": {
               "not-individual-property": 3,
-              "candidate-admitted": 5,
-              "already-published": 2
+              "candidate-admitted": 4,
+              "already-published": 3
             }
           },
           {
@@ -2422,10 +2411,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 28,
-            "parseRejected": 2,
+            "itemsParsed": 30,
+            "parseRejected": 0,
             "dispositions": {
-              "discovery-original-link-required": 28
+              "discovery-original-link-required": 30
             }
           },
           {
@@ -2440,20 +2429,20 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 4,
-        "candidatesConsidered": 23,
-        "inScopeQueueCandidates": 22,
-        "attemptedThisRun": 4,
-        "skippedThisRun": 19,
+        "newCandidatesDiscovered": 1,
+        "candidatesConsidered": 22,
+        "inScopeQueueCandidates": 21,
+        "attemptedThisRun": 2,
+        "skippedThisRun": 20,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 13,
-          "stored-awaiting-verification": 3,
-          "deferred-article-limit": 5,
-          "attempt-failed": 1
+          "stored-awaiting-verification": 2,
+          "retry-cooldown": 2,
+          "deferred-article-limit": 4
         },
-        "newFeaturesStored": 3,
-        "verifiedPublicationsThisRun": 3,
+        "newFeaturesStored": 2,
+        "verifiedPublicationsThisRun": 2,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -2481,10 +2470,34 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
-            "sourceId": "reviewed-cityrealty",
-            "title": "Three river-facing windows at Brooklyn\u2019s Austin Nichols House",
+            "sourceUrl": "https://timesofindia.indiatimes.com/science/nature/in-2014-california-approved-a-185-home-development-on-ferrini-ranch-12-years-later-15-million-in-state-grants-will-help-protect-the-869-acre-property-and-link-more-than-20000-acres-of-protected-land/articleshow/136473755.cms",
+            "sourceId": "reviewed-times-of-india",
+            "title": "At Ferrini Ranch, 869 acres connect two stretches of Monterey County habitat",
+            "collection": "ranches",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Singular Waterfront Villa in Palm Beach",
             "collection": "waterfront",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "HTTP Error 403: Forbidden",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.thepropertydaily.co.uk/article/2026/11/28/britain%E2%80%99s-ultimate-christmas-homes-currently-market",
+            "sourceId": "reviewed-the-property-daily",
+            "title": "Battlements for a country retreat at Augill Castle",
+            "collection": "mansions",
             "outcome": "stored-awaiting-verification",
             "failedAttempts": 0,
             "checks": 1,
@@ -2505,93 +2518,9 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
-            "sourceId": "reviewed-cityrealty",
-            "title": "At the Plaza, two apartments share one long park view",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
             "sourceId": "robb-property",
             "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
-            "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
-            "sourceId": "robb-property",
-            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
-            "collection": "waterfront",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 0,
-            "checks": 0,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
-            "sourceId": "reviewed-cityrealty",
-            "title": "Nineteen casement windows above Chelsea at London Terrace",
-            "collection": "mansions",
-            "outcome": "attempt-failed",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-08T21:05:06.541152+00:00",
-            "reason": "No usable exact-source featured photo: HTTP Error 429: Too many requests (f061ab2)",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
-            "sourceId": "robb-property",
-            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
-            "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Singular Waterfront Villa in Palm Beach",
-            "collection": "waterfront",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
-            "sourceId": "robb-property",
-            "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
-            "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
-            "sourceId": "robb-property",
-            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
             "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -2613,9 +2542,69 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+            "sourceId": "robb-property",
+            "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+            "sourceId": "robb-property",
+            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+            "sourceId": "robb-property",
+            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "collection": "waterfront",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-08T21:09:06.701999+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/la-reve-jae-omar-beverly-hills-estate-1238858451",
             "sourceId": "robb-property",
             "title": "Inside a $24 Million Beverly Hills Estate Inspired by Designer Jae Omar\u2019s Time in Paris",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+            "sourceId": "robb-property",
+            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+            "sourceId": "robb-property",
+            "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
             "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -2629,30 +2618,6 @@
             "sourceId": "robb-property",
             "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
             "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/fendi-chateau-miami-condo-1238891038",
-            "sourceId": "robb-property",
-            "title": "At Miami\u2019s Fendi Chateau, This $13.4 Million Residence Is Anchored by a 600-Gallon Aquarium",
-            "collection": "waterfront",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 1,
-            "checks": 2,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
-            "sourceId": "robb-property",
-            "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
-            "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -2692,7 +2657,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 1,
             "checks": 1,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "nextAttemptAt": "2026-12-08T15:12:54.570686+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
@@ -2704,7 +2669,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 1,
             "checks": 1,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "nextAttemptAt": "2026-12-08T15:12:54.570686+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
@@ -2716,7 +2681,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 4,
             "checks": 4,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "nextAttemptAt": "2026-12-08T15:12:54.570686+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
@@ -2728,30 +2693,42 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 2,
             "checks": 2,
-            "nextAttemptAt": "2026-12-08T15:05:06.541152+00:00",
+            "nextAttemptAt": "2026-12-08T15:12:54.570686+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
+            "sourceId": "reviewed-cityrealty",
+            "title": "Nineteen casement windows above Chelsea at London Terrace",
+            "collection": "mansions",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-08T21:05:06.541152+00:00",
+            "reason": "No usable exact-source featured photo: HTTP Error 429: Too many requests (f061ab2)",
             "duplicateOfArticleSlug": null
           }
         ]
       },
       "apiAccessReceipt": {
-        "runId": "48089090338",
+        "runId": "48090690816",
         "status": "passed",
-        "checkedAt": "2026-12-08T15:05:03.653175+00:00"
+        "checkedAt": "2026-12-08T15:12:52.732794+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
         "lastVerifiedPublication": {
-          "id": "loveourlistings.com:we-love-waterfront-2026-12-04-7264513bb0",
+          "id": "loveourlistings.com:we-love-ranches-2026-12-06-d89cd675c7",
           "site": "loveourlistings.com",
-          "title": "We Love This Listing: Three river-facing windows at Brooklyn\u2019s Austin Nichols House",
-          "publishedAt": "2026-12-08T08:05:06-07:00",
-          "verifiedAt": "2026-12-08T15:06:48.651326+00:00",
-          "url": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-04-7264513bb0/",
+          "title": "We Love This Listing: At Ferrini Ranch, 869 acres connect two stretches of Monterey County habitat",
+          "publishedAt": "2026-12-08T08:12:54-07:00",
+          "verifiedAt": "2026-12-08T15:14:32.108637+00:00",
+          "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-06-d89cd675c7/",
           "status": "done",
-          "checkedAt": "2026-12-08T15:06:49.132003+00:00"
+          "checkedAt": "2026-12-08T15:14:32.622709+00:00"
         },
-        "ageSeconds": 180.01685,
+        "ageSeconds": 5975.105616,
         "inspectionRequired": false,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
@@ -2759,10 +2736,10 @@
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "4a3c9d5c81177cf71bc791aea2d68aeb7f791d5f",
+        "sourceCommit": "23e4aab0e15194147c3d017a9e744140f2cd11f2",
         "trigger": "push"
       },
-      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-07-3c59381d35/",
+      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-03-931f94e587/",
       "matchedPublishedPage": true,
       "actualSourceApiDeploymentPublicationChecks": true,
       "sourceCount": 7,
@@ -2771,10 +2748,10 @@
         "christies-property"
       ],
       "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48012806856",
-        "checkedAt": "2026-12-08T07:42:03.372Z",
+        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747",
+        "checkedAt": "2026-12-08T15:08:23.031Z",
         "status": "failed",
-        "artifactId": 16146840410
+        "artifactId": 16179459795
       },
       "checksExecuted": [
         "actual publisher run and durable receipt pairing",
@@ -2784,19 +2761,19 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 16180213497,
-      "fresh": true,
-      "expiresAt": "2026-12-08T15:38:04.833967+00:00",
+      "artifactId": 16190691605,
+      "fresh": false,
+      "expiresAt": "2026-12-08T17:22:27.737194+00:00",
       "green": false
     },
     "watchdog": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "watchdog",
-      "checkedAt": "2026-12-08T15:00:37.291Z",
-      "runId": "3ac33277-aa79-4946-97fc-5d2caae0446c",
+      "checkedAt": "2026-12-08T17:00:37.360Z",
+      "runId": "86fd7d7f-de9c-4b49-a4a9-677ba6e0d550",
       "runUrl": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "runRef": "vercel:dpl_GiqEShS82WQTJzYULQBP3t8VC6ye:3ac33277-aa79-4946-97fc-5d2caae0446c",
+      "runRef": "vercel:dpl_6r2HmfgpsBHZAZtAriKP1kkdhepR:86fd7d7f-de9c-4b49-a4a9-677ba6e0d550",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "trigger": "managed-scheduler",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
@@ -2808,7 +2785,7 @@
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "acf27e8f484cc7f24621ee2a6028b28d3832a481",
+        "sourceCommit": "20847fd6a981a5105e968865b6f7510a1f0eaf52",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "status": "failed",
@@ -2825,25 +2802,25 @@
         "supervisor-reports-unresolved-failures"
       ],
       "workerAndSupervisorSilentDetection": true,
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47993971183",
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47992075402",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48090690816",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089713874",
       "ownerAlertDelivery": {
         "verified": false,
         "receiptUrl": null,
-        "expectedEventId": "loveourlistings.com:four-roles:ae0f9793f128377f58f840db",
+        "expectedEventId": "loveourlistings.com:four-roles:537b2cde27d5c6a9d9743773",
         "deliveredAt": null,
         "pullDelivery": null,
         "ownerReadVerified": false
       },
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "recoveryRef": null,
-      "probeRunId": "3ac33277-aa79-4946-97fc-5d2caae0446c",
+      "probeRunId": "86fd7d7f-de9c-4b49-a4a9-677ba6e0d550",
       "probeScope": "Private labeled controlled heartbeat test, not a production outage or publication recovery",
       "alerts": [
         {
-          "id": "loveourlistings.com:four-roles:ae0f9793f128377f58f840db",
+          "id": "loveourlistings.com:four-roles:537b2cde27d5c6a9d9743773",
           "fingerprint": "9fd7095d8979c148376f42f6",
-          "blockedSince": "2026-12-08T05:45:37.632Z",
+          "blockedSince": "2026-12-08T15:30:37.406Z",
           "site": "loveourlistings.com",
           "type": "task_blocked",
           "cause": [
@@ -2856,12 +2833,12 @@
           "owner": "Existing Command Center / owner alert receiver",
           "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
           "deliveryStatus": "pending-unverified",
-          "checkedAt": "2026-12-08T15:00:37.291Z"
+          "checkedAt": "2026-12-08T17:00:37.360Z"
         }
       ],
       "actualSilenceObserved": true,
       "fresh": true,
-      "expiresAt": "2026-12-08T15:30:37.291000+00:00",
+      "expiresAt": "2026-12-08T17:30:37.360000+00:00",
       "green": false
     }
   },
@@ -2870,9 +2847,9 @@
   "scope": "Actual site-specific runtime/artifact receipts; no config-only or manual-publication green",
   "ownerAlerts": [
     {
-      "id": "loveourlistings.com:four-roles:ae0f9793f128377f58f840db",
+      "id": "loveourlistings.com:four-roles:537b2cde27d5c6a9d9743773",
       "fingerprint": "9fd7095d8979c148376f42f6",
-      "blockedSince": "2026-12-08T05:45:37.632Z",
+      "blockedSince": "2026-12-08T15:30:37.406Z",
       "site": "loveourlistings.com",
       "type": "task_blocked",
       "cause": [
@@ -2885,28 +2862,28 @@
       "owner": "Existing Command Center / owner alert receiver",
       "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
       "deliveryStatus": "pending-unverified",
-      "checkedAt": "2026-12-08T15:00:37.291Z"
+      "checkedAt": "2026-12-08T17:00:37.360Z"
     }
   ],
   "receipts": [
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "23e4aab0e15194147c3d017a9e744140f2cd11f2",
+      "sourceCommit": "20847fd6a981a5105e968865b6f7510a1f0eaf52",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-08T15:13:18.982170+00:00",
+      "observedAt": "2026-12-08T17:08:48.045003+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48090690816",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48090690816",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48114466323",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48114466323",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "push",
-      "trigger": "push",
+      "rawTrigger": "schedule",
+      "trigger": "managed-scheduler",
       "runtimeVerified": true,
       "fresh": true,
       "findings": [
@@ -2924,7 +2901,7 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48090690816"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48114466323"
     },
     {
       "site": "loveourlistings.com",
@@ -2945,7 +2922,7 @@
       "rawTrigger": "workflow_dispatch",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": true,
+      "fresh": false,
       "findings": [
         "published-archive/we-love-beach-properties-2026-11-24-fa9163f778: native-below1600x900",
         "published-archive/we-love-penthouses-2026-11-18-4317cc04a6: nonstandard1600x900-output",
@@ -2955,53 +2932,54 @@
       "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747/artifacts/16181341660",
       "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089703747/artifacts/16181341660",
       "pageUrls": [
+        "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-07-3c59381d35/",
         "https://www.loveourlistings.com/",
-        "https://www.loveourlistings.com/journal/",
-        "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-07-3c59381d35/"
+        "https://www.loveourlistings.com/journal/"
       ]
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "aa67119f57b1f01db04946f161d3822b75278795",
+      "sourceCommit": "20847fd6a981a5105e968865b6f7510a1f0eaf52",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-08T15:08:04.833967+00:00",
+      "observedAt": "2026-12-08T16:52:27.737194+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089713874",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089713874/artifacts/16180213497",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48111264929",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48111264929/artifacts/16190691605",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "workflow_dispatch",
+      "rawTrigger": "schedule",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": true,
+      "fresh": false,
       "findings": [
+        "publisher-heartbeat-stale-or-missing",
         "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089090338",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48090690816",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "acf27e8f484cc7f24621ee2a6028b28d3832a481",
+      "sourceCommit": "20847fd6a981a5105e968865b6f7510a1f0eaf52",
       "check": "role:independent-watchdog",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-08T15:00:37.291Z",
+      "observedAt": "2026-12-08T17:00:37.360Z",
       "actorId": "loveourlistings-independent-vercel-watchdog",
       "executionProvider": "Vercel Functions / Cron",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
-      "runRef": "vercel:dpl_GiqEShS82WQTJzYULQBP3t8VC6ye:3ac33277-aa79-4946-97fc-5d2caae0446c",
+      "runRef": "vercel:dpl_6r2HmfgpsBHZAZtAriKP1kkdhepR:86fd7d7f-de9c-4b49-a4a9-677ba6e0d550",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
@@ -3015,7 +2993,7 @@
         "supervisor-reports-unresolved-failures",
         "actual-owner-alert-delivery-unverified"
       ],
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47992075402",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48089713874",
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "ownerDeliveryRef": null,
       "recoveryRef": null,
