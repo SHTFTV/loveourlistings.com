@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-07T16:24:53.879302+00:00",
+  "checkedAt": "2026-12-08T02:08:32.087148+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "fc2b481dd7b393be5ccf62fa77c6a80102c76681",
+    "sourceCommit": "d5e3ef8a534d49b2f2efe1207ca8df36da68ef30",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,18 +13,18 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-07T16:24:42.611548+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47865885702",
-      "trigger": "workflow_dispatch",
+      "checkedAt": "2026-12-08T02:06:48.643626+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47968007793",
+      "trigger": "push",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "ad08d78a3287e68bbf9d424d9cbdfb826cbbfe96",
-        "trigger": "workflow_dispatch"
+        "sourceCommit": "68527f4d1915151fb1afbfad2d2302a89d6a0a4c",
+        "trigger": "push"
       },
       "runtimeVerified": true,
-      "unattendedExecution": true,
+      "unattendedExecution": false,
       "automaticOriginProof": {
         "verified": false
       },
@@ -40,15 +40,15 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "no-eligible-content",
+      "outcome": "published-and-verified-with-blockers",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-07T16:24:42.611548+00:00",
+        "checkedAt": "2026-12-08T02:06:48.643626+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "no-eligible-content",
+        "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 110,
+        "feedItemsParsed": 109,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -65,9 +65,9 @@
             "itemsParsed": 10,
             "parseRejected": 0,
             "dispositions": {
-              "not-individual-property": 4,
+              "not-individual-property": 3,
               "candidate-admitted": 2,
-              "outside-lookback": 4
+              "outside-lookback": 5
             }
           },
           {
@@ -75,9 +75,9 @@
             "itemsParsed": 10,
             "parseRejected": 0,
             "dispositions": {
-              "not-individual-property": 2,
-              "candidate-admitted": 3,
-              "already-published": 5
+              "candidate-admitted": 5,
+              "not-individual-property": 3,
+              "already-published": 2
             }
           },
           {
@@ -102,10 +102,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 30,
-            "parseRejected": 0,
+            "itemsParsed": 29,
+            "parseRejected": 1,
             "dispositions": {
-              "discovery-original-link-required": 30
+              "discovery-original-link-required": 29
             }
           },
           {
@@ -115,23 +115,25 @@
             "dispositions": {
               "candidate-admitted": 1,
               "not-individual-property": 5,
-              "already-published": 8,
-              "outside-lookback": 16
+              "already-published": 7,
+              "outside-lookback": 17
             }
           }
         ],
-        "newCandidatesDiscovered": 0,
-        "candidatesConsidered": 17,
-        "inScopeQueueCandidates": 16,
-        "attemptedThisRun": 0,
-        "skippedThisRun": 17,
+        "newCandidatesDiscovered": 4,
+        "candidatesConsidered": 20,
+        "inScopeQueueCandidates": 19,
+        "attemptedThisRun": 4,
+        "skippedThisRun": 16,
         "outcomes": {
           "not-individual-property": 1,
-          "quarantined-retry-exhausted": 14,
-          "retry-cooldown": 2
+          "quarantined-retry-exhausted": 13,
+          "stored-awaiting-verification": 1,
+          "attempt-failed": 3,
+          "deferred-attempt-budget": 2
         },
-        "newFeaturesStored": 0,
-        "verifiedPublicationsThisRun": 0,
+        "newFeaturesStored": 1,
+        "verifiedPublicationsThisRun": 1,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -183,15 +185,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/dana-point-oceanfront-estate-1238852052",
-            "sourceId": "robb-property",
-            "title": "This $65 Million California Mansion Comes With Over 100 Feet of Beach Frontage",
+            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/manhattan-sales-675m-sherry-netherland-co-op-sells-just-8m-foster-partners-designed-condos-lead-holiday-week/75564",
+            "sourceId": "reviewed-cityrealty",
+            "title": "One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -219,14 +221,14 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
             "sourceId": "robb-property",
-            "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+            "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
+            "outcome": "attempt-failed",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-08T08:06:10.040422+00:00",
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
@@ -235,6 +237,66 @@
             "sourceId": "robb-property",
             "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
             "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
+            "sourceId": "robb-property",
+            "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
+            "collection": "mansions",
+            "outcome": "attempt-failed",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-08T08:06:10.040422+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+            "sourceId": "robb-property",
+            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/fendi-chateau-miami-condo-1238891038",
+            "sourceId": "robb-property",
+            "title": "At Miami\u2019s Fendi Chateau, This $13.4 Million Residence Is Anchored by a 600-Gallon Aquarium",
+            "collection": "mansions",
+            "outcome": "attempt-failed",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-08T08:06:10.040422+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
+            "sourceId": "robb-property",
+            "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
+            "sourceId": "robb-property",
+            "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
+            "collection": "mansions",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -255,34 +317,10 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
-            "sourceId": "robb-property",
-            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
-            "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
             "sourceId": "robb-property",
             "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
-            "sourceId": "robb-property",
-            "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
-            "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
@@ -319,11 +357,11 @@
             "sourceId": "robb-property",
             "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
+            "outcome": "deferred-attempt-budget",
             "failedAttempts": 3,
             "checks": 3,
-            "nextAttemptAt": "2026-12-07T22:11:04.672738+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "nextAttemptAt": "2026-12-08T02:06:10.040422+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
             "duplicateOfArticleSlug": null
           },
           {
@@ -331,18 +369,18 @@
             "sourceId": "countrylife-property",
             "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
+            "outcome": "deferred-attempt-budget",
             "failedAttempts": 1,
             "checks": 1,
-            "nextAttemptAt": "2026-12-07T22:11:04.672738+00:00",
-            "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
+            "nextAttemptAt": "2026-12-08T02:06:10.040422+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
             "duplicateOfArticleSlug": null
           }
         ]
       },
-      "operationalStatus": "no-eligible-content",
+      "operationalStatus": "published-and-verified-with-blockers",
       "fresh": true,
-      "expiresAt": "2026-12-07T16:54:42.611548+00:00",
+      "expiresAt": "2026-12-08T02:36:48.643626+00:00",
       "green": false
     },
     "visual": {
@@ -350,20 +388,19 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-07T16:15:30.008Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47863449013",
-      "trigger": "workflow_dispatch",
+      "checkedAt": "2026-12-07T21:52:24.746Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47927624331",
+      "trigger": "schedule",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47863156679"
+        "kind": "schedule"
       },
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "8970dd83541623053def6acde98c73cce0e9381a",
+        "sourceCommit": "d4321cf10b96db89254844900761983c761bcc28",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -541,8 +578,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/10c9df8b6ec50c94ab79.jpg",
-                "alt": "A stone fountain faces the tiled front porch and white walls across the courtyard at 549 Hot Springs Road",
+                "src": "https://www.loveourlistings.com/images/editorial-illustrations/owner-44dad8313b.jpg",
+                "alt": "Conceptual illustration of a beach compound and a pale pool; not a photograph of Triton on Long Bay Beach",
                 "native": [
                   1600,
                   900
@@ -559,27 +596,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "b2d0866abb3e522b7d2e7ef2a976254af23a2a00792176df4696d0b284baafde"
+          "screenshotSha256": "0c0c9fd3257e87e9637f6f483e1f6d9466d77055787581ab1b82ae3e665c6e28"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-23-83b287e2cf/",
+          "url": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-07-44dad8313b/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: A Montecito courtyard leads to a house with rooms across the garden | Love Our Listings",
-            "h1": "We Love This Listing: A Montecito courtyard leads to a house with rooms across the garden",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-23-83b287e2cf/",
-            "description": "At 549 Hot Springs Road, a shaded porch marks the entrance to the main house. A garden path leads to a separate two-bedroom pool cabana.",
-            "ogTitle": "We Love This Listing: A Montecito courtyard leads to a house with rooms across the garden | Love Our Listings",
-            "ogDescription": "At 549 Hot Springs Road, a shaded porch marks the entrance to the main house. A garden path leads to a separate two-bedroom pool cabana.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/10c9df8b6ec50c94ab79.jpg",
-            "twitterTitle": "We Love This Listing: A Montecito courtyard leads to a house with rooms across the garden | Love Our Listings",
-            "twitterDescription": "At 549 Hot Springs Road, a shaded porch marks the entrance to the main house. A garden path leads to a separate two-bedroom pool cabana.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/10c9df8b6ec50c94ab79.jpg",
+            "title": "We Love This Listing: Fifteen bedrooms on 155 feet of Long Bay Beach | Love Our Listings",
+            "h1": "We Love This Listing: Fifteen bedrooms on 155 feet of Long Bay Beach",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-07-44dad8313b/",
+            "description": "Triton, at 203 Long Bay Beach Drive in Providenciales, asks $38 million. The compound covers more than seven acres, with pools, courts and staff quarters beside the sand.",
+            "ogTitle": "We Love This Listing: Fifteen bedrooms on 155 feet of Long Bay Beach | Love Our Listings",
+            "ogDescription": "Triton, at 203 Long Bay Beach Drive in Providenciales, asks $38 million. The compound covers more than seven acres, with pools, courts and staff quarters beside the sand.",
+            "ogImage": "https://www.loveourlistings.com/images/editorial-illustrations/owner-44dad8313b.jpg",
+            "twitterTitle": "We Love This Listing: Fifteen bedrooms on 155 feet of Long Bay Beach | Love Our Listings",
+            "twitterDescription": "Triton, at 203 Long Bay Beach Drive in Providenciales, asks $38 million. The compound covers more than seven acres, with pools, courts and staff quarters beside the sand.",
+            "twitterImage": "https://www.loveourlistings.com/images/editorial-illustrations/owner-44dad8313b.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -598,36 +635,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  28,
-                  36
-                ],
-                "fit": "fill"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  20,
-                  26
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/10c9df8b6ec50c94ab79.jpg",
-                "alt": "A stone fountain faces the tiled front porch and white walls across the courtyard at 549 Hot Springs Road",
+                "src": "https://www.loveourlistings.com/images/editorial-illustrations/owner-44dad8313b.jpg",
+                "alt": "Conceptual illustration of a beach compound and a pale pool; not a photograph of Triton on Long Bay Beach",
                 "native": [
                   1600,
                   900
@@ -644,28 +653,28 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/10c9df8b6ec50c94ab79.jpg",
+            "src": "/images/editorial-illustrations/owner-44dad8313b.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "A stone fountain faces the tiled front porch and white walls across the courtyard at 549 Hot Springs Road"
+            "alt": "Conceptual illustration of a beach compound and a pale pool; not a photograph of Triton on Long Bay Beach"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "c1c5d9a66af69b41c06209138ca2892c02c7f233155c6ce1b072c6481e1189a1",
+          "screenshotSha256": "e9830a59f017ddfe6e3c291f10e93a0b01b0a0bffadbea0af30030b9402b2c16",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 356
+              "textLength": 386
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 511
+              "textLength": 444
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 258
+              "textLength": 335
             }
           ],
           "bodyScreenshot": "desktop-article-body.jpg"
@@ -771,8 +780,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/10c9df8b6ec50c94ab79.jpg",
-                "alt": "A stone fountain faces the tiled front porch and white walls across the courtyard at 549 Hot Springs Road",
+                "src": "https://www.loveourlistings.com/images/editorial-illustrations/owner-44dad8313b.jpg",
+                "alt": "Conceptual illustration of a beach compound and a pale pool; not a photograph of Triton on Long Bay Beach",
                 "native": [
                   1600,
                   900
@@ -785,8 +794,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/7599456c11891f48cfdb.jpg",
-                "alt": "A break in the hedge opens across a broad lawn to the low roof of the Ranch House at Dos Pueblos",
+                "src": "https://www.loveourlistings.com/images/editorial-illustrations/owner-de4dbe78ff.jpg",
+                "alt": "Conceptual illustration of high meadows and distant peaks; not a photograph of Homewood Ranch",
                 "native": [
                   1600,
                   900
@@ -803,27 +812,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "a9b8212b2350f0604d253b6691ae2300783183dcf2ed1d81d7d06275825f03dc"
+          "screenshotSha256": "a876652506a098281467fe8701b32ebb9e35ca6da602a7a0c1cdfe39f5e56c80"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-23-83b287e2cf/",
+          "url": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-07-44dad8313b/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: A Montecito courtyard leads to a house with rooms across the garden | Love Our Listings",
-            "h1": "We Love This Listing: A Montecito courtyard leads to a house with rooms across the garden",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-23-83b287e2cf/",
-            "description": "At 549 Hot Springs Road, a shaded porch marks the entrance to the main house. A garden path leads to a separate two-bedroom pool cabana.",
-            "ogTitle": "We Love This Listing: A Montecito courtyard leads to a house with rooms across the garden | Love Our Listings",
-            "ogDescription": "At 549 Hot Springs Road, a shaded porch marks the entrance to the main house. A garden path leads to a separate two-bedroom pool cabana.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/10c9df8b6ec50c94ab79.jpg",
-            "twitterTitle": "We Love This Listing: A Montecito courtyard leads to a house with rooms across the garden | Love Our Listings",
-            "twitterDescription": "At 549 Hot Springs Road, a shaded porch marks the entrance to the main house. A garden path leads to a separate two-bedroom pool cabana.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/10c9df8b6ec50c94ab79.jpg",
+            "title": "We Love This Listing: Fifteen bedrooms on 155 feet of Long Bay Beach | Love Our Listings",
+            "h1": "We Love This Listing: Fifteen bedrooms on 155 feet of Long Bay Beach",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-07-44dad8313b/",
+            "description": "Triton, at 203 Long Bay Beach Drive in Providenciales, asks $38 million. The compound covers more than seven acres, with pools, courts and staff quarters beside the sand.",
+            "ogTitle": "We Love This Listing: Fifteen bedrooms on 155 feet of Long Bay Beach | Love Our Listings",
+            "ogDescription": "Triton, at 203 Long Bay Beach Drive in Providenciales, asks $38 million. The compound covers more than seven acres, with pools, courts and staff quarters beside the sand.",
+            "ogImage": "https://www.loveourlistings.com/images/editorial-illustrations/owner-44dad8313b.jpg",
+            "twitterTitle": "We Love This Listing: Fifteen bedrooms on 155 feet of Long Bay Beach | Love Our Listings",
+            "twitterDescription": "Triton, at 203 Long Bay Beach Drive in Providenciales, asks $38 million. The compound covers more than seven acres, with pools, courts and staff quarters beside the sand.",
+            "twitterImage": "https://www.loveourlistings.com/images/editorial-illustrations/owner-44dad8313b.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -842,36 +851,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  28,
-                  36
-                ],
-                "fit": "fill"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  20,
-                  26
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/10c9df8b6ec50c94ab79.jpg",
-                "alt": "A stone fountain faces the tiled front porch and white walls across the courtyard at 549 Hot Springs Road",
+                "src": "https://www.loveourlistings.com/images/editorial-illustrations/owner-44dad8313b.jpg",
+                "alt": "Conceptual illustration of a beach compound and a pale pool; not a photograph of Triton on Long Bay Beach",
                 "native": [
                   1600,
                   900
@@ -888,28 +869,28 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/10c9df8b6ec50c94ab79.jpg",
+            "src": "/images/editorial-illustrations/owner-44dad8313b.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "A stone fountain faces the tiled front porch and white walls across the courtyard at 549 Hot Springs Road"
+            "alt": "Conceptual illustration of a beach compound and a pale pool; not a photograph of Triton on Long Bay Beach"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "0c7be3aa491aa5f1733e4b24d536c6f365b4b2b2a280fa3330c5a7f848e28a8d",
+          "screenshotSha256": "98b68e4c18472acee71fbdf4b36940bd4f7a52170da5fe1856ae9b919cbd5a49",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 356
+              "textLength": 386
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 511
+              "textLength": 444
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 258
+              "textLength": 335
             }
           ],
           "bodyScreenshot": "phone-article-body.jpg"
@@ -925,11 +906,53 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-mansions-2026-11-23-83b287e2cf",
-        "publishedAt": "2026-12-06T15:03:15-07:00",
-        "image": "/images/source-properties/10c9df8b6ec50c94ab79.jpg"
+        "slug": "we-love-beach-properties-2026-12-07-44dad8313b",
+        "publishedAt": "2026-12-07T11:10:00-07:00",
+        "image": "/images/editorial-illustrations/owner-44dad8313b.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-beach-properties-2026-12-07-44dad8313b",
+          "image": "/images/editorial-illustrations/owner-44dad8313b.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-ranches-2026-12-07-de4dbe78ff",
+          "image": "/images/editorial-illustrations/owner-de4dbe78ff.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-acreage-2026-12-07-f047dd6a58",
+          "image": "/images/editorial-illustrations/owner-f047dd6a58.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-penthouses-2026-05-01-06d52ddd38",
+          "image": "/images/editorial-illustrations/owner-06d52ddd38.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-waterfront-2026-09-21-b0ea25b8b5",
+          "image": "/images/editorial-illustrations/owner-b0ea25b8b5.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-mansions-2026-09-21-daf8ada763",
+          "image": "/images/editorial-illustrations/owner-daf8ada763.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-mansions-2026-11-23-83b287e2cf",
           "image": "/images/source-properties/10c9df8b6ec50c94ab79.jpg",
@@ -2191,10 +2214,10 @@
           "status": "passed"
         }
       ],
-      "artifactId": 16080171719,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47863449013/artifacts/16079129854",
-      "fresh": true,
-      "expiresAt": "2026-12-07T16:45:30.008000+00:00",
+      "artifactId": 16106653565,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47927624331/artifacts/16108421156",
+      "fresh": false,
+      "expiresAt": "2026-12-07T22:22:24.746000+00:00",
       "green": false
     },
     "supervisor": {
@@ -2578,7 +2601,7 @@
         "independent visual role artifact"
       ],
       "artifactId": 16080811026,
-      "fresh": true,
+      "fresh": false,
       "expiresAt": "2026-12-07T16:54:12.621186+00:00",
       "green": false
     },
@@ -2586,10 +2609,10 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "watchdog",
-      "checkedAt": "2026-12-07T16:15:37.133Z",
-      "runId": "f4a4d5ea-e68d-4afb-9ab2-451d0ca0ddb2",
+      "checkedAt": "2026-12-08T02:00:37.355Z",
+      "runId": "50b7dbd8-97e6-4e98-a7b3-6421d7d35c72",
       "runUrl": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "runRef": "vercel:dpl_8vSr5haFD5yQh9EzLBYd65EWG8Lz:f4a4d5ea-e68d-4afb-9ab2-451d0ca0ddb2",
+      "runRef": "vercel:dpl_BKhj6SqiC3Coa1CUnseVK3uDHFR4:50b7dbd8-97e6-4e98-a7b3-6421d7d35c72",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "trigger": "managed-scheduler",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
@@ -2601,43 +2624,46 @@
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "ad08d78a3287e68bbf9d424d9cbdfb826cbbfe96",
+        "sourceCommit": "d4321cf10b96db89254844900761983c761bcc28",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "status": "failed",
       "verified": false,
       "findings": [
+        "publisher-silent-stale-or-missing",
         "supervisor-silent-stale-or-missing",
         "supervisor-reports-unresolved-failures",
         "actual-owner-alert-delivery-unverified"
       ],
       "issues": [
+        "publisher-silent-stale-or-missing",
         "supervisor-silent-stale-or-missing",
         "supervisor-reports-unresolved-failures"
       ],
       "workerAndSupervisorSilentDetection": true,
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47863156679",
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47857153811",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47865885702",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47865913374",
       "ownerAlertDelivery": {
         "verified": false,
         "receiptUrl": null,
-        "expectedEventId": "loveourlistings.com:four-roles:cc6b1470dd8f6ea490a9a134",
+        "expectedEventId": "loveourlistings.com:four-roles:7c1ee2d373692bd739460d0d",
         "deliveredAt": null,
         "pullDelivery": null,
         "ownerReadVerified": false
       },
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "probeRunId": "f4a4d5ea-e68d-4afb-9ab2-451d0ca0ddb2",
+      "recoveryRef": null,
+      "probeRunId": "50b7dbd8-97e6-4e98-a7b3-6421d7d35c72",
       "probeScope": "Private labeled controlled heartbeat test, not a production outage or publication recovery",
       "alerts": [
         {
-          "id": "loveourlistings.com:four-roles:cc6b1470dd8f6ea490a9a134",
-          "fingerprint": "7f778c97b8a176f2abb91472",
-          "blockedSince": "2026-12-07T16:15:37.133Z",
+          "id": "loveourlistings.com:four-roles:7c1ee2d373692bd739460d0d",
+          "fingerprint": "9fd7095d8979c148376f42f6",
+          "blockedSince": "2026-12-07T16:45:37.928Z",
           "site": "loveourlistings.com",
           "type": "task_blocked",
           "cause": [
+            "publisher-silent-stale-or-missing",
             "supervisor-silent-stale-or-missing",
             "supervisor-reports-unresolved-failures",
             "actual-owner-alert-delivery-unverified"
@@ -2646,12 +2672,12 @@
           "owner": "Existing Command Center / owner alert receiver",
           "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
           "deliveryStatus": "pending-unverified",
-          "checkedAt": "2026-12-07T16:15:37.133Z"
+          "checkedAt": "2026-12-08T02:00:37.355Z"
         }
       ],
-      "actualSilenceObserved": false,
+      "actualSilenceObserved": true,
       "fresh": true,
-      "expiresAt": "2026-12-07T16:45:37.133000+00:00",
+      "expiresAt": "2026-12-08T02:30:37.355000+00:00",
       "green": false
     }
   },
@@ -2660,12 +2686,13 @@
   "scope": "Actual site-specific runtime/artifact receipts; no config-only or manual-publication green",
   "ownerAlerts": [
     {
-      "id": "loveourlistings.com:four-roles:cc6b1470dd8f6ea490a9a134",
-      "fingerprint": "7f778c97b8a176f2abb91472",
-      "blockedSince": "2026-12-07T16:15:37.133Z",
+      "id": "loveourlistings.com:four-roles:7c1ee2d373692bd739460d0d",
+      "fingerprint": "9fd7095d8979c148376f42f6",
+      "blockedSince": "2026-12-07T16:45:37.928Z",
       "site": "loveourlistings.com",
       "type": "task_blocked",
       "cause": [
+        "publisher-silent-stale-or-missing",
         "supervisor-silent-stale-or-missing",
         "supervisor-reports-unresolved-failures",
         "actual-owner-alert-delivery-unverified"
@@ -2674,28 +2701,28 @@
       "owner": "Existing Command Center / owner alert receiver",
       "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
       "deliveryStatus": "pending-unverified",
-      "checkedAt": "2026-12-07T16:15:37.133Z"
+      "checkedAt": "2026-12-08T02:00:37.355Z"
     }
   ],
   "receipts": [
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "ad08d78a3287e68bbf9d424d9cbdfb826cbbfe96",
+      "sourceCommit": "68527f4d1915151fb1afbfad2d2302a89d6a0a4c",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-07T16:24:42.611548+00:00",
+      "observedAt": "2026-12-08T02:06:48.643626+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47865885702",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47865885702",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47968007793",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47968007793",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "workflow_dispatch",
-      "trigger": "managed-scheduler",
+      "rawTrigger": "push",
+      "trigger": "push",
       "runtimeVerified": true,
       "fresh": true,
       "findings": [
@@ -2713,40 +2740,40 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47865885702"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47968007793"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "8970dd83541623053def6acde98c73cce0e9381a",
+      "sourceCommit": "d4321cf10b96db89254844900761983c761bcc28",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-07T16:15:30.008Z",
+      "observedAt": "2026-12-07T21:52:24.746Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47863449013",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47863449013/artifacts/16080171719",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47927624331",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47927624331/artifacts/16106653565",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "workflow_dispatch",
+      "rawTrigger": "schedule",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": true,
+      "fresh": false,
       "findings": [
         "published-archive/we-love-beach-properties-2026-11-24-fa9163f778: native-below1600x900",
         "published-archive/we-love-penthouses-2026-11-18-4317cc04a6: nonstandard1600x900-output",
         "desktop/home: photo-credit-below12px",
         "phone/home: photo-credit-below12px"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47863449013/artifacts/16079129854",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47863449013/artifacts/16079129854",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47927624331/artifacts/16108421156",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47927624331/artifacts/16108421156",
       "pageUrls": [
         "https://www.loveourlistings.com/",
         "https://www.loveourlistings.com/journal/",
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-11-23-83b287e2cf/"
+        "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-07-44dad8313b/"
       ]
     },
     {
@@ -2768,7 +2795,7 @@
       "rawTrigger": "workflow_run",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": true,
+      "fresh": false,
       "findings": [
         "publisher-item-check-valves-held; intake-continues",
         "verified-publication-older-than-two-hours-inspect-intake-and-queue",
@@ -2781,16 +2808,16 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "ad08d78a3287e68bbf9d424d9cbdfb826cbbfe96",
+      "sourceCommit": "d4321cf10b96db89254844900761983c761bcc28",
       "check": "role:independent-watchdog",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-07T16:15:37.133Z",
+      "observedAt": "2026-12-08T02:00:37.355Z",
       "actorId": "loveourlistings-independent-vercel-watchdog",
       "executionProvider": "Vercel Functions / Cron",
       "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
-      "runRef": "vercel:dpl_8vSr5haFD5yQh9EzLBYd65EWG8Lz:f4a4d5ea-e68d-4afb-9ab2-451d0ca0ddb2",
+      "runRef": "vercel:dpl_BKhj6SqiC3Coa1CUnseVK3uDHFR4:50b7dbd8-97e6-4e98-a7b3-6421d7d35c72",
       "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
@@ -2799,14 +2826,15 @@
       "runtimeVerified": true,
       "fresh": true,
       "findings": [
+        "publisher-silent-stale-or-missing",
         "supervisor-silent-stale-or-missing",
         "supervisor-reports-unresolved-failures",
         "actual-owner-alert-delivery-unverified"
       ],
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47857153811",
+      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/47865913374",
       "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
       "ownerDeliveryRef": null,
-      "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
+      "recoveryRef": null,
       "workerAndSupervisorSilentDetection": true
     }
   ],
