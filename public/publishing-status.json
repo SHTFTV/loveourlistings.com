@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:08:48.299870+00:00",
+  "updatedAt": "2026-12-08T17:14:54.525104+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,12 +7,15 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "20847fd6a981a5105e968865b6f7510a1f0eaf52",
-    "trigger": "schedule"
+    "sourceCommit": "bb4bb9c985673c380d7041833976e60201b34208",
+    "trigger": "workflow_dispatch"
   },
   "automaticTriggerProof": {
-    "verified": false,
-    "reason": "Not an automatic recovery request"
+    "verified": true,
+    "kind": "automatic-recovery",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48115617662",
+    "originEvent": "schedule",
+    "reason": "Verified repository health workflow and GitHub Actions bot"
   },
   "publicationBlocks": [
     {
@@ -681,17 +684,19 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
-      "title": "Inside a Quintessential Hamptons Estate",
-      "propertyId": null,
-      "collection": "waterfront",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
       "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
       "propertyId": null,
       "collection": "acreage",
       "title": "Inside a Rare Napa Valley Compound",
+      "reason": "HTTP Error 403: Forbidden",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+      "propertyId": null,
+      "collection": "waterfront",
+      "title": "Inside a Singular Waterfront Villa in Palm Beach",
       "reason": "HTTP Error 403: Forbidden",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
@@ -715,11 +720,11 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
       "propertyId": null,
       "collection": "waterfront",
-      "title": "Inside a Singular Waterfront Villa in Palm Beach",
-      "reason": "HTTP Error 403: Forbidden",
+      "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
     },
@@ -742,13 +747,13 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
       "propertyId": null,
       "collection": "waterfront",
-      "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
+      "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
+      "retryStatus": "retry-cooldown",
+      "nextAttemptAt": "2026-12-08T21:09:06.701999+00:00"
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
@@ -769,13 +774,13 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
       "propertyId": null,
       "collection": "waterfront",
-      "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "title": "Inside a Quintessential Hamptons Estate",
+      "reason": "HTTP Error 403: Forbidden",
       "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-08T21:09:06.701999+00:00"
+      "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00"
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
@@ -805,25 +810,11 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
-      "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
+      "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+      "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
       "propertyId": null,
       "collection": "mansions",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
-      "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
-      "propertyId": null,
-      "collection": "mansions",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
-      "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
-      "propertyId": null,
-      "collection": "mansions",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
+      "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image."
     },
     {
       "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
@@ -833,6 +824,33 @@
       "reason": "No usable exact-source featured photo: HTTP Error 429: Too many requests (f061ab2)",
       "retryStatus": "retry-cooldown",
       "nextAttemptAt": "2026-12-08T21:05:06.541152+00:00"
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "retry-cooldown",
+      "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00"
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "retry-cooldown",
+      "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00"
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
     }
   ],
   "health": "degraded",
@@ -843,7 +861,7 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-08T17:08:48.045003+00:00",
+    "checkedAt": "2026-12-08T17:14:54.145579+00:00",
     "runtimeState": "running",
     "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
@@ -920,17 +938,16 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 1,
+    "newCandidatesDiscovered": 0,
     "candidatesConsidered": 21,
     "inScopeQueueCandidates": 20,
-    "attemptedThisRun": 4,
-    "skippedThisRun": 17,
+    "attemptedThisRun": 1,
+    "skippedThisRun": 20,
     "outcomes": {
       "not-individual-property": 1,
-      "quarantined-retry-exhausted": 13,
-      "attempt-failed": 4,
-      "retry-cooldown": 2,
-      "deferred-attempt-budget": 1
+      "quarantined-retry-exhausted": 14,
+      "retry-cooldown": 5,
+      "attempt-failed": 1
     },
     "newFeaturesStored": 0,
     "verifiedPublicationsThisRun": 0,
@@ -961,22 +978,22 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
-        "sourceId": "sothebys-property",
-        "title": "Inside a Quintessential Hamptons Estate",
-        "collection": "waterfront",
-        "outcome": "attempt-failed",
-        "failedAttempts": 1,
-        "checks": 1,
-        "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
-        "reason": "HTTP Error 403: Forbidden",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
         "sourceId": "sothebys-property",
         "title": "Inside a Rare Napa Valley Compound",
         "collection": "acreage",
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
+        "reason": "HTTP Error 403: Forbidden",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
+        "sourceId": "sothebys-property",
+        "title": "Inside a Singular Waterfront Villa in Palm Beach",
+        "collection": "waterfront",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
         "checks": 5,
@@ -1009,15 +1026,15 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
-        "sourceId": "sothebys-property",
-        "title": "Inside a Singular Waterfront Villa in Palm Beach",
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
+        "sourceId": "robb-property",
+        "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
         "collection": "waterfront",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
         "checks": 5,
         "nextAttemptAt": null,
-        "reason": "HTTP Error 403: Forbidden",
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1045,14 +1062,14 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
         "sourceId": "robb-property",
-        "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
+        "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
         "collection": "waterfront",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
+        "outcome": "retry-cooldown",
+        "failedAttempts": 1,
+        "checks": 1,
+        "nextAttemptAt": "2026-12-08T21:09:06.701999+00:00",
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
@@ -1081,15 +1098,15 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
-        "sourceId": "robb-property",
-        "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
+        "sourceId": "sothebys-property",
+        "title": "Inside a Quintessential Hamptons Estate",
         "collection": "waterfront",
         "outcome": "retry-cooldown",
         "failedAttempts": 1,
         "checks": 1,
-        "nextAttemptAt": "2026-12-08T21:09:06.701999+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
+        "reason": "HTTP Error 403: Forbidden",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1129,51 +1146,15 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
-        "sourceId": "robb-property",
-        "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
-        "collection": "mansions",
-        "outcome": "attempt-failed",
-        "failedAttempts": 2,
-        "checks": 2,
-        "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
-        "sourceId": "robb-property",
-        "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
-        "collection": "mansions",
-        "outcome": "attempt-failed",
-        "failedAttempts": 2,
-        "checks": 2,
-        "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
-        "sourceId": "robb-property",
-        "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
-        "collection": "mansions",
-        "outcome": "attempt-failed",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
         "sourceId": "countrylife-property",
         "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
         "collection": "mansions",
-        "outcome": "deferred-attempt-budget",
-        "failedAttempts": 2,
-        "checks": 2,
-        "nextAttemptAt": "2026-12-08T17:08:11.101470+00:00",
-        "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+        "outcome": "attempt-failed",
+        "failedAttempts": 3,
+        "checks": 3,
+        "nextAttemptAt": "2026-12-08T23:14:08.894611+00:00",
+        "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1187,52 +1168,88 @@
         "nextAttemptAt": "2026-12-08T21:05:06.541152+00:00",
         "reason": "No usable exact-source featured photo: HTTP Error 429: Too many requests (f061ab2)",
         "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
+        "sourceId": "robb-property",
+        "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
+        "collection": "mansions",
+        "outcome": "retry-cooldown",
+        "failedAttempts": 2,
+        "checks": 2,
+        "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
+        "sourceId": "robb-property",
+        "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
+        "collection": "mansions",
+        "outcome": "retry-cooldown",
+        "failedAttempts": 2,
+        "checks": 2,
+        "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
+        "sourceId": "robb-property",
+        "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
+        "collection": "mansions",
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-08T17:08:11.101470+00:00",
+  "lastRunAt": "2026-12-08T17:14:08.894611+00:00",
   "status": "no-eligible-content",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-08T17:08:11.101470+00:00",
+      "fetchedAt": "2026-12-08T17:14:08.894611+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-08T17:08:11.101470+00:00",
+      "fetchedAt": "2026-12-08T17:14:08.894611+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-08T17:08:11.101470+00:00",
+      "fetchedAt": "2026-12-08T17:14:08.894611+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-08T17:08:11.101470+00:00",
+      "fetchedAt": "2026-12-08T17:14:08.894611+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-08T17:08:11.101470+00:00",
+      "fetchedAt": "2026-12-08T17:14:08.894611+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-08T17:08:11.101470+00:00",
+      "fetchedAt": "2026-12-08T17:14:08.894611+00:00",
       "items": 30
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-08T17:08:11.101470+00:00",
+      "fetchedAt": "2026-12-08T17:14:08.894611+00:00",
       "items": 30
     }
   ],
@@ -1274,9 +1291,9 @@
       "status": "blocked-eligible-property"
     }
   ],
-  "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 132,
-  "quarantinedItems": 4,
+  "googleDiscoveryItems": 1,
+  "duplicatesFiltered": 131,
+  "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-ranches-2026-12-06-d89cd675c7",
