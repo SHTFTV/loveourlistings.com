@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-09T15:11:22.359105+00:00",
+  "checkedAt": "2026-12-09T15:15:09.239642+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "0ad856fcc7c7e9b5609b9141b676a7a92c27255e",
+    "sourceCommit": "a0910cac4febbe151cbbcd8b6d879e315c9c14f5",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-09T15:09:24.656750+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332440947",
+      "checkedAt": "2026-12-09T15:13:09.784188+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48333271432",
       "trigger": "push",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "9ecdc15af91d6423ebb960fba1405bb61f8f74df",
+        "sourceCommit": "b85cd8e0641d83f8e45e0a997d43adc94b6909a9",
         "trigger": "push"
       },
       "runtimeVerified": true,
@@ -43,7 +43,7 @@
       "outcome": "published-and-verified-with-blockers",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-09T15:09:24.656750+00:00",
+        "checkedAt": "2026-12-09T15:13:09.784188+00:00",
         "runtimeState": "running",
         "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
@@ -76,8 +76,8 @@
             "parseRejected": 0,
             "dispositions": {
               "not-individual-property": 5,
-              "candidate-admitted": 4,
-              "already-published": 1
+              "already-published": 2,
+              "candidate-admitted": 3
             }
           },
           {
@@ -120,20 +120,21 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 2,
-        "candidatesConsidered": 20,
-        "inScopeQueueCandidates": 19,
+        "newCandidatesDiscovered": 1,
+        "candidatesConsidered": 18,
+        "inScopeQueueCandidates": 17,
         "attemptedThisRun": 4,
-        "skippedThisRun": 16,
+        "skippedThisRun": 14,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 11,
-          "stored-awaiting-verification": 3,
-          "attempt-failed": 1,
-          "deferred-article-limit": 4
+          "stored-awaiting-verification": 1,
+          "attempt-failed": 3,
+          "retry-cooldown": 1,
+          "deferred-attempt-budget": 1
         },
-        "newFeaturesStored": 3,
-        "verifiedPublicationsThisRun": 3,
+        "newFeaturesStored": 1,
+        "verifiedPublicationsThisRun": 1,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -149,15 +150,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
-            "sourceId": "robb-property",
-            "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
-            "collection": "penthouses",
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Rare Napa Valley Compound",
+            "collection": "acreage",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
@@ -175,7 +176,7 @@
           {
             "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/over-750m-nyc-contracts-include-85m-west-village-penthouse-townhouse-iconic-staple-street/75644",
             "sourceId": "reviewed-cityrealty",
-            "title": "Two corners shape a four-bedroom home inside the Flatiron Building",
+            "title": "Nine rooms on the park corner at 1030 Fifth Avenue",
             "collection": "mansions",
             "outcome": "stored-awaiting-verification",
             "failedAttempts": 0,
@@ -185,15 +186,39 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Rare Napa Valley Compound",
-            "collection": "acreage",
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
+            "sourceId": "robb-property",
+            "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
+            "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+            "sourceId": "robb-property",
+            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "collection": "waterfront",
+            "outcome": "attempt-failed",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-09T21:12:30.750129+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+            "sourceId": "robb-property",
+            "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -213,71 +238,11 @@
             "sourceId": "sothebys-property",
             "title": "Inside a Quintessential Hamptons Estate",
             "collection": "waterfront",
-            "outcome": "attempt-failed",
+            "outcome": "retry-cooldown",
             "failedAttempts": 3,
             "checks": 3,
             "nextAttemptAt": "2026-12-09T21:08:32.166134+00:00",
             "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.rightmove.co.uk/properties/89593773",
-            "sourceId": "reviewed-rightmove",
-            "title": "An original kitchen survives on the second floor of Lauderdale Tower",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
-            "sourceId": "robb-property",
-            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
-            "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
-            "sourceId": "robb-property",
-            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
-            "collection": "waterfront",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 2,
-            "checks": 2,
-            "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
-            "sourceId": "robb-property",
-            "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
-            "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
-            "sourceId": "robb-property",
-            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
-            "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -293,9 +258,9 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
             "sourceId": "robb-property",
-            "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
+            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
             "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -317,15 +282,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/jeremiah-brent-designed-penthouse-surrey-new-york-1238891809",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
             "sourceId": "robb-property",
-            "title": "A $25 Million Jeremiah Brent-Designed Penthouse in N.Y.C. Comes Fully Furnished",
+            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
             "collection": "penthouses",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 1,
-            "checks": 2,
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
             "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -333,11 +298,23 @@
             "sourceId": "robb-property",
             "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
             "collection": "mansions",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 2,
-            "checks": 2,
-            "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
+            "outcome": "attempt-failed",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-09T21:12:30.750129+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
+            "sourceId": "robb-property",
+            "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -345,11 +322,11 @@
             "sourceId": "robb-property",
             "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
             "collection": "mansions",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 2,
-            "checks": 2,
-            "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
+            "outcome": "attempt-failed",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-09T21:12:30.750129+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
           {
@@ -369,18 +346,18 @@
             "sourceId": "countrylife-property",
             "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
             "collection": "mansions",
-            "outcome": "deferred-article-limit",
+            "outcome": "deferred-attempt-budget",
             "failedAttempts": 3,
             "checks": 3,
-            "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
+            "nextAttemptAt": "2026-12-09T15:12:30.750129+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
             "duplicateOfArticleSlug": null
           }
         ]
       },
       "operationalStatus": "published-and-verified-with-blockers",
       "fresh": true,
-      "expiresAt": "2026-12-09T15:39:24.656750+00:00",
+      "expiresAt": "2026-12-09T15:43:09.784188+00:00",
       "green": false
     },
     "visual": {
@@ -2906,17 +2883,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "9ecdc15af91d6423ebb960fba1405bb61f8f74df",
+      "sourceCommit": "b85cd8e0641d83f8e45e0a997d43adc94b6909a9",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-09T15:09:24.656750+00:00",
+      "observedAt": "2026-12-09T15:13:09.784188+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332440947",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332440947",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48333271432",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48333271432",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
       "rawTrigger": "push",
@@ -2938,7 +2915,7 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332440947"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48333271432"
     },
     {
       "site": "loveourlistings.com",
@@ -2969,9 +2946,9 @@
       "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16298198150",
       "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16298198150",
       "pageUrls": [
+        "https://www.loveourlistings.com/",
         "https://www.loveourlistings.com/journal/",
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
-        "https://www.loveourlistings.com/"
+        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/"
       ]
     },
     {
