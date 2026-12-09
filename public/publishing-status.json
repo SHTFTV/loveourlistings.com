@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:06:15.502774+00:00",
+  "updatedAt": "2026-12-09T15:09:24.914637+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 13,
@@ -7,7 +7,7 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "39d1560955ddeef778198b66c82e9c0ea96be594",
+    "sourceCommit": "9ecdc15af91d6423ebb960fba1405bb61f8f74df",
     "trigger": "push"
   },
   "automaticTriggerProof": {
@@ -707,6 +707,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "We Love This Listing: At 109 Town Line Road, the tennis court sits below the lawn",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
       "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
       "propertyId": null,
       "collection": "penthouses",
@@ -741,6 +748,13 @@
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
+      "title": "Inside a Quintessential Hamptons Estate",
+      "propertyId": null,
+      "collection": "waterfront",
+      "reason": "HTTP Error 403: Forbidden"
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
@@ -814,9 +828,9 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-09T15:05:14.522993+00:00",
+    "checkedAt": "2026-12-09T15:09:24.656750+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
     "feedItemsParsed": 110,
@@ -891,19 +905,20 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 3,
-    "candidatesConsidered": 21,
-    "inScopeQueueCandidates": 20,
-    "attemptedThisRun": 3,
-    "skippedThisRun": 18,
+    "newCandidatesDiscovered": 2,
+    "candidatesConsidered": 20,
+    "inScopeQueueCandidates": 19,
+    "attemptedThisRun": 4,
+    "skippedThisRun": 16,
     "outcomes": {
       "not-individual-property": 1,
-      "stored-awaiting-verification": 3,
       "quarantined-retry-exhausted": 11,
-      "deferred-article-limit": 6
+      "stored-awaiting-verification": 3,
+      "attempt-failed": 1,
+      "deferred-article-limit": 4
     },
     "newFeaturesStored": 3,
-    "verifiedPublicationsThisRun": 3,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -916,18 +931,6 @@
         "checks": 1,
         "nextAttemptAt": null,
         "reason": "Cached art/news item is outside the individual-property feature scope",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://mcclintock.house.gov/newsroom/press-releases/ackerson-meadow-land-interchange-act-signed-president",
-        "sourceId": "reviewed-us-house",
-        "title": "At Ackerson Meadow, a new boundary follows years of wetland work",
-        "collection": "acreage",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -955,9 +958,9 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://thespaces.com/a-former-new-york-synagogue-where-painter-pat-passlof-lived-and-worked-for-almost-50-years-is-for-sale/",
-        "sourceId": "reviewed-the-spaces",
-        "title": "A studio with a painter\u2019s light at 80 Forsyth Street",
+        "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/over-750m-nyc-contracts-include-85m-west-village-penthouse-townhouse-iconic-staple-street/75644",
+        "sourceId": "reviewed-cityrealty",
+        "title": "Two corners shape a four-bedroom home inside the Flatiron Building",
         "collection": "mansions",
         "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
@@ -995,17 +998,17 @@
         "sourceId": "sothebys-property",
         "title": "Inside a Quintessential Hamptons Estate",
         "collection": "waterfront",
-        "outcome": "deferred-article-limit",
-        "failedAttempts": 2,
-        "checks": 2,
-        "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
-        "reason": "Per-run article limit; independent queued item remains eligible",
+        "outcome": "attempt-failed",
+        "failedAttempts": 3,
+        "checks": 3,
+        "nextAttemptAt": "2026-12-09T21:08:32.166134+00:00",
+        "reason": "HTTP Error 403: Forbidden",
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://thespaces.com/inside-mclaren-excell-s-award-winning-conversion-of-an-oxfordshire-barn/",
-        "sourceId": "reviewed-the-spaces",
-        "title": "Two generations of roof beams at Hunts Green Barn",
+        "sourceUrl": "https://www.rightmove.co.uk/properties/89593773",
+        "sourceId": "reviewed-rightmove",
+        "title": "An original kitchen survives on the second floor of Lauderdale Tower",
         "collection": "mansions",
         "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
@@ -1034,7 +1037,7 @@
         "outcome": "deferred-article-limit",
         "failedAttempts": 2,
         "checks": 2,
-        "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+        "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
         "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
@@ -1103,11 +1106,11 @@
         "sourceId": "robb-property",
         "title": "A $25 Million Jeremiah Brent-Designed Penthouse in N.Y.C. Comes Fully Furnished",
         "collection": "penthouses",
-        "outcome": "deferred-article-limit",
+        "outcome": "stored-awaiting-verification",
         "failedAttempts": 1,
-        "checks": 1,
-        "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
-        "reason": "Per-run article limit; independent queued item remains eligible",
+        "checks": 2,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1118,7 +1121,7 @@
         "outcome": "deferred-article-limit",
         "failedAttempts": 2,
         "checks": 2,
-        "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+        "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
         "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
@@ -1130,7 +1133,7 @@
         "outcome": "deferred-article-limit",
         "failedAttempts": 2,
         "checks": 2,
-        "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+        "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
         "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
@@ -1154,55 +1157,55 @@
         "outcome": "deferred-article-limit",
         "failedAttempts": 3,
         "checks": 3,
-        "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+        "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
         "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-09T15:04:37.776585+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-09T15:08:32.166134+00:00",
+  "status": "built-for-publication",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-09T15:04:37.776585+00:00",
+      "fetchedAt": "2026-12-09T15:08:32.166134+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-09T15:04:37.776585+00:00",
+      "fetchedAt": "2026-12-09T15:08:32.166134+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-09T15:04:37.776585+00:00",
+      "fetchedAt": "2026-12-09T15:08:32.166134+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-09T15:04:37.776585+00:00",
+      "fetchedAt": "2026-12-09T15:08:32.166134+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-09T15:04:37.776585+00:00",
+      "fetchedAt": "2026-12-09T15:08:32.166134+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-09T15:04:37.776585+00:00",
+      "fetchedAt": "2026-12-09T15:08:32.166134+00:00",
       "items": 30
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-09T15:04:37.776585+00:00",
+      "fetchedAt": "2026-12-09T15:08:32.166134+00:00",
       "items": 30
     }
   ],
@@ -1222,8 +1225,8 @@
     {
       "name": "penthouses",
       "eligible": 6,
-      "newFeatures": 0,
-      "status": "blocked-eligible-property"
+      "newFeatures": 1,
+      "status": "built-for-publication"
     },
     {
       "name": "ranches",
@@ -1233,9 +1236,9 @@
     },
     {
       "name": "acreage",
-      "eligible": 2,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 1,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "beach-properties",
@@ -1244,9 +1247,9 @@
       "status": "blocked-eligible-property"
     }
   ],
-  "googleDiscoveryItems": 8,
-  "duplicatesFiltered": 118,
-  "quarantinedItems": 0,
+  "googleDiscoveryItems": 0,
+  "duplicatesFiltered": 129,
+  "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-acreage-2026-12-03-3a09bb5426",
