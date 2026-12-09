@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-09T15:07:18.134598+00:00",
+  "checkedAt": "2026-12-09T15:11:22.359105+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "c3f2696a497cee945152595cdaa2ea8ba0e93342",
+    "sourceCommit": "0ad856fcc7c7e9b5609b9141b676a7a92c27255e",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,14 +13,14 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-09T15:05:14.522993+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682",
+      "checkedAt": "2026-12-09T15:09:24.656750+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332440947",
       "trigger": "push",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "39d1560955ddeef778198b66c82e9c0ea96be594",
+        "sourceCommit": "9ecdc15af91d6423ebb960fba1405bb61f8f74df",
         "trigger": "push"
       },
       "runtimeVerified": true,
@@ -43,7 +43,7 @@
       "outcome": "published-and-verified-with-blockers",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-09T15:05:14.522993+00:00",
+        "checkedAt": "2026-12-09T15:09:24.656750+00:00",
         "runtimeState": "running",
         "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
@@ -120,16 +120,17 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 3,
-        "candidatesConsidered": 21,
-        "inScopeQueueCandidates": 20,
-        "attemptedThisRun": 3,
-        "skippedThisRun": 18,
+        "newCandidatesDiscovered": 2,
+        "candidatesConsidered": 20,
+        "inScopeQueueCandidates": 19,
+        "attemptedThisRun": 4,
+        "skippedThisRun": 16,
         "outcomes": {
           "not-individual-property": 1,
-          "stored-awaiting-verification": 3,
           "quarantined-retry-exhausted": 11,
-          "deferred-article-limit": 6
+          "stored-awaiting-verification": 3,
+          "attempt-failed": 1,
+          "deferred-article-limit": 4
         },
         "newFeaturesStored": 3,
         "verifiedPublicationsThisRun": 3,
@@ -145,18 +146,6 @@
             "checks": 1,
             "nextAttemptAt": null,
             "reason": "Cached art/news item is outside the individual-property feature scope",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://mcclintock.house.gov/newsroom/press-releases/ackerson-meadow-land-interchange-act-signed-president",
-            "sourceId": "reviewed-us-house",
-            "title": "At Ackerson Meadow, a new boundary follows years of wetland work",
-            "collection": "acreage",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -184,9 +173,9 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://thespaces.com/a-former-new-york-synagogue-where-painter-pat-passlof-lived-and-worked-for-almost-50-years-is-for-sale/",
-            "sourceId": "reviewed-the-spaces",
-            "title": "A studio with a painter\u2019s light at 80 Forsyth Street",
+            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/over-750m-nyc-contracts-include-85m-west-village-penthouse-townhouse-iconic-staple-street/75644",
+            "sourceId": "reviewed-cityrealty",
+            "title": "Two corners shape a four-bedroom home inside the Flatiron Building",
             "collection": "mansions",
             "outcome": "stored-awaiting-verification",
             "failedAttempts": 0,
@@ -224,17 +213,17 @@
             "sourceId": "sothebys-property",
             "title": "Inside a Quintessential Hamptons Estate",
             "collection": "waterfront",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 2,
-            "checks": 2,
-            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
+            "outcome": "attempt-failed",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-09T21:08:32.166134+00:00",
+            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://thespaces.com/inside-mclaren-excell-s-award-winning-conversion-of-an-oxfordshire-barn/",
-            "sourceId": "reviewed-the-spaces",
-            "title": "Two generations of roof beams at Hunts Green Barn",
+            "sourceUrl": "https://www.rightmove.co.uk/properties/89593773",
+            "sourceId": "reviewed-rightmove",
+            "title": "An original kitchen survives on the second floor of Lauderdale Tower",
             "collection": "mansions",
             "outcome": "stored-awaiting-verification",
             "failedAttempts": 0,
@@ -263,7 +252,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 2,
             "checks": 2,
-            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
@@ -332,11 +321,11 @@
             "sourceId": "robb-property",
             "title": "A $25 Million Jeremiah Brent-Designed Penthouse in N.Y.C. Comes Fully Furnished",
             "collection": "penthouses",
-            "outcome": "deferred-article-limit",
+            "outcome": "stored-awaiting-verification",
             "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
-            "reason": "Per-run article limit; independent queued item remains eligible",
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -347,7 +336,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 2,
             "checks": 2,
-            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
@@ -359,7 +348,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 2,
             "checks": 2,
-            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
@@ -383,7 +372,7 @@
             "outcome": "deferred-article-limit",
             "failedAttempts": 3,
             "checks": 3,
-            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "nextAttemptAt": "2026-12-09T15:08:32.166134+00:00",
             "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           }
@@ -391,7 +380,7 @@
       },
       "operationalStatus": "published-and-verified-with-blockers",
       "fresh": true,
-      "expiresAt": "2026-12-09T15:35:14.522993+00:00",
+      "expiresAt": "2026-12-09T15:39:24.656750+00:00",
       "green": false
     },
     "visual": {
@@ -399,19 +388,20 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-09T05:43:20.558Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48238077001",
-      "trigger": "schedule",
+      "checkedAt": "2026-12-09T15:07:57.004Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387",
+      "trigger": "workflow_dispatch",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "schedule"
+        "kind": "verified-same-publisher-dispatch",
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682"
       },
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "a8f46384d5bc144b38aed52bf9d6e42062bcc468",
+        "sourceCommit": "c3f2696a497cee945152595cdaa2ea8ba0e93342",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -441,8 +431,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
-                "alt": "Brick towers of the London Terrace apartment complex in Chelsea",
+                "src": "https://www.loveourlistings.com/images/source-properties/7d8ff474a2a12154a0e3.jpg",
+                "alt": "A planting crew beside trays of plants in Ackerson Meadow, with open wetland and forest beyond",
                 "native": [
                   1600,
                   900
@@ -469,8 +459,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/c0e7e181aa32ebf503c1.jpg",
-                "alt": "The Westmorland flag flies beside a stone turret above the battlements of Augill Castle",
+                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
+                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
                 "native": [
                   1600,
                   900
@@ -497,8 +487,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/ff91a59baee833a2cb80.jpg",
-                "alt": "Sunlit grassland and scattered trees cover the rolling hills at Ferrini Ranch",
+                "src": "https://www.loveourlistings.com/images/source-properties/0d8197d71115b46f803a.jpg",
+                "alt": "Fibre artworks spread across the floor of a long, white-walled studio with windows at the far end",
                 "native": [
                   1600,
                   900
@@ -525,8 +515,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/9cf7f93dc10dff3a676b.jpg",
-                "alt": "Noorilim\u2019s entrance tower rises beside two storeys of arched verandas, with the house lit at dusk",
+                "src": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
+                "alt": "Brick towers of the London Terrace apartment complex in Chelsea",
                 "native": [
                   1600,
                   900
@@ -564,7 +554,7 @@
             ]
           },
           "screenshot": "desktop-home.jpg",
-          "screenshotSha256": "b6b885ddc33ed10c9bdf25a49ba1bdf5d9daf3a8a08ab1fffe28924ca5aafd87"
+          "screenshotSha256": "957d729512813e75e66d5cff16b089ad620954cb3331c52ea6f82b658b112d73"
         },
         {
           "page": "journal",
@@ -589,8 +579,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
-                "alt": "Brick towers of the London Terrace apartment complex in Chelsea",
+                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
+                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
                 "native": [
                   1600,
                   900
@@ -607,27 +597,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "71c5f11a50f67188718fa3c7c1b4a42efa649724064de50bdb9077a45277c552"
+          "screenshotSha256": "4f05f44fa85bd4b78fe2c0b3819f7842faf7944608dde8bfb0a51833797b92f1"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-53679392c1/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Nineteen casement windows above Chelsea at London Terrace | Love Our Listings",
-            "h1": "We Love This Listing: Nineteen casement windows above Chelsea at London Terrace",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-53679392c1/",
-            "description": "An 18th-floor co-op at 410 West 24th Street had its asking price reduced to $4.395 million.",
-            "ogTitle": "We Love This Listing: Nineteen casement windows above Chelsea at London Terrace | Love Our Listings",
-            "ogDescription": "An 18th-floor co-op at 410 West 24th Street had its asking price reduced to $4.395 million.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
-            "twitterTitle": "We Love This Listing: Nineteen casement windows above Chelsea at London Terrace | Love Our Listings",
-            "twitterDescription": "An 18th-floor co-op at 410 West 24th Street had its asking price reduced to $4.395 million.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
+            "title": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
+            "h1": "We Love This Listing: Two generations of roof beams at Hunts Green Barn",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
+            "description": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
+            "ogTitle": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
+            "ogDescription": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
+            "twitterTitle": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
+            "twitterDescription": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -674,8 +664,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
-                "alt": "Brick towers of the London Terrace apartment complex in Chelsea",
+                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
+                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
                 "native": [
                   1600,
                   900
@@ -692,23 +682,23 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/88a44b444c0af461457d.jpg",
+            "src": "/images/source-properties/ab376e21e3354a50dd94.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Brick towers of the London Terrace apartment complex in Chelsea"
+            "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "7db8c6266fb4aed784b127672d0b93edf344355c8a9ba248389493d33d249074",
+          "screenshotSha256": "f1c2f0b26052dc0368ededf442c968e3ec797f67c7d28422bb6338874ade7fb7",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 486
+              "textLength": 450
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 406
+              "textLength": 484
             },
             {
               "fontSize": 16,
@@ -744,8 +734,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
-                "alt": "Brick towers of the London Terrace apartment complex in Chelsea",
+                "src": "https://www.loveourlistings.com/images/source-properties/7d8ff474a2a12154a0e3.jpg",
+                "alt": "A planting crew beside trays of plants in Ackerson Meadow, with open wetland and forest beyond",
                 "native": [
                   1600,
                   900
@@ -780,7 +770,7 @@
             ]
           },
           "screenshot": "phone-home.jpg",
-          "screenshotSha256": "1b13d52a447fe310061e33b2ff0968f204c29812db957d08d1d986b6e4e512c5"
+          "screenshotSha256": "b4f2467b5df4d12a583ea6c6480344293960e89dcd9418c5345fe34c8f2eb1ae"
         },
         {
           "page": "journal",
@@ -819,8 +809,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
-                "alt": "Brick towers of the London Terrace apartment complex in Chelsea",
+                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
+                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
                 "native": [
                   1600,
                   900
@@ -833,8 +823,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/c0e7e181aa32ebf503c1.jpg",
-                "alt": "The Westmorland flag flies beside a stone turret above the battlements of Augill Castle",
+                "src": "https://www.loveourlistings.com/images/source-properties/0d8197d71115b46f803a.jpg",
+                "alt": "Fibre artworks spread across the floor of a long, white-walled studio with windows at the far end",
                 "native": [
                   1600,
                   900
@@ -851,27 +841,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "87c253723e70e0cdbe4113f938320c7daf0622aab785349d96e8b0e33698ec33"
+          "screenshotSha256": "79e28a68c1d762e71e27a1c0962abca71687af5506b4422a807bb46da869b105"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-53679392c1/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Nineteen casement windows above Chelsea at London Terrace | Love Our Listings",
-            "h1": "We Love This Listing: Nineteen casement windows above Chelsea at London Terrace",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-53679392c1/",
-            "description": "An 18th-floor co-op at 410 West 24th Street had its asking price reduced to $4.395 million.",
-            "ogTitle": "We Love This Listing: Nineteen casement windows above Chelsea at London Terrace | Love Our Listings",
-            "ogDescription": "An 18th-floor co-op at 410 West 24th Street had its asking price reduced to $4.395 million.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
-            "twitterTitle": "We Love This Listing: Nineteen casement windows above Chelsea at London Terrace | Love Our Listings",
-            "twitterDescription": "An 18th-floor co-op at 410 West 24th Street had its asking price reduced to $4.395 million.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
+            "title": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
+            "h1": "We Love This Listing: Two generations of roof beams at Hunts Green Barn",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
+            "description": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
+            "ogTitle": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
+            "ogDescription": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
+            "twitterTitle": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
+            "twitterDescription": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -918,8 +908,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
-                "alt": "Brick towers of the London Terrace apartment complex in Chelsea",
+                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
+                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
                 "native": [
                   1600,
                   900
@@ -936,23 +926,23 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/88a44b444c0af461457d.jpg",
+            "src": "/images/source-properties/ab376e21e3354a50dd94.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Brick towers of the London Terrace apartment complex in Chelsea"
+            "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "de061de9af1f0c318c8daed5dd7994b67923a22b7deceb652378c07c8c576e98",
+          "screenshotSha256": "ccd1aaaac9eefcf841ae9398b76b23c829cada781000f50002b2fb5b2b12b2c0",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 486
+              "textLength": 450
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 406
+              "textLength": 484
             },
             {
               "fontSize": 16,
@@ -973,11 +963,32 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-mansions-2026-12-04-53679392c1",
-        "publishedAt": "2026-12-08T19:54:33-07:00",
-        "image": "/images/source-properties/88a44b444c0af461457d.jpg"
+        "slug": "we-love-mansions-2026-12-04-af587b17ec",
+        "publishedAt": "2026-12-09T08:04:37-07:00",
+        "image": "/images/source-properties/ab376e21e3354a50dd94.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-mansions-2026-12-04-af587b17ec",
+          "image": "/images/source-properties/ab376e21e3354a50dd94.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-mansions-2026-12-09-4af9817723",
+          "image": "/images/source-properties/0d8197d71115b46f803a.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-acreage-2026-12-03-3a09bb5426",
+          "image": "/images/source-properties/7d8ff474a2a12154a0e3.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-mansions-2026-12-04-53679392c1",
           "image": "/images/source-properties/88a44b444c0af461457d.jpg",
@@ -2351,49 +2362,49 @@
           "status": "passed"
         }
       ],
-      "artifactId": 16253051452,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48238077001/artifacts/16253705598",
-      "fresh": false,
-      "expiresAt": "2026-12-09T06:13:20.558000+00:00",
+      "artifactId": 16300466384,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16298198150",
+      "fresh": true,
+      "expiresAt": "2026-12-09T15:37:57.004000+00:00",
       "green": false
     },
     "supervisor": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-09T02:55:40.547334+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48216894952",
-      "trigger": "workflow_run",
+      "checkedAt": "2026-12-09T15:07:36.538029+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332267045",
+      "trigger": "workflow_dispatch",
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "3f49130c39ab5c578738632bfa30b3624e0fe0a3",
+        "sourceCommit": "c6953771697302f9974ce1848944dbca4b3735fd",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "workflow_run"
+        "kind": "verified-same-publisher-dispatch",
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682"
       },
       "verified": false,
       "status": "failed",
       "findings": [
-        "publisher-heartbeat-stale-or-missing",
+        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48115703563",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48115703563",
-      "publisherOutcome": "no-eligible-content",
-      "publisherReceiptAgeSeconds": 34846.864365,
-      "publisherOperationalStatus": "no-eligible-content",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682",
+      "publisherOutcome": "published-and-verified-with-blockers",
+      "publisherReceiptAgeSeconds": 142.526649,
+      "publisherOperationalStatus": "published-and-verified-with-blockers",
       "queueProgress": {
-        "checkedAt": "2026-12-08T17:14:54.145579+00:00",
+        "checkedAt": "2026-12-09T15:05:14.522993+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "no-eligible-content",
+        "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
         "feedsHealthy": 5,
         "feedItemsParsed": 110,
@@ -2413,9 +2424,9 @@
             "itemsParsed": 10,
             "parseRejected": 0,
             "dispositions": {
-              "candidate-admitted": 3,
+              "candidate-admitted": 2,
               "not-individual-property": 3,
-              "outside-lookback": 4
+              "outside-lookback": 5
             }
           },
           {
@@ -2423,9 +2434,9 @@
             "itemsParsed": 10,
             "parseRejected": 0,
             "dispositions": {
-              "not-individual-property": 3,
+              "not-individual-property": 5,
               "candidate-admitted": 4,
-              "already-published": 3
+              "already-published": 1
             }
           },
           {
@@ -2468,19 +2479,19 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 0,
+        "newCandidatesDiscovered": 3,
         "candidatesConsidered": 21,
         "inScopeQueueCandidates": 20,
-        "attemptedThisRun": 1,
-        "skippedThisRun": 20,
+        "attemptedThisRun": 3,
+        "skippedThisRun": 18,
         "outcomes": {
           "not-individual-property": 1,
-          "quarantined-retry-exhausted": 14,
-          "retry-cooldown": 5,
-          "attempt-failed": 1
+          "stored-awaiting-verification": 3,
+          "quarantined-retry-exhausted": 11,
+          "deferred-article-limit": 6
         },
-        "newFeaturesStored": 0,
-        "verifiedPublicationsThisRun": 0,
+        "newFeaturesStored": 3,
+        "verifiedPublicationsThisRun": 3,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -2496,57 +2507,21 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://mcclintock.house.gov/newsroom/press-releases/ackerson-meadow-land-interchange-act-signed-president",
+            "sourceId": "reviewed-us-house",
+            "title": "At Ackerson Meadow, a new boundary follows years of wetland work",
+            "collection": "acreage",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
             "sourceId": "robb-property",
             "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
-            "collection": "penthouses",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Rare Napa Valley Compound",
-            "collection": "acreage",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-singular-waterfront-villa-in-palm-beach",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Singular Waterfront Villa in Palm Beach",
-            "collection": "waterfront",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "HTTP Error 403: Forbidden",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/marcella-landing-deer-valley-townhouse-1238858523",
-            "sourceId": "robb-property",
-            "title": "This $14 Million Deer Valley Townhouse Comes With a Combined Ski and Golf Membership",
-            "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
-            "sourceId": "robb-property",
-            "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
             "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
@@ -2568,15 +2543,63 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/la-reve-jae-omar-beverly-hills-estate-1238858451",
-            "sourceId": "robb-property",
-            "title": "Inside a $24 Million Beverly Hills Estate Inspired by Designer Jae Omar\u2019s Time in Paris",
+            "sourceUrl": "https://thespaces.com/a-former-new-york-synagogue-where-painter-pat-passlof-lived-and-worked-for-almost-50-years-is-for-sale/",
+            "sourceId": "reviewed-the-spaces",
+            "title": "A studio with a painter\u2019s light at 80 Forsyth Street",
             "collection": "mansions",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Rare Napa Valley Compound",
+            "collection": "acreage",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "HTTP Error 403: Forbidden",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+            "sourceId": "robb-property",
+            "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
+            "collection": "penthouses",
             "outcome": "quarantined-retry-exhausted",
             "failedAttempts": 5,
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Quintessential Hamptons Estate",
+            "collection": "waterfront",
+            "outcome": "deferred-article-limit",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://thespaces.com/inside-mclaren-excell-s-award-winning-conversion-of-an-oxfordshire-barn/",
+            "sourceId": "reviewed-the-spaces",
+            "title": "Two generations of roof beams at Hunts Green Barn",
+            "collection": "mansions",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2596,11 +2619,11 @@
             "sourceId": "robb-property",
             "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
             "collection": "waterfront",
-            "outcome": "retry-cooldown",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-08T21:09:06.701999+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "outcome": "deferred-article-limit",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2625,18 +2648,6 @@
             "checks": 5,
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
-            "sourceId": "sothebys-property",
-            "title": "Inside a Quintessential Hamptons Estate",
-            "collection": "waterfront",
-            "outcome": "retry-cooldown",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
-            "reason": "HTTP Error 403: Forbidden",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2676,27 +2687,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
-            "sourceId": "countrylife-property",
-            "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
-            "collection": "mansions",
-            "outcome": "attempt-failed",
-            "failedAttempts": 3,
-            "checks": 3,
-            "nextAttemptAt": "2026-12-08T23:14:08.894611+00:00",
-            "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
-            "sourceId": "reviewed-cityrealty",
-            "title": "Nineteen casement windows above Chelsea at London Terrace",
-            "collection": "mansions",
-            "outcome": "retry-cooldown",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/jeremiah-brent-designed-penthouse-surrey-new-york-1238891809",
+            "sourceId": "robb-property",
+            "title": "A $25 Million Jeremiah Brent-Designed Penthouse in N.Y.C. Comes Fully Furnished",
+            "collection": "penthouses",
+            "outcome": "deferred-article-limit",
             "failedAttempts": 1,
             "checks": 1,
-            "nextAttemptAt": "2026-12-08T21:05:06.541152+00:00",
-            "reason": "No usable exact-source featured photo: HTTP Error 429: Too many requests (f061ab2)",
+            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2704,11 +2703,11 @@
             "sourceId": "robb-property",
             "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
+            "outcome": "deferred-article-limit",
             "failedAttempts": 2,
             "checks": 2,
-            "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2716,11 +2715,11 @@
             "sourceId": "robb-property",
             "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
+            "outcome": "deferred-article-limit",
             "failedAttempts": 2,
             "checks": 2,
-            "nextAttemptAt": "2026-12-08T23:08:11.101470+00:00",
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2734,38 +2733,50 @@
             "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+            "sourceId": "countrylife-property",
+            "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
+            "collection": "mansions",
+            "outcome": "deferred-article-limit",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-09T15:04:37.776585+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
+            "duplicateOfArticleSlug": null
           }
         ]
       },
       "apiAccessReceipt": {
-        "runId": "48115703563",
+        "runId": "48331629682",
         "status": "passed",
-        "checkedAt": "2026-12-08T17:14:06.728765+00:00"
+        "checkedAt": "2026-12-09T15:04:35.313534+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
         "lastVerifiedPublication": {
-          "id": "loveourlistings.com:we-love-ranches-2026-12-06-d89cd675c7",
+          "id": "loveourlistings.com:we-love-acreage-2026-12-03-3a09bb5426",
           "site": "loveourlistings.com",
-          "title": "We Love This Listing: At Ferrini Ranch, 869 acres connect two stretches of Monterey County habitat",
-          "publishedAt": "2026-12-08T08:12:54-07:00",
-          "verifiedAt": "2026-12-08T15:14:32.108637+00:00",
-          "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-06-d89cd675c7/",
+          "title": "We Love This Listing: At Ackerson Meadow, a new boundary follows years of wetland work",
+          "publishedAt": "2026-12-09T08:04:37-07:00",
+          "verifiedAt": "2026-12-09T15:06:14.959706+00:00",
+          "url": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-03-3a09bb5426/",
           "status": "done",
-          "checkedAt": "2026-12-08T15:14:32.622709+00:00"
+          "checkedAt": "2026-12-09T15:06:15.520471+00:00"
         },
-        "ageSeconds": 42167.123692,
-        "inspectionRequired": true,
+        "ageSeconds": 180.236056,
+        "inspectionRequired": false,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
       "deployedSotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "bb4bb9c985673c380d7041833976e60201b34208",
-        "trigger": "workflow_dispatch"
+        "sourceCommit": "39d1560955ddeef778198b66c82e9c0ea96be594",
+        "trigger": "push"
       },
-      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-03-931f94e587/",
+      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
       "matchedPublishedPage": true,
       "actualSourceApiDeploymentPublicationChecks": true,
       "sourceCount": 7,
@@ -2774,10 +2785,10 @@
         "christies-property"
       ],
       "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48153442856",
-        "checkedAt": "2026-12-08T20:25:23.211Z",
+        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48238077001",
+        "checkedAt": "2026-12-09T05:43:20.558Z",
         "status": "failed",
-        "artifactId": 16212665214
+        "artifactId": 16253051452
       },
       "checksExecuted": [
         "actual publisher run and durable receipt pairing",
@@ -2787,9 +2798,9 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 16243218672,
-      "fresh": false,
-      "expiresAt": "2026-12-09T03:25:40.547334+00:00",
+      "artifactId": 16300456291,
+      "fresh": true,
+      "expiresAt": "2026-12-09T15:37:36.538029+00:00",
       "green": false
     },
     "watchdog": {
@@ -2895,17 +2906,17 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "39d1560955ddeef778198b66c82e9c0ea96be594",
+      "sourceCommit": "9ecdc15af91d6423ebb960fba1405bb61f8f74df",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-09T15:05:14.522993+00:00",
+      "observedAt": "2026-12-09T15:09:24.656750+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332440947",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332440947",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
       "rawTrigger": "push",
@@ -2927,70 +2938,69 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332440947"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "a8f46384d5bc144b38aed52bf9d6e42062bcc468",
+      "sourceCommit": "c3f2696a497cee945152595cdaa2ea8ba0e93342",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-09T05:43:20.558Z",
+      "observedAt": "2026-12-09T15:07:57.004Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48238077001",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48238077001/artifacts/16253051452",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16300466384",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "schedule",
+      "rawTrigger": "workflow_dispatch",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": false,
+      "fresh": true,
       "findings": [
         "published-archive/we-love-beach-properties-2026-11-24-fa9163f778: native-below1600x900",
         "published-archive/we-love-penthouses-2026-11-18-4317cc04a6: nonstandard1600x900-output",
         "desktop/home: photo-credit-below12px",
         "phone/home: photo-credit-below12px"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48238077001/artifacts/16253705598",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48238077001/artifacts/16253705598",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16298198150",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16298198150",
       "pageUrls": [
         "https://www.loveourlistings.com/journal/",
-        "https://www.loveourlistings.com/",
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-53679392c1/"
+        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
+        "https://www.loveourlistings.com/"
       ]
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "3f49130c39ab5c578738632bfa30b3624e0fe0a3",
+      "sourceCommit": "c6953771697302f9974ce1848944dbca4b3735fd",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-09T02:55:40.547334+00:00",
+      "observedAt": "2026-12-09T15:07:36.538029+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48216894952",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48216894952/artifacts/16243218672",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332267045",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332267045/artifacts/16300456291",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "workflow_run",
+      "rawTrigger": "workflow_dispatch",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": false,
+      "fresh": true,
       "findings": [
-        "publisher-heartbeat-stale-or-missing",
+        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48115703563",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
