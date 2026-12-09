@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-09T17:19:47.893188+00:00",
+  "checkedAt": "2026-12-09T17:26:26.519617+00:00",
   "sotLoad": {
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "73dd788a0b16889173907248d52da47b345143b2",
+    "sourceCommit": "de14e5bd884683441a89a241eed11ffc700b097c",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,21 +13,20 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-09T17:19:33.156840+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48359997731",
-      "trigger": "schedule",
+      "checkedAt": "2026-12-09T17:26:13.504834+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48361337521",
+      "trigger": "workflow_dispatch",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "997289ca391c145610b8ecb8e7bdfdbfea006d8d",
-        "trigger": "schedule"
+        "sourceCommit": "f30f6bf9884426dfc566e5ec0c5184cb66b2bfb6",
+        "trigger": "workflow_dispatch"
       },
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
-        "verified": true,
-        "kind": "schedule"
+        "verified": false
       },
       "verified": false,
       "status": "failed",
@@ -44,7 +43,7 @@
       "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-09T17:19:33.156840+00:00",
+        "checkedAt": "2026-12-09T17:26:13.504834+00:00",
         "runtimeState": "running",
         "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
@@ -124,13 +123,12 @@
         "newCandidatesDiscovered": 0,
         "candidatesConsidered": 17,
         "inScopeQueueCandidates": 16,
-        "attemptedThisRun": 1,
-        "skippedThisRun": 16,
+        "attemptedThisRun": 0,
+        "skippedThisRun": 17,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 11,
-          "retry-cooldown": 4,
-          "attempt-failed": 1
+          "retry-cooldown": 5
         },
         "newFeaturesStored": 0,
         "verifiedPublicationsThisRun": 0,
@@ -305,18 +303,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
-            "sourceId": "countrylife-property",
-            "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
-            "collection": "mansions",
-            "outcome": "attempt-failed",
-            "failedAttempts": 4,
-            "checks": 4,
-            "nextAttemptAt": "2026-12-09T23:19:06.969666+00:00",
-            "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
             "sourceId": "robb-property",
             "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
@@ -339,12 +325,24 @@
             "nextAttemptAt": "2026-12-09T21:12:30.750129+00:00",
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+            "sourceId": "countrylife-property",
+            "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
+            "collection": "mansions",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": "2026-12-09T23:19:06.969666+00:00",
+            "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
+            "duplicateOfArticleSlug": null
           }
         ]
       },
       "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-09T17:49:33.156840+00:00",
+      "expiresAt": "2026-12-09T17:56:13.504834+00:00",
       "green": false
     },
     "visual": {
@@ -352,20 +350,20 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-09T15:07:57.004Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387",
+      "checkedAt": "2026-12-09T17:23:39.991Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48360240961",
       "trigger": "workflow_dispatch",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
         "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48331629682"
+        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48359997731"
       },
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "c3f2696a497cee945152595cdaa2ea8ba0e93342",
+        "sourceCommit": "73dd788a0b16889173907248d52da47b345143b2",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -395,8 +393,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/7d8ff474a2a12154a0e3.jpg",
-                "alt": "A planting crew beside trays of plants in Ackerson Meadow, with open wetland and forest beyond",
+                "src": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
+                "alt": "The upper stories and corner windows of 1030 Fifth Avenue",
                 "native": [
                   1600,
                   900
@@ -423,8 +421,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
-                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
+                "src": "https://www.loveourlistings.com/images/source-properties/233e9fc7a415c26b47a8.jpg",
+                "alt": "Lauderdale Tower\u2019s stacked concrete balconies in the foreground at the Barbican",
                 "native": [
                   1600,
                   900
@@ -451,8 +449,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/0d8197d71115b46f803a.jpg",
-                "alt": "Fibre artworks spread across the floor of a long, white-walled studio with windows at the far end",
+                "src": "https://www.loveourlistings.com/images/source-properties/320077af2acf228750a4.jpg",
+                "alt": "Historic photograph looking up at the narrow end of the Flatiron Building",
                 "native": [
                   1600,
                   900
@@ -479,8 +477,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/88a44b444c0af461457d.jpg",
-                "alt": "Brick towers of the London Terrace apartment complex in Chelsea",
+                "src": "https://www.loveourlistings.com/images/source-properties/f38c20177201a1ebeefb.jpg",
+                "alt": "Stone entrance canopy over the hotel doorway at the Surrey on East 76th Street",
                 "native": [
                   1600,
                   900
@@ -518,7 +516,7 @@
             ]
           },
           "screenshot": "desktop-home.jpg",
-          "screenshotSha256": "957d729512813e75e66d5cff16b089ad620954cb3331c52ea6f82b658b112d73"
+          "screenshotSha256": "7c2040e8f504d6233cca29ee4ec36956e501d7049079d34de42cf650bcca1854"
         },
         {
           "page": "journal",
@@ -543,8 +541,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
-                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
+                "src": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
+                "alt": "The upper stories and corner windows of 1030 Fifth Avenue",
                 "native": [
                   1600,
                   900
@@ -561,27 +559,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "4f05f44fa85bd4b78fe2c0b3819f7842faf7944608dde8bfb0a51833797b92f1"
+          "screenshotSha256": "fcc91f9c6d74a5e3b2165dba0c0250de7bca91a2c4a5e5da05a67ea92d86a093"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-08-8fd217ed2c/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
-            "h1": "We Love This Listing: Two generations of roof beams at Hunts Green Barn",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
-            "description": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
-            "ogTitle": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
-            "ogDescription": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
-            "twitterTitle": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
-            "twitterDescription": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
+            "title": "We Love This Listing: Nine rooms on the park corner at 1030 Fifth Avenue | Love Our Listings",
+            "h1": "We Love This Listing: Nine rooms on the park corner at 1030 Fifth Avenue",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-08-8fd217ed2c/",
+            "description": "A Carnegie Hill cooperative looks southwest across the Metropolitan Museum of Art toward Central Park.",
+            "ogTitle": "We Love This Listing: Nine rooms on the park corner at 1030 Fifth Avenue | Love Our Listings",
+            "ogDescription": "A Carnegie Hill cooperative looks southwest across the Metropolitan Museum of Art toward Central Park.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
+            "twitterTitle": "We Love This Listing: Nine rooms on the park corner at 1030 Fifth Avenue | Love Our Listings",
+            "twitterDescription": "A Carnegie Hill cooperative looks southwest across the Metropolitan Museum of Art toward Central Park.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -628,8 +626,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
-                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
+                "src": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
+                "alt": "The upper stories and corner windows of 1030 Fifth Avenue",
                 "native": [
                   1600,
                   900
@@ -646,23 +644,23 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/ab376e21e3354a50dd94.jpg",
+            "src": "/images/source-properties/a8c9382f50dcc761e98a.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area"
+            "alt": "The upper stories and corner windows of 1030 Fifth Avenue"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "f1c2f0b26052dc0368ededf442c968e3ec797f67c7d28422bb6338874ade7fb7",
+          "screenshotSha256": "498311a01c4955083cabc523a408b5276358a253bb4173ddfaef6b9a6be374c1",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 450
+              "textLength": 427
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 484
+              "textLength": 396
             },
             {
               "fontSize": 16,
@@ -698,8 +696,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/7d8ff474a2a12154a0e3.jpg",
-                "alt": "A planting crew beside trays of plants in Ackerson Meadow, with open wetland and forest beyond",
+                "src": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
+                "alt": "The upper stories and corner windows of 1030 Fifth Avenue",
                 "native": [
                   1600,
                   900
@@ -734,7 +732,7 @@
             ]
           },
           "screenshot": "phone-home.jpg",
-          "screenshotSha256": "b4f2467b5df4d12a583ea6c6480344293960e89dcd9418c5345fe34c8f2eb1ae"
+          "screenshotSha256": "961b85129ef455d171399f23b8d2be8a76e8b29e19d6be59525f6c9097fff5cb"
         },
         {
           "page": "journal",
@@ -773,8 +771,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
-                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
+                "src": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
+                "alt": "The upper stories and corner windows of 1030 Fifth Avenue",
                 "native": [
                   1600,
                   900
@@ -787,8 +785,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/0d8197d71115b46f803a.jpg",
-                "alt": "Fibre artworks spread across the floor of a long, white-walled studio with windows at the far end",
+                "src": "https://www.loveourlistings.com/images/source-properties/f38c20177201a1ebeefb.jpg",
+                "alt": "Stone entrance canopy over the hotel doorway at the Surrey on East 76th Street",
                 "native": [
                   1600,
                   900
@@ -805,27 +803,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "79e28a68c1d762e71e27a1c0962abca71687af5506b4422a807bb46da869b105"
+          "screenshotSha256": "18c7f8a3019234a6eb1db8c7634ff7aaeace0839ed7fa9179cbcf5ff42b6aec8"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-08-8fd217ed2c/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
-            "h1": "We Love This Listing: Two generations of roof beams at Hunts Green Barn",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/",
-            "description": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
-            "ogTitle": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
-            "ogDescription": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
-            "twitterTitle": "We Love This Listing: Two generations of roof beams at Hunts Green Barn | Love Our Listings",
-            "twitterDescription": "Near Henley-on-Thames, Hunts Green Barn pairs the timbers of an old agricultural building with the folded roof of a new bedroom wing.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
+            "title": "We Love This Listing: Nine rooms on the park corner at 1030 Fifth Avenue | Love Our Listings",
+            "h1": "We Love This Listing: Nine rooms on the park corner at 1030 Fifth Avenue",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-08-8fd217ed2c/",
+            "description": "A Carnegie Hill cooperative looks southwest across the Metropolitan Museum of Art toward Central Park.",
+            "ogTitle": "We Love This Listing: Nine rooms on the park corner at 1030 Fifth Avenue | Love Our Listings",
+            "ogDescription": "A Carnegie Hill cooperative looks southwest across the Metropolitan Museum of Art toward Central Park.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
+            "twitterTitle": "We Love This Listing: Nine rooms on the park corner at 1030 Fifth Avenue | Love Our Listings",
+            "twitterDescription": "A Carnegie Hill cooperative looks southwest across the Metropolitan Museum of Art toward Central Park.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -872,8 +870,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/ab376e21e3354a50dd94.jpg",
-                "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area",
+                "src": "https://www.loveourlistings.com/images/source-properties/a8c9382f50dcc761e98a.jpg",
+                "alt": "The upper stories and corner windows of 1030 Fifth Avenue",
                 "native": [
                   1600,
                   900
@@ -890,23 +888,23 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/ab376e21e3354a50dd94.jpg",
+            "src": "/images/source-properties/a8c9382f50dcc761e98a.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Exposed roof trusses above a black steel fireplace, bookshelves and a sitting area"
+            "alt": "The upper stories and corner windows of 1030 Fifth Avenue"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "ccd1aaaac9eefcf841ae9398b76b23c829cada781000f50002b2fb5b2b12b2c0",
+          "screenshotSha256": "b12fc5de9837fcc064d54cfa73b3a0ad91dc00c6d3da266aa77de430a0289bb0",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 450
+              "textLength": 427
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 484
+              "textLength": 396
             },
             {
               "fontSize": 16,
@@ -927,11 +925,39 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-mansions-2026-12-04-af587b17ec",
-        "publishedAt": "2026-12-09T08:04:37-07:00",
-        "image": "/images/source-properties/ab376e21e3354a50dd94.jpg"
+        "slug": "we-love-mansions-2026-12-08-8fd217ed2c",
+        "publishedAt": "2026-12-09T08:12:30-07:00",
+        "image": "/images/source-properties/a8c9382f50dcc761e98a.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-mansions-2026-12-08-8fd217ed2c",
+          "image": "/images/source-properties/a8c9382f50dcc761e98a.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-penthouses-2026-12-08-1e4b0585b7",
+          "image": "/images/source-properties/f38c20177201a1ebeefb.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-mansions-2026-12-02-3a697bb407",
+          "image": "/images/source-properties/233e9fc7a415c26b47a8.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-mansions-2026-12-08-da648faf48",
+          "image": "/images/source-properties/320077af2acf228750a4.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-mansions-2026-12-04-af587b17ec",
           "image": "/images/source-properties/ab376e21e3354a50dd94.jpg",
@@ -2303,72 +2329,50 @@
           "width": 1600,
           "height": 900,
           "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-10-27-8e26792950",
-          "image": "/images/source-properties/88301730ed2446bc6481.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-03-4e0cec4445",
-          "image": "/images/source-properties/a3198a290d6fbf65aa24.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-06-db1ee25f50",
-          "image": "/images/source-properties/9e3148fb9e9eaf580a80.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
         }
       ],
-      "artifactId": 16300466384,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16298198150",
-      "fresh": false,
-      "expiresAt": "2026-12-09T15:37:57.004000+00:00",
+      "artifactId": 16312244125,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48360240961/artifacts/16312134382",
+      "fresh": true,
+      "expiresAt": "2026-12-09T17:53:39.991000+00:00",
       "green": false
     },
     "supervisor": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-09T16:59:52.490870+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48356000083",
-      "trigger": "schedule",
+      "checkedAt": "2026-12-09T17:25:26.046925+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48361362689",
+      "trigger": "workflow_run",
       "sotLoad": {
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "997289ca391c145610b8ecb8e7bdfdbfea006d8d",
+        "sourceCommit": "f30f6bf9884426dfc566e5ec0c5184cb66b2bfb6",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "schedule"
+        "kind": "workflow_run"
       },
       "verified": false,
       "status": "failed",
       "findings": [
-        "publisher-heartbeat-stale-or-missing",
-        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
+        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48333271432",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48333271432",
-      "publisherOutcome": "published-and-verified-with-blockers",
-      "publisherReceiptAgeSeconds": 6403.475468,
-      "publisherOperationalStatus": "published-and-verified-with-blockers",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48359997731",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48359997731",
+      "publisherOutcome": "no-eligible-content",
+      "publisherReceiptAgeSeconds": 353.44249,
+      "publisherOperationalStatus": "no-eligible-content",
       "queueProgress": {
-        "checkedAt": "2026-12-09T15:13:09.784188+00:00",
+        "checkedAt": "2026-12-09T17:19:33.156840+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
         "feedItemsParsed": 110,
@@ -2443,21 +2447,19 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 18,
-        "inScopeQueueCandidates": 17,
-        "attemptedThisRun": 4,
-        "skippedThisRun": 14,
+        "newCandidatesDiscovered": 0,
+        "candidatesConsidered": 17,
+        "inScopeQueueCandidates": 16,
+        "attemptedThisRun": 1,
+        "skippedThisRun": 16,
         "outcomes": {
           "not-individual-property": 1,
           "quarantined-retry-exhausted": 11,
-          "stored-awaiting-verification": 1,
-          "attempt-failed": 3,
-          "retry-cooldown": 1,
-          "deferred-attempt-budget": 1
+          "retry-cooldown": 4,
+          "attempt-failed": 1
         },
-        "newFeaturesStored": 1,
-        "verifiedPublicationsThisRun": 1,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -2485,30 +2487,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
-            "sourceId": "robb-property",
-            "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
-            "collection": "waterfront",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/over-750m-nyc-contracts-include-85m-west-village-penthouse-townhouse-iconic-staple-street/75644",
-            "sourceId": "reviewed-cityrealty",
-            "title": "Nine rooms on the park corner at 1030 Fifth Avenue",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
             "sourceId": "robb-property",
             "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
@@ -2521,14 +2499,14 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
             "sourceId": "robb-property",
-            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
             "collection": "waterfront",
-            "outcome": "attempt-failed",
-            "failedAttempts": 3,
-            "checks": 3,
-            "nextAttemptAt": "2026-12-09T21:12:30.750129+00:00",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
@@ -2593,6 +2571,18 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+            "sourceId": "robb-property",
+            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "collection": "waterfront",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-09T21:12:30.750129+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
             "sourceId": "robb-property",
             "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
@@ -2617,14 +2607,14 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
+            "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
             "sourceId": "robb-property",
-            "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
+            "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
             "collection": "mansions",
-            "outcome": "attempt-failed",
-            "failedAttempts": 3,
-            "checks": 3,
-            "nextAttemptAt": "2026-12-09T21:12:30.750129+00:00",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
             "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           },
@@ -2641,11 +2631,23 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
-            "sourceId": "robb-property",
-            "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
+            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+            "sourceId": "countrylife-property",
+            "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
             "collection": "mansions",
             "outcome": "attempt-failed",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": "2026-12-09T23:19:06.969666+00:00",
+            "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
+            "sourceId": "robb-property",
+            "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
+            "collection": "mansions",
+            "outcome": "retry-cooldown",
             "failedAttempts": 3,
             "checks": 3,
             "nextAttemptAt": "2026-12-09T21:12:30.750129+00:00",
@@ -2653,35 +2655,23 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
             "sourceId": "robb-property",
-            "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
+            "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
             "collection": "mansions",
-            "outcome": "quarantined-retry-exhausted",
-            "failedAttempts": 5,
-            "checks": 5,
-            "nextAttemptAt": null,
-            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
-            "sourceId": "countrylife-property",
-            "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
-            "collection": "mansions",
-            "outcome": "deferred-attempt-budget",
+            "outcome": "retry-cooldown",
             "failedAttempts": 3,
             "checks": 3,
-            "nextAttemptAt": "2026-12-09T15:12:30.750129+00:00",
-            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+            "nextAttemptAt": "2026-12-09T21:12:30.750129+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
             "duplicateOfArticleSlug": null
           }
         ]
       },
       "apiAccessReceipt": {
-        "runId": "48333271432",
+        "runId": "48359997731",
         "status": "passed",
-        "checkedAt": "2026-12-09T15:12:27.981800+00:00"
+        "checkedAt": "2026-12-09T17:19:03.410620+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
@@ -2695,16 +2685,16 @@
           "status": "done",
           "checkedAt": "2026-12-09T15:14:28.338566+00:00"
         },
-        "ageSeconds": 6443.721864,
-        "inspectionRequired": false,
+        "ageSeconds": 7976.847786,
+        "inspectionRequired": true,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
       "deployedSotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 13,
         "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "b85cd8e0641d83f8e45e0a997d43adc94b6909a9",
-        "trigger": "push"
+        "sourceCommit": "997289ca391c145610b8ecb8e7bdfdbfea006d8d",
+        "trigger": "schedule"
       },
       "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-08-8fd217ed2c/",
       "matchedPublishedPage": true,
@@ -2715,10 +2705,10 @@
         "christies-property"
       ],
       "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387",
-        "checkedAt": "2026-12-09T15:07:57.004Z",
+        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48360240961",
+        "checkedAt": "2026-12-09T17:23:39.991Z",
         "status": "failed",
-        "artifactId": 16300466384
+        "artifactId": 16312244125
       },
       "checksExecuted": [
         "actual publisher run and durable receipt pairing",
@@ -2728,9 +2718,9 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 16311625471,
-      "fresh": false,
-      "expiresAt": "2026-12-09T17:29:52.490870+00:00",
+      "artifactId": 16312486354,
+      "fresh": true,
+      "expiresAt": "2026-12-09T17:55:26.046925+00:00",
       "green": false
     },
     "watchdog": {
@@ -2836,20 +2826,20 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "997289ca391c145610b8ecb8e7bdfdbfea006d8d",
+      "sourceCommit": "f30f6bf9884426dfc566e5ec0c5184cb66b2bfb6",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-09T17:19:33.156840+00:00",
+      "observedAt": "2026-12-09T17:26:13.504834+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48359997731",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48359997731",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48361337521",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48361337521",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "schedule",
+      "rawTrigger": "workflow_dispatch",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
       "fresh": true,
@@ -2868,70 +2858,69 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48359997731"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48361337521"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "c3f2696a497cee945152595cdaa2ea8ba0e93342",
+      "sourceCommit": "73dd788a0b16889173907248d52da47b345143b2",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-09T15:07:57.004Z",
+      "observedAt": "2026-12-09T17:23:39.991Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16300466384",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48360240961",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48360240961/artifacts/16312244125",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
       "rawTrigger": "workflow_dispatch",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": false,
+      "fresh": true,
       "findings": [
         "published-archive/we-love-beach-properties-2026-11-24-fa9163f778: native-below1600x900",
         "published-archive/we-love-penthouses-2026-11-18-4317cc04a6: nonstandard1600x900-output",
         "desktop/home: photo-credit-below12px",
         "phone/home: photo-credit-below12px"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16298198150",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48332256387/artifacts/16298198150",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48360240961/artifacts/16312134382",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48360240961/artifacts/16312134382",
       "pageUrls": [
         "https://www.loveourlistings.com/journal/",
-        "https://www.loveourlistings.com/",
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-04-af587b17ec/"
+        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-08-8fd217ed2c/",
+        "https://www.loveourlistings.com/"
       ]
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "997289ca391c145610b8ecb8e7bdfdbfea006d8d",
+      "sourceCommit": "f30f6bf9884426dfc566e5ec0c5184cb66b2bfb6",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-09T16:59:52.490870+00:00",
+      "observedAt": "2026-12-09T17:25:26.046925+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48356000083",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48356000083/artifacts/16311625471",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48361362689",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48361362689/artifacts/16312486354",
       "loadedRevision": 13,
       "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "schedule",
+      "rawTrigger": "workflow_run",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": false,
+      "fresh": true,
       "findings": [
-        "publisher-heartbeat-stale-or-missing",
-        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
+        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48333271432",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48359997731",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
