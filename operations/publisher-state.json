@@ -683061,6 +683061,1779 @@
         ]
       },
       "verifiedAt": "2026-12-10T15:17:20.264198+00:00"
+    },
+    {
+      "startedAt": "2026-12-11T00:37:03.859735+00:00",
+      "sopVersion": 13,
+      "sotLoad": {
+        "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
+        "version": 13,
+        "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
+        "sourceCommit": "b7cd0cbbd8e47f6de9f7a19d807977d711772f86",
+        "trigger": "schedule"
+      },
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/48683075610",
+      "sources": [
+        {
+          "id": "sothebys-property",
+          "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
+          "status": "ok",
+          "fetchedAt": "2026-12-11T00:37:03.859735+00:00",
+          "items": 10,
+          "parseRejected": 0,
+          "discoveryOnly": false,
+          "dispositions": {
+            "not-individual-property": 3,
+            "candidate-admitted": 2,
+            "outside-lookback": 5
+          },
+          "errors": [],
+          "finalUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/"
+        },
+        {
+          "id": "robb-property",
+          "url": "https://robbreport.com/shelter/feed/",
+          "status": "ok",
+          "fetchedAt": "2026-12-11T00:37:03.859735+00:00",
+          "items": 10,
+          "parseRejected": 0,
+          "discoveryOnly": false,
+          "dispositions": {
+            "not-individual-property": 4,
+            "candidate-admitted": 6
+          },
+          "errors": [],
+          "finalUrl": "https://robbreport.com/shelter/feed/"
+        },
+        {
+          "id": "mansion-global",
+          "url": "https://www.mansionglobal.com/rss/luxury-real-estate-news",
+          "status": "error",
+          "fetchedAt": "2026-12-11T00:37:03.859735+00:00",
+          "error": "HTTP 404"
+        },
+        {
+          "id": "christies-property",
+          "url": "https://www.christiesrealestate.com/blog/feed/",
+          "status": "error",
+          "fetchedAt": "2026-12-11T00:37:03.859735+00:00",
+          "error": "DTD/entity declarations rejected"
+        },
+        {
+          "id": "google-luxury",
+          "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
+          "status": "ok",
+          "fetchedAt": "2026-12-11T00:37:03.859735+00:00",
+          "items": 30,
+          "parseRejected": 0,
+          "discoveryOnly": true,
+          "dispositions": {
+            "discovery-original-link-required": 30
+          },
+          "errors": [],
+          "finalUrl": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
+        },
+        {
+          "id": "google-waterfront",
+          "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
+          "status": "ok",
+          "fetchedAt": "2026-12-11T00:37:03.859735+00:00",
+          "items": 30,
+          "parseRejected": 0,
+          "discoveryOnly": true,
+          "dispositions": {
+            "discovery-original-link-required": 30
+          },
+          "errors": [],
+          "finalUrl": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
+        },
+        {
+          "id": "countrylife-property",
+          "url": "https://www.countrylife.co.uk/feeds/tag/property",
+          "status": "ok",
+          "fetchedAt": "2026-12-11T00:37:03.859735+00:00",
+          "items": 30,
+          "parseRejected": 0,
+          "discoveryOnly": false,
+          "dispositions": {
+            "candidate-admitted": 2,
+            "not-individual-property": 6,
+            "already-published": 5,
+            "outside-lookback": 17
+          },
+          "errors": [],
+          "finalUrl": "https://www.countrylife.co.uk/feeds/tag/property"
+        }
+      ],
+      "articles": [],
+      "duplicates": 123,
+      "quarantined": 4,
+      "discovered": 3,
+      "productionVerified": false,
+      "automaticTriggerProof": {
+        "verified": false,
+        "reason": "Not an automatic recovery request"
+      },
+      "publicationBlocks": [
+        {
+          "sourceUrl": "https://robbreport.com/shelter/home-design/olson-kundig-designed-home-hawaii-kona-coast-1238830936",
+          "title": "We Love This Listing: A Kona Coast Home Composed Around Lava and Courtyards",
+          "reason": "Editorial correction: Editorial correction original evidence changed"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/beverly-hills-mansion-private-nightclub-dance-floor-most-expensive/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: a Beverly Hills mansion built around performance",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/richard-saghian-penthouse-new-york-manhattan-1238810703",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "We Love This Listing: a Tribeca penthouse with two river horizons",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/beverly-hills-mansion-private-nightclub-dance-floor-most-expensive/",
+          "propertyId": "castletop-ranch-25800-cox-crossing-spicewood-tx",
+          "collection": "ranches",
+          "title": "We Love This Listing: Castletop Ranch makes the journey part of the home",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/beverly-hills-mansion-private-nightclub-dance-floor-most-expensive/",
+          "propertyId": "drift-house-65-w-avalanche-canyon-jackson-wy",
+          "collection": "acreage",
+          "title": "We Love This Listing: Drift House gives the acreage a life of its own",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/kauai-kukuiula-oceanfront-luxury-homes-9m/",
+          "propertyId": "aepo-nei-18-kukuiula-kauai",
+          "collection": "beach-properties",
+          "title": "We Love This Listing: connected pavilions on Kauai\u2019s South Shore",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/home-counties/sir-terry-farrells-home-goes-up-for-sale-in-a-lutyens-designed-home-that-inspired-the-secret-garden",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: An Architect\u2019s Apartment at Great Maytham Hall",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/scotland/portmore-victrian",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: Portmore\u2019s Architecture, Gardens and Scottish Borders Acreage",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/guy-dreier-palm-desert-bighorn-1238844635",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: Guy Dreier\u2019s Desert Geometry at Bighorn",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/george-sherman-house-florida-miami-beach-1238844775",
+          "propertyId": null,
+          "collection": "waterfront",
+          "title": "We Love This Listing: La Gorce Island\u2019s Broad Bayfront Perspective",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.coldwellbankerluxury.com/editorial/tour-this-sprawling-arcadia-estate-with-a-waterfall-koi-pond-customizable-sport-court-and-private-elevator",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: An Arcadia Compound with Room to Gather",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.coldwellbankerluxury.com/editorial/tour-this-26-5-million-3-51-acre-wayzata-estate-on-minnesota-s-gold-coast",
+          "propertyId": null,
+          "collection": "waterfront",
+          "title": "We Love This Listing: A Wayzata Estate Composed Around the Lake",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/witter-estate-bay-area-piedmont-1238838403",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: The Witter Estate\u2019s Tudor Revival Character",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/one-of-the-most-remarkable-elizabethan-manor-houses-in-the-home-counties-just-20-minutes-from-central-london",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: Queen Hoo Hall looks across the Lea valley",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/the-quirkiest-homes-for-sale-in-britain-from-a-converted-underground-reservoir-to-a-cavernous-chapel-on-the-sea",
+          "propertyId": "ancliff-down-wiltshire",
+          "collection": "acreage",
+          "title": "We Love This Listing: Ancliff Down brings a reservoir into domestic use",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/the-quirkiest-homes-for-sale-in-britain-from-a-converted-underground-reservoir-to-a-cavernous-chapel-on-the-sea",
+          "propertyId": "roundhouse-cross-in-hand",
+          "collection": "acreage",
+          "title": "We Love This Listing: A long curve shapes the Roundhouse at Cross in Hand",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-superb-homes-for-sale-from-cotswolds-cottages-to-an-ivy-clad-mansion-with-27-bedrooms-as-seen-in-country-life",
+          "propertyId": "bedfordshire-michael-graham-seven-bedroom-acre",
+          "collection": "acreage",
+          "title": "We Love This Listing: Seven bedrooms and an acre near Bedford",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-fine-homes-from-a-mansion-near-the-coast-to-a-home-that-starred-on-grand-designs",
+          "propertyId": "kirkby-park-douglas",
+          "collection": "acreage",
+          "title": "We Love This Listing: Kirkby Park",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-fine-homes-from-a-mansion-near-the-coast-to-a-home-that-starred-on-grand-designs",
+          "propertyId": "malpas-farm-three-cottages",
+          "collection": "acreage",
+          "title": "We Love This Listing: Malpas farm",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-superb-homes-for-sale-from-cotswolds-cottages-to-an-ivy-clad-mansion-with-27-bedrooms-as-seen-in-country-life",
+          "propertyId": "blockley-high-street-victorian",
+          "collection": "mansions",
+          "title": "We Love This Listing: Blockley Victorian home",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-fine-homes-from-a-mansion-near-the-coast-to-a-home-that-starred-on-grand-designs",
+          "propertyId": "highfield-house-church-road-westoning",
+          "collection": "mansions",
+          "title": "We Love This Listing: Highfield House makes room for separate stays",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-fine-homes-from-a-mansion-near-the-coast-to-a-home-that-starred-on-grand-designs",
+          "propertyId": "grangewood-house-battery-hill-fairlight",
+          "collection": "acreage",
+          "title": "We Love This Listing: Grangewood House opens onto the High Weald",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/the-quirkiest-homes-for-sale-in-britain-from-a-converted-underground-reservoir-to-a-cavernous-chapel-on-the-sea",
+          "propertyId": "alexandra-house-cowes-medina",
+          "collection": "waterfront",
+          "title": "We Love This Listing: A Cowes chapel with a working waterfront past",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-superb-homes-for-sale-from-cotswolds-cottages-to-an-ivy-clad-mansion-with-27-bedrooms-as-seen-in-country-life",
+          "propertyId": "plas-nanteos-rhydyfelin-ceredigion",
+          "collection": "mansions",
+          "title": "We Love This Listing: The Georgian house behind Nanteos\u2019s hotel years",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/you-will-inevitably-throw-away-something-you-later-think-you-needed-the-truth-is-you-probably-didnt-how-to-turn-downsizing-into-an-art-form",
+          "propertyId": "denes-house-burwash-high-street",
+          "collection": "mansions",
+          "title": "We Love This Listing: Denes House opens from a village street to a valley view",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/tribeca-penthouse-with-rooftop-terrace-1238847765",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "We Love This Listing: One roof for one Tribeca penthouse",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/danbury-connecticut-country-estate-1238847892",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: A two-storey library at a Danbury estate",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/kevin-durant-house-arizona-paradise-valley-1238846772",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: Concrete and water frame a Paradise Valley home",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.conciergeauctions.com/blog/le-paradis-a-one-of-a-kind-st-john-estate-steps-from-cinnamon-bay-on-the-north-shore-to-sell-via-concierge-auctions",
+          "propertyId": null,
+          "collection": "beach-properties",
+          "title": "We Love This Listing: Le Paradis looks out over Cinnamon Bay",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.conciergeauctions.com/blog/577-acre-historic-california-ranch-winery-once-owned-by-famed-game-show-host-alex-trebek-to-sell-via-concierge-auctions",
+          "propertyId": null,
+          "collection": "ranches",
+          "title": "We Love This Listing: Creston Manor puts five residences to work on a California ranch",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/christine-mcvie-s-former-country-home-is-for-sale-in-kent/",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: The Quaives keeps a working garden beside a musician\u2019s retreat",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.conciergeauctions.com/blog/exclusive-belvedere-island-estate-with-golden-gate-bridge-views-to-sell-via-concierge-auctions",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: An indoor pool opens to the lawn on Belvedere Island",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-perfect-pair-of-palladian-pavilions-set-beside-a-river-in-113-acres",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: Two pavilions frame the garden at Stoke Park",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/master-shipwrights-house-in-london-1238836775",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: A dockyard house leaves its working years in view",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/fort-lauderdale-39-million-waterfront-mansion-1238846643",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: The roof at 725 Middle River Drive has room for company",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/you-will-inevitably-throw-away-something-you-later-think-you-needed-the-truth-is-you-probably-didnt-how-to-turn-downsizing-into-an-art-form",
+          "propertyId": "lancer-square-kensington-elicyon-penthouse",
+          "collection": "penthouses",
+          "title": "We Love This Listing: A country-house sitting room above Kensington",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-superb-homes-for-sale-from-cotswolds-cottages-to-an-ivy-clad-mansion-with-27-bedrooms-as-seen-in-country-life",
+          "propertyId": "higher-hutcherleigh-blackawton-devon",
+          "collection": "acreage",
+          "title": "We Love This Listing: Two barns give Higher Hutcherleigh room for company",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/5-formula-1-worthy-garages-in-homes-around-the-world/",
+          "propertyId": "515-rhodes-road-reno-nevada",
+          "collection": "ranches",
+          "title": "We Love This Listing: Fir columns divide the car collection at a Reno ranch",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/5-formula-1-worthy-garages-in-homes-around-the-world/",
+          "propertyId": "genthod-geneva-lakefront-8vt26b",
+          "collection": "waterfront",
+          "title": "We Love This Listing: A ramp slips beside the glass at a Genthod lakefront house",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/5-formula-1-worthy-garages-in-homes-around-the-world/",
+          "propertyId": "la-quinta-benahavis-7zmgqt",
+          "collection": "mansions",
+          "title": "We Love This Listing: Ceiling light reaches every panel at a La Quinta villa",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/5-formula-1-worthy-garages-in-homes-around-the-world/",
+          "propertyId": "1415-mount-larson-westlake-hills",
+          "collection": "mansions",
+          "title": "We Love This Listing: Under a Westlake Hills home, the garage takes the long view",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-superb-homes-for-sale-from-cotswolds-cottages-to-an-ivy-clad-mansion-with-27-bedrooms-as-seen-in-country-life",
+          "propertyId": "top-farm-laverton-gloucestershire",
+          "collection": "acreage",
+          "title": "We Love This Listing: Two approaches to Top Farm in Laverton",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/the-quirkiest-homes-for-sale-in-britain-from-a-converted-underground-reservoir-to-a-cavernous-chapel-on-the-sea",
+          "propertyId": "old-school-house-the-green-badby",
+          "collection": "mansions",
+          "title": "We Love This Listing: A mezzanine study in the old school at Badby",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/the-quirkiest-homes-for-sale-in-britain-from-a-converted-underground-reservoir-to-a-cavernous-chapel-on-the-sea",
+          "propertyId": "london-stores-79-high-street-oxted",
+          "collection": "mansions",
+          "title": "We Love This Listing: An Oxted shop counter stays put as the customers move out",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/south-carolina-kiawah-river-estate-1238849563",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: Curved cabinetry gives a Johns Island kitchen its shape",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-fine-homes-from-a-mansion-near-the-coast-to-a-home-that-starred-on-grand-designs",
+          "propertyId": "sylvan-glade-forest-drive-keston",
+          "collection": "mansions",
+          "title": "We Love This Listing: A garden wall made of glass at Sylvan Glade in Keston",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/r-m-schindler-s-lovell-beach-house-is-for-sale-for-the-first-time-in-100-years/",
+          "propertyId": null,
+          "collection": "beach-properties",
+          "title": "We Love This Listing: Five concrete frames lift Lovell Beach House above the sand",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/for-sale-barbara-jakobson-s-art-filled-manhattan-townhouse/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: The Squirrel House keeps an art collector\u2019s garden in view",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/hand-painted-botanical-murals-fill-this-edwardian-london-townhouse/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: A cherrywood library opens to the lawn on Jersey Road",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/a-1900-mallorcan-townhouse-reveals-stone-arches-and-a-steel-staircase/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: Stone archways still set the pace at Casa de la Parra",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/english-village-home/",
+          "propertyId": null,
+          "collection": "waterfront",
+          "title": "We Love This Listing: Bosham Channel runs along the Old Town Hall garden",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/a-mirrored-sauna-sits-among-the-trees-of-this-hollywood-hills-home/",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: A garden room disappears into the trees in Upper Nichols Canyon",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-outstanding-rural-homes-from-sussex-to-lancashire-as-seen-in-country-life",
+          "propertyId": "brook-house-25-addingtons-road-great-barford",
+          "collection": "mansions",
+          "title": "We Love This Listing: The coach house has its own front door at Brook House",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-outstanding-rural-homes-from-sussex-to-lancashire-as-seen-in-country-life",
+          "propertyId": "hye-house-royal-oak-lane-east-sussex",
+          "collection": "mansions",
+          "title": "We Love This Listing: A tiled hall introduces Hye House near Battle",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-outstanding-rural-homes-from-sussex-to-lancashire-as-seen-in-country-life",
+          "propertyId": "lower-carden-hall-cheshire",
+          "collection": "acreage",
+          "title": "We Love This Listing: An inglenook sets the table at Lower Carden Hall",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-outstanding-rural-homes-from-sussex-to-lancashire-as-seen-in-country-life",
+          "propertyId": "howbridge-hall-howbridge-road-witham",
+          "collection": "waterfront",
+          "title": "We Love This Listing: From a Tudor hall to the water at Howbridge Hall",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/the-cloud-house/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: The arches of Cloud House bring a little Miami to Gospel Oak",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/a-top-floor-apartment-by-heju-is-for-sale-in-hyeres/",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "We Love This Listing: Terracotta steps lead from a Hy\u00e8res apartment to the rooftops",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/carl-maston-s-1980s-california-beach-house-is-for-sale-for-the-first-time/",
+          "propertyId": null,
+          "collection": "beach-properties",
+          "title": "We Love This Listing: A window seat faces the Pacific in Carl Maston\u2019s Faria Beach house",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/a-17th-century-welsh-cottage-with-woodlands-and-a-waterfall/",
+          "propertyId": null,
+          "collection": "waterfront",
+          "title": "We Love This Listing: At Pentre Ucha, a stream runs from the garden into woodland",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/scotland/some-of-the-most-spectacular-views-i-have-ever-come-across-plus-a-cinema-room-gym-and-a-bothy-at-this-delightful-scottish-escape",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: At Glenbruach, save the room under the eaves for last",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-outstanding-rural-homes-from-sussex-to-lancashire-as-seen-in-country-life",
+          "propertyId": "damsell-cross-house-painswick",
+          "collection": "mansions",
+          "title": "We Love This Listing: A postwar house in Cotswold dress at Damsell Cross",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-outstanding-rural-homes-from-sussex-to-lancashire-as-seen-in-country-life",
+          "propertyId": "old-rib-farm-halfpenny-lane-longridge",
+          "collection": "acreage",
+          "title": "We Love This Listing: Four walled gardens and a stone farmhouse on Halfpenny Lane",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.conciergeauctions.com/blog/grand-oceanfront-residence-in-vero-beachs-prestigious-estate-section-to-sell-via-concierge-auctions",
+          "propertyId": null,
+          "collection": "beach-properties",
+          "title": "We Love This Listing: From the front lawn, a straight line to the Atlantic in Vero Beach",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.fancypantshomes.com/luxury/texas-estate-has-everything-a-music-superstar-could-want-near-austin/",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: In Fischer, a recording room is built into the Hill Country",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.fancypantshomes.com/celebrity-homes/youtube-famous-family-the-beverly-halls-suburban-vegas-mansion/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: A long hearth anchors the living room at 1 Sanctuary Peak Court",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/six-superb-homes-for-sale-from-cotswolds-cottages-to-an-ivy-clad-mansion-with-27-bedrooms-as-seen-in-country-life",
+          "propertyId": "home-farm-chawton-hampshire",
+          "collection": "acreage",
+          "title": "We Love This Listing: The old estate laundry houses the kitchen at Home Farm",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/a-glass-winter-garden-crowns-this-1980s-belgian-house-by-bruno-albert/",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: A glass winter garden opens the roof at Maison H",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.elledecor.com/celebrity-style/luxury-real-estate/a74491360/real-estate-roundup-nov-20/",
+          "propertyId": "cloisters-501-n-belardo-palm-springs",
+          "collection": "mansions",
+          "title": "We Love This Listing: The arches at the Cloisters trace a garden path in Palm Springs",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.elledecor.com/celebrity-style/luxury-real-estate/a74491360/real-estate-roundup-nov-20/",
+          "propertyId": "sword-gate-house-32-legare-charleston",
+          "collection": "mansions",
+          "title": "We Love This Listing: At Sword Gate House, the harbour comes into the dining room",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.elledecor.com/celebrity-style/luxury-real-estate/a74491360/real-estate-roundup-nov-20/",
+          "propertyId": "leuthold-house-631-west-road-new-canaan",
+          "collection": "acreage",
+          "title": "We Love This Listing: The pool follows a curve at Leuthold House in New Canaan",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.fancypantshomes.com/luxury/1950s-water-tank-becomes-a-luxury-wine-cellar-sedona-arizona-estate/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: A Sedona neighbourhood\u2019s old water tank now holds wine",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.horseandhound.co.uk/equine/broadgate-farm-property-for-sale",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: At Broadgate Farm, eight paddocks and two homes share ten acres",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://theweek.com/culture-life/property/6-homes-in-oakland-california",
+          "propertyId": "13145-skyline-boulevard-oakland-hillcrest",
+          "collection": "mansions",
+          "title": "We Love This Listing: A tree sets the course for arrival at an Oakland Hills manor",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/a-victorian-london-home-with-a-soaring-arched-kitchen-extension/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: Two arches give a Nunhead kitchen two gardens to look into",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.fancypantshomes.com/luxury/powerboat-racer-megamansion-with-car-gallery-and-suspended-wellness-room/",
+          "propertyId": null,
+          "collection": "waterfront",
+          "title": "We Love This Listing: An opening on each side of a Miami living room lets the bay breeze through",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.fancypantshomes.com/luxury/character-rich-houston-mansion-with-arches-stone-and-rich-woodwork/",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: A series of stone arches connects the rooms on Friar Tuck Lane",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://thespaces.com/frank-lloyd-wright-house/",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: At Eppstein House, the woods are never far from the living room",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://theweek.com/culture-life/property/6-homes-for-big-family-dinners",
+          "propertyId": "52-compo-mill-cove-westport-connecticut",
+          "collection": "waterfront",
+          "title": "We Love This Listing: The dining table has room to breathe at Compo Mill Cove",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.elledecor.com/celebrity-style/luxury-real-estate/a74400546/gilded-age-estates-for-sale/",
+          "propertyId": "hillandale-hunt-and-hunt-stamford",
+          "collection": "acreage",
+          "title": "We Love This Listing: A wall of arched windows brings the garden to Hillandale\u2019s pool",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.elledecor.com/celebrity-style/luxury-real-estate/a74400546/gilded-age-estates-for-sale/",
+          "propertyId": "van-ness-house-333-west-20th-chelsea",
+          "collection": "mansions",
+          "title": "We Love This Listing: Two gardens offer different views at Chelsea\u2019s Van Ness House",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.elledecor.com/celebrity-style/luxury-real-estate/a74400546/gilded-age-estates-for-sale/",
+          "propertyId": "9-east-88th-street-manhattan-beaux-arts",
+          "collection": "mansions",
+          "title": "We Love This Listing: Carved timber surrounds the table at 9 East 88th Street",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://theweek.com/culture-life/property/6-homes-in-oakland-california",
+          "propertyId": "5606-la-salle-avenue-montclair-oakland",
+          "collection": "mansions",
+          "title": "We Love This Listing: At a Montclair house, guests arrive on the middle floor",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carnegie-hill-townhouse-new-york-city-1238845941",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: A garden separates two very different rooms on East 91st Street",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/fisher-island-penthouse-florida-1238863135",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "We Love This Listing: A Fisher Island penthouse with a garden on the roof",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://theweek.com/culture-life/property/6-homes-for-big-family-dinners",
+          "propertyId": "919-hill-road-winnetka-illinois",
+          "collection": "mansions",
+          "title": "We Love This Listing: A straight garden path leads to a gilded dining room in Winnetka",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/beatty-bening-former-house-beverly-hills-1238850803",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: The screening room off Mulholland Drive was once Warren Beatty\u2019s office",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.elledecor.com/celebrity-style/celebrity-homes/a74441330/lady-gaga-manhattan-penthouse-sale/",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "We Love This Listing: A bedroom door opens onto the skyline at the Hit Factory",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/gov-gavin-newsom-cuts-price-of-sacramento-area-estate-by-half-a-million/",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "We Love This Listing: Heavy ceiling beams lend a Fair Oaks sitting room its scale",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/renovated-santa-monica-canyon-retreat-for-sale/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: A skylight follows the dining table in Santa Monica Canyon",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/david-chamberlain-house-san-francisco-1238856663",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: The bay fills a living-room corner in Pacific Heights",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/trends/north-carolina-hoarders-house-sells-after-restoration/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: At Greensboro\u2019s Julian Price House, the plasterwork survived a change of use",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://theweek.com/culture-life/property/6-homes-for-big-family-dinners",
+          "propertyId": "2215-vista-distancia-ct-palm-springs-sheepfold",
+          "collection": "mansions",
+          "title": "We Love This Listing: At Sheepfold, the dining table faces the San Jacinto Mountains",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://theweek.com/culture-life/property/6-homes-for-big-family-dinners",
+          "propertyId": "64-tradd-street-south-of-broad-charleston",
+          "collection": "mansions",
+          "title": "We Love This Listing: A painted landscape wraps around the dining room at 64 Tradd Street",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/west-oakland-co-living-compound-for-sale/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: A skybridge connects three homes in West Oakland",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/anthony-hsieh-house-orange-county-newport-coast-1238841546",
+          "propertyId": null,
+          "collection": "waterfront",
+          "title": "We Love This Listing: A sheltered terrace takes in the Pacific at 15 Del Mar",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/joseph-barbera-house-los-angeles-studio-city-1238859717",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: A courtyard approach to Joseph Barbera\u2019s former Studio City house",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/celebrity-real-estate/los-angeles-home-rented-by-kid-harpoon-harry-styles-music-for-sale/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: The back deck at 2143 Ridgemont Drive has room for a second kitchen",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
+          "propertyId": "45-seaview-drive-montecito-shores",
+          "collection": "beach-properties",
+          "title": "We Love This Listing: A seat by the fire at 45 Seaview Drive",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
+          "propertyId": "184-tiburon-bay-lane-montecito",
+          "collection": "mansions",
+          "title": "We Love This Listing: The lawn meets a long shaded terrace at Tiburon Bay Lane",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
+          "propertyId": "7110-gobernador-canyon-road-carpinteria",
+          "collection": "acreage",
+          "title": "We Love This Listing: An open-air fireside in the Carpinteria foothills",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/notting-hill-blue-door-london-home-lists-1238850057",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: Behind the blue door, a garden comes before the living room",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/new-york-homes-overlooking-macys-thanksgiving-day-parade-route/",
+          "propertyId": "55-central-park-west-apartment-7eg",
+          "collection": "mansions",
+          "title": "We Love This Listing: Three rooms face the parade at 55 Central Park West",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://creatorzine.com/real-life/property/23-5m-mansion-in-elvis-and-biebers-old-neighbourhood/",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: Two pools tell the story of Casa Alta Tierra in Beverly Hills",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.ekaestates.com/single-post/montecito-real-estate-update-latest-weekly-trend-104",
+          "propertyId": "707-park-lane-montecito",
+          "collection": "mansions",
+          "title": "We Love This Listing: A tree shades the pool lawn at 707 Park Lane",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/new-york-homes-overlooking-macys-thanksgiving-day-parade-route/",
+          "propertyId": "15-central-park-west-apartment-15b",
+          "collection": "mansions",
+          "title": "We Love This Listing: Two heights in limestone at 15 Central Park West",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/new-york-homes-overlooking-macys-thanksgiving-day-parade-route/",
+          "propertyId": "151-central-park-west-apartment-7c",
+          "collection": "mansions",
+          "title": "We Love This Listing: A long park frontage and a west-facing bedroom at the Kenilworth",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.realtor.com/news/unique-homes/new-york-homes-overlooking-macys-thanksgiving-day-parade-route/",
+          "propertyId": "25-central-park-west-units-5q-4p",
+          "collection": "mansions",
+          "title": "We Love This Listing: The Century\u2019s open corner gives two Central Park West units a long view north",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://montecitoproperties.com/hows-the-market-51/",
+          "propertyId": "275-la-casa-grande-rancho-dos-pueblos",
+          "collection": "ranches",
+          "title": "We Love This Listing: A break in the hedge frames the Ranch House at Dos Pueblos",
+          "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "sourceUrl": "https://montecitoproperties.com/hows-the-market-50/",
+          "propertyId": "549-hot-springs-road-montecito",
+          "collection": "mansions",
+          "title": "We Love This Listing: A Montecito courtyard leads to a house with rooms across the garden",
+          "reason": "Reviewed property source outside current lookback"
+        },
+        {
+          "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "We Love This Listing: At 109 Town Line Road, the tennis court sits below the lawn",
+          "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+          "propertyId": null,
+          "collection": "acreage",
+          "title": "Inside a Rare Napa Valley Compound",
+          "reason": "HTTP Error 403: Forbidden",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/edward-robson-house-aspen-colorado-1238901826",
+          "title": "Neverland Ranch\u2019s Architect Designed This $65 Million Home in Aspen",
+          "propertyId": null,
+          "collection": "ranches",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
+          "propertyId": null,
+          "collection": "waterfront",
+          "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
+          "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
+          "propertyId": null,
+          "collection": "mansions",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
+          "propertyId": null,
+          "collection": "waterfront",
+          "title": "Inside a Quintessential Hamptons Estate",
+          "reason": "HTTP Error 403: Forbidden",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://www.realestate.com.au/news/price-cut-for-aussie-mansion-linked-to-one-of-historys-biggest-ponzi-schemes/",
+          "title": "A private jetty beyond the pool at 1019 Edgecliff Drive",
+          "propertyId": "1019-edgecliff-drive-sanctuary-cove",
+          "collection": "waterfront",
+          "reason": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+          "propertyId": null,
+          "collection": "waterfront",
+          "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
+          "propertyId": null,
+          "collection": "penthouses",
+          "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
+          "propertyId": null,
+          "collection": "mansions",
+          "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "retryStatus": "quarantined-retry-exhausted",
+          "nextAttemptAt": null
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+          "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
+          "propertyId": null,
+          "collection": "mansions",
+          "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image."
+        }
+      ],
+      "reviewedCandidateIntake": 63,
+      "newCandidatesDiscovered": 2,
+      "candidateChecks": [
+        {
+          "sourceUrl": "https://robbreport.com/shelter/art-collectibles/renaissance-church-facade-spain-reward-1238834153",
+          "sourceId": "robb-property",
+          "title": "A Man Who Discovered a Renaissance Church Facade in His House Will Get Over $1 Million",
+          "collection": "mansions",
+          "outcome": "not-individual-property",
+          "failedAttempts": 1,
+          "checks": 1,
+          "nextAttemptAt": null,
+          "reason": "Cached art/news item is outside the individual-property feature scope",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+          "sourceId": "sothebys-property",
+          "title": "Inside a Rare Napa Valley Compound",
+          "collection": "acreage",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "HTTP Error 403: Forbidden",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
+          "sourceId": "robb-property",
+          "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
+          "collection": "penthouses",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/edward-robson-house-aspen-colorado-1238901826",
+          "sourceId": "robb-property",
+          "title": "Neverland Ranch\u2019s Architect Designed This $65 Million Home in Aspen",
+          "collection": "ranches",
+          "outcome": "attempt-failed",
+          "failedAttempts": 1,
+          "checks": 1,
+          "nextAttemptAt": "2026-12-11T06:37:03.859735+00:00",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
+          "sourceId": "robb-property",
+          "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
+          "collection": "waterfront",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
+          "sourceId": "robb-property",
+          "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
+          "collection": "mansions",
+          "outcome": "attempt-failed",
+          "failedAttempts": 1,
+          "checks": 1,
+          "nextAttemptAt": "2026-12-11T06:37:03.859735+00:00",
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+          "sourceId": "robb-property",
+          "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
+          "collection": "penthouses",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
+          "sourceId": "sothebys-property",
+          "title": "Inside a Quintessential Hamptons Estate",
+          "collection": "waterfront",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "HTTP Error 403: Forbidden",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+          "sourceId": "robb-property",
+          "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
+          "collection": "mansions",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+          "sourceId": "robb-property",
+          "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+          "collection": "penthouses",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://www.realestate.com.au/news/price-cut-for-aussie-mansion-linked-to-one-of-historys-biggest-ponzi-schemes/",
+          "sourceId": "reviewed-realestate-au",
+          "title": "A private jetty beyond the pool at 1019 Edgecliff Drive",
+          "collection": "waterfront",
+          "outcome": "attempt-failed",
+          "failedAttempts": 2,
+          "checks": 2,
+          "nextAttemptAt": "2026-12-11T06:37:03.859735+00:00",
+          "reason": "HTTP Error 429: Too Many Requests",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
+          "sourceId": "robb-property",
+          "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+          "collection": "mansions",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+          "sourceId": "robb-property",
+          "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+          "collection": "penthouses",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+          "sourceId": "robb-property",
+          "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+          "collection": "waterfront",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+          "sourceId": "robb-property",
+          "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
+          "collection": "mansions",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
+          "sourceId": "robb-property",
+          "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
+          "collection": "penthouses",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
+          "sourceId": "robb-property",
+          "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
+          "collection": "mansions",
+          "outcome": "quarantined-retry-exhausted",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+          "sourceId": "countrylife-property",
+          "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
+          "collection": "mansions",
+          "outcome": "attempt-failed",
+          "failedAttempts": 5,
+          "checks": 5,
+          "nextAttemptAt": null,
+          "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/lions-ark-cape-town-south-africa-1238900663",
+          "sourceId": "robb-property",
+          "title": "This $34.7 Million Ultra-Modern Home in Cape Town Was Designed Around Giant Granite Boulders",
+          "collection": "mansions",
+          "outcome": "deferred-attempt-budget",
+          "failedAttempts": 1,
+          "checks": 1,
+          "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+          "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/381-warren-street-brookline-ma-lists-1238881871",
+          "sourceId": "robb-property",
+          "title": "A Boston-Area Estate With Two Pools and a Tennis Court Lists for $23 Million",
+          "collection": "mansions",
+          "outcome": "deferred-attempt-budget",
+          "failedAttempts": 1,
+          "checks": 1,
+          "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+          "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/abbe-lane-house-bel-air-1238899429",
+          "sourceId": "robb-property",
+          "title": "Midcentury Siren Abbe Lane\u2019s Longtime Bel Air Home Lists for $26 Million",
+          "collection": "mansions",
+          "outcome": "deferred-attempt-budget",
+          "failedAttempts": 1,
+          "checks": 1,
+          "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+          "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/upper-west-side-condo-1238898153",
+          "sourceId": "robb-property",
+          "title": "Inside the Largest Single-Floor Apartment in All of New York City",
+          "collection": "mansions",
+          "outcome": "deferred-attempt-budget",
+          "failedAttempts": 1,
+          "checks": 1,
+          "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+          "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
+          "sourceId": "robb-property",
+          "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
+          "collection": "mansions",
+          "outcome": "deferred-attempt-budget",
+          "failedAttempts": 4,
+          "checks": 4,
+          "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+          "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
+          "sourceId": "robb-property",
+          "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
+          "collection": "mansions",
+          "outcome": "deferred-attempt-budget",
+          "failedAttempts": 4,
+          "checks": 4,
+          "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+          "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+          "duplicateOfArticleSlug": null
+        },
+        {
+          "sourceUrl": "https://www.countrylife.co.uk/property/northern-england/an-immaculate-home-amid-an-idyllic-english-landscape",
+          "sourceId": "countrylife-property",
+          "title": "A classic country house dream for sale: An immaculate home in an idyllic English landscape",
+          "collection": "mansions",
+          "outcome": "deferred-attempt-budget",
+          "failedAttempts": 1,
+          "checks": 1,
+          "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+          "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+          "duplicateOfArticleSlug": null
+        }
+      ],
+      "collections": [
+        {
+          "name": "waterfront",
+          "eligible": 4,
+          "newFeatures": 0,
+          "status": "blocked-eligible-property"
+        },
+        {
+          "name": "mansions",
+          "eligible": 13,
+          "newFeatures": 0,
+          "status": "blocked-eligible-property"
+        },
+        {
+          "name": "penthouses",
+          "eligible": 5,
+          "newFeatures": 0,
+          "status": "blocked-eligible-property"
+        },
+        {
+          "name": "ranches",
+          "eligible": 1,
+          "newFeatures": 0,
+          "status": "blocked-eligible-property"
+        },
+        {
+          "name": "acreage",
+          "eligible": 1,
+          "newFeatures": 0,
+          "status": "blocked-eligible-property"
+        },
+        {
+          "name": "beach-properties",
+          "eligible": 0,
+          "newFeatures": 0,
+          "status": "blocked-eligible-property"
+        }
+      ],
+      "status": "no-eligible-content",
+      "finishedAt": "2026-12-11T00:37:54.086285+00:00",
+      "queueProgress": {
+        "checkedAt": "2026-12-11T00:37:54.086285+00:00",
+        "runtimeState": "running",
+        "publicationOutcome": "no-eligible-content",
+        "feedsChecked": 7,
+        "feedsHealthy": 5,
+        "feedItemsParsed": 110,
+        "feedErrors": [
+          {
+            "sourceId": "mansion-global",
+            "reason": "HTTP 404"
+          },
+          {
+            "sourceId": "christies-property",
+            "reason": "DTD/entity declarations rejected"
+          }
+        ],
+        "sourceDispositions": [
+          {
+            "sourceId": "sothebys-property",
+            "itemsParsed": 10,
+            "parseRejected": 0,
+            "dispositions": {
+              "not-individual-property": 3,
+              "candidate-admitted": 2,
+              "outside-lookback": 5
+            }
+          },
+          {
+            "sourceId": "robb-property",
+            "itemsParsed": 10,
+            "parseRejected": 0,
+            "dispositions": {
+              "not-individual-property": 4,
+              "candidate-admitted": 6
+            }
+          },
+          {
+            "sourceId": "mansion-global",
+            "itemsParsed": 0,
+            "parseRejected": 0,
+            "dispositions": {}
+          },
+          {
+            "sourceId": "christies-property",
+            "itemsParsed": 0,
+            "parseRejected": 0,
+            "dispositions": {}
+          },
+          {
+            "sourceId": "google-luxury",
+            "itemsParsed": 30,
+            "parseRejected": 0,
+            "dispositions": {
+              "discovery-original-link-required": 30
+            }
+          },
+          {
+            "sourceId": "google-waterfront",
+            "itemsParsed": 30,
+            "parseRejected": 0,
+            "dispositions": {
+              "discovery-original-link-required": 30
+            }
+          },
+          {
+            "sourceId": "countrylife-property",
+            "itemsParsed": 30,
+            "parseRejected": 0,
+            "dispositions": {
+              "candidate-admitted": 2,
+              "not-individual-property": 6,
+              "already-published": 5,
+              "outside-lookback": 17
+            }
+          }
+        ],
+        "newCandidatesDiscovered": 2,
+        "candidatesConsidered": 25,
+        "inScopeQueueCandidates": 24,
+        "attemptedThisRun": 4,
+        "skippedThisRun": 21,
+        "outcomes": {
+          "not-individual-property": 1,
+          "quarantined-retry-exhausted": 13,
+          "attempt-failed": 4,
+          "deferred-attempt-budget": 7
+        },
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
+        "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
+        "candidateChecks": [
+          {
+            "sourceUrl": "https://robbreport.com/shelter/art-collectibles/renaissance-church-facade-spain-reward-1238834153",
+            "sourceId": "robb-property",
+            "title": "A Man Who Discovered a Renaissance Church Facade in His House Will Get Over $1 Million",
+            "collection": "mansions",
+            "outcome": "not-individual-property",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "Cached art/news item is outside the individual-property feature scope",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-rare-napa-valley-compound",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Rare Napa Valley Compound",
+            "collection": "acreage",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "HTTP Error 403: Forbidden",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/paris-hilton-property-portfolio-1238846702",
+            "sourceId": "robb-property",
+            "title": "Inside Paris Hilton\u2019s $73 Million Property Portfolio",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/edward-robson-house-aspen-colorado-1238901826",
+            "sourceId": "robb-property",
+            "title": "Neverland Ranch\u2019s Architect Designed This $65 Million Home in Aspen",
+            "collection": "ranches",
+            "outcome": "attempt-failed",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-11T06:37:03.859735+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423",
+            "sourceId": "robb-property",
+            "title": "A $16 Million Carmel Estate Has a Listening Room With $1 Million in Specialized Equipment",
+            "collection": "waterfront",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
+            "sourceId": "robb-property",
+            "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
+            "collection": "mansions",
+            "outcome": "attempt-failed",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-11T06:37:03.859735+00:00",
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+            "sourceId": "robb-property",
+            "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-a-quintessential-hamptons-estate",
+            "sourceId": "sothebys-property",
+            "title": "Inside a Quintessential Hamptons Estate",
+            "collection": "waterfront",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "HTTP Error 403: Forbidden",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+            "sourceId": "robb-property",
+            "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710",
+            "sourceId": "robb-property",
+            "title": "This $78 Million Miami Beach Penthouse Has Both Sunrise and Sunset Pools",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.realestate.com.au/news/price-cut-for-aussie-mansion-linked-to-one-of-historys-biggest-ponzi-schemes/",
+            "sourceId": "reviewed-realestate-au",
+            "title": "A private jetty beyond the pool at 1019 Edgecliff Drive",
+            "collection": "waterfront",
+            "outcome": "attempt-failed",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": "2026-12-11T06:37:03.859735+00:00",
+            "reason": "HTTP Error 429: Too Many Requests",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
+            "sourceId": "robb-property",
+            "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+            "sourceId": "robb-property",
+            "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+            "sourceId": "robb-property",
+            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "collection": "waterfront",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+            "sourceId": "robb-property",
+            "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
+            "sourceId": "robb-property",
+            "title": "Inside a $19 Million N.Y.C. Penthouse With a Rooftop Spa Pool",
+            "collection": "penthouses",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
+            "sourceId": "robb-property",
+            "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
+            "collection": "mansions",
+            "outcome": "quarantined-retry-exhausted",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+            "sourceId": "countrylife-property",
+            "title": "A classic Georgian mansion for sale, with orchard, billiards room and an outstanding cantilevered staircase",
+            "collection": "mansions",
+            "outcome": "attempt-failed",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/lions-ark-cape-town-south-africa-1238900663",
+            "sourceId": "robb-property",
+            "title": "This $34.7 Million Ultra-Modern Home in Cape Town Was Designed Around Giant Granite Boulders",
+            "collection": "mansions",
+            "outcome": "deferred-attempt-budget",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/381-warren-street-brookline-ma-lists-1238881871",
+            "sourceId": "robb-property",
+            "title": "A Boston-Area Estate With Two Pools and a Tennis Court Lists for $23 Million",
+            "collection": "mansions",
+            "outcome": "deferred-attempt-budget",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/abbe-lane-house-bel-air-1238899429",
+            "sourceId": "robb-property",
+            "title": "Midcentury Siren Abbe Lane\u2019s Longtime Bel Air Home Lists for $26 Million",
+            "collection": "mansions",
+            "outcome": "deferred-attempt-budget",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/upper-west-side-condo-1238898153",
+            "sourceId": "robb-property",
+            "title": "Inside the Largest Single-Floor Apartment in All of New York City",
+            "collection": "mansions",
+            "outcome": "deferred-attempt-budget",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
+            "sourceId": "robb-property",
+            "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
+            "collection": "mansions",
+            "outcome": "deferred-attempt-budget",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
+            "sourceId": "robb-property",
+            "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
+            "collection": "mansions",
+            "outcome": "deferred-attempt-budget",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.countrylife.co.uk/property/northern-england/an-immaculate-home-amid-an-idyllic-english-landscape",
+            "sourceId": "countrylife-property",
+            "title": "A classic country house dream for sale: An immaculate home in an idyllic English landscape",
+            "collection": "mansions",
+            "outcome": "deferred-attempt-budget",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+            "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+            "duplicateOfArticleSlug": null
+          }
+        ]
+      }
     }
   ],
   "articles": [
@@ -724754,6 +726527,26 @@
       "at": "2026-12-10T15:15:41.130222+00:00",
       "url": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
+    },
+    {
+      "at": "2026-12-11T00:37:03.859735+00:00",
+      "url": "https://robbreport.com/shelter/celebrity-homes/edward-robson-house-aspen-colorado-1238901826",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
+    },
+    {
+      "at": "2026-12-11T00:37:03.859735+00:00",
+      "url": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
+    },
+    {
+      "at": "2026-12-11T00:37:03.859735+00:00",
+      "url": "https://www.realestate.com.au/news/price-cut-for-aussie-mansion-linked-to-one-of-historys-biggest-ponzi-schemes/",
+      "reason": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "at": "2026-12-11T00:37:03.859735+00:00",
+      "url": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+      "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image."
     }
   ],
   "discovery": [
@@ -725110,7 +726903,7 @@
     },
     {
       "at": "2026-11-10T01:38:28.356302+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "$100M tops list of most expensive CT real estate listings going into November - CT Insider",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFJsZmRvNENxTlBqYXBtSnoyN1lpelBaT3VDeXZFaTBqZUFTdnBwREVsQ1ZSODl5Q1JtaUYzX2dCajVGRXRxQ21ra2JadFNqZXQ2eW1uaHZ0SFVhcmVzWlJXc21tREVJd1FKYklQRzlJdG1wTGNSTzV4VDhYWmNtd0tEVlczVHVWVjBaWHN1WjFad1c1SzA3dERJYw?oc=5",
@@ -728326,7 +730119,7 @@
     },
     {
       "at": "2026-11-26T02:02:53.854303+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "A Minnesota couple put two waterfront lots up for sale, but their neighbour posted a sign denying harbour - The Times of India",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMigANBVV95cUxOTTNIMlRodmFELTU4N3NzODlQMU94LTNGOXJ1ckN3THhqeC1GbkFVMXlrLURWbWMteWc1QWpFZkVNRm5WTTlmVW5hQ3ZTenQ1blNmdHFKTWNRLVJueXRmd0JPR3d0WEdCOGNHRHZtbDFrQnBzc1dtMWFwczVXeEwyTlVkLTV6em96TkNFQU95dF9TQnpEYzE5UzlsNXBnLUJvNXFaMUVXUkNoUnQyOWFSNXQ3WDJjaGlPSERVWEdyYmRtenhTclFGS2hINktEUnMzX2xWV1dQVXhKeTMxMlItZnRycXg1QmhhbUJzbExTWDBDWUt3NDJBRGE4eFd2V1otYzZwek9RZEdXVlkyanBic2daRnBSZGU2cklVa1UzcE5PVlFiVTNZdHotZktBdWM2YjRkWGdQamZxaWVWRm5SSll5WnBIMHZlTFNpaTBlQXRDS01pTVAwd3I0MVlrNWF2SXhFQ1BsME1JbjUxSmk1WGI0d2ZGTXE2ekFiRnlSVmjSAYYDQVVfeXFMUGl3OTBsMFNpcEhDSE8zMlJ6V1c5RDR0Z0xIMXhwOFR5WGlHQldfRXJKYjVIOHZKUk1yT0t3QkFLTFMxelJsUzR3Nm5UYW5zS2NNSmdmRGVwRmRIOHBfYk9YclZPTUxnMU85VWotbmkydTM1dXNuNkJOOEhvMFdXSmxRV0JsUHNEQktYWWhEVDk1bkl2OEVpOUtaV3NldUpqU2FZYTNjaE16MjF6T1MxZVpjSHFPbi0xY1J1VE5ybVlGQlpBaFJiZmhCMlVqV2VmcndNdXVreHBCMHhBekZ4NDFGb2xpVHlBQzlBSjRoVXpzZnZlYTFYekpuWURJVEJ5MEdaTFM4OHB4OTZObnBOM2Y2SFdjQkNvdXBmdTRDZmZPRFVwd2F3bG11cl9IMHVYVnZpcmZWTXhjZVV1WkprYUFNNHVQLWlTdjd1NDBKUnZqanpUYzNNYVNpRW05VmJHQWtOS050ZExSQS1ISWhZNEFOcHpMelN5YUV5UWxxWGdHRUJ2TFRn?oc=5",
@@ -728569,7 +730362,7 @@
     },
     {
       "at": "2026-11-28T17:11:30.892662+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "A $535K Lake Superior Property Comes With Two Homes\u2014and Four Rented-Out Teepees - Realtor.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcHhpemN0NndVVmcyNkFHcjRmWGt3Y1NXNGs1eWhBanlzOGpJUkJJbTl5WVBqZkdPTm9uNUZZLVdzLXk1Uk0tbW4tVWNHQlMxbTI0Tnl1RVFHT1I5aG5CNVZwcE1vRTdBRXhpbmhEN3JOT29GbzJ5MUNiTS0yc3RjTmJ2cFA3ZWlxa3FCT3dwZGVUcjgzeFYxX2NtZFRPeEtZZU9iN2RB?oc=5",
@@ -728677,7 +730470,7 @@
     },
     {
       "at": "2026-11-29T16:05:50.395277+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Point Pleasant waterfront villa for sale for $4.5M - Yahoo",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZDUxb3JucTE1N0ctWDFvM0NidEdSNy1YYkZFUG5VbEhyQUhJMnM4dmk3V2tKLUNOMmJlTTllOWdsNTlqRXZNWTV0SmFFRzdGWkJMcHd4Vk0yZWtPNlZWU1hJNEhfZlR3ZExxY1lSd2dhbzROZnRWaEhJSFM2a2cyQ0pZaFhrQXRlVWFTOXlIU05pUVdHQzQw?oc=5",
@@ -728704,7 +730497,7 @@
     },
     {
       "at": "2026-11-29T17:58:41.191207+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Palm Island's Most Expensive Listing Returns at $185.5 Million With Plans for a 30,000-Square-Foot Waterfront Estate - Realtor.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWxFVjJPU0VhRmxsZlFkX1ZXQmctaU85VDFlNG13NEljMlNfQnh0OGc5NEdBUU5jYTdIREhlUURYX01TM3lGYWVLN2dlR19aT0dheC15WVZjejZMUGI1MFh1dXBVdHQwa0lEek5wRm5qeGlRbjJGc0NRYndva3YtMXk1ZmhvcDFaSE9kYWYwd0JYQ1BfQUxValVEcE9vNXlydEE?oc=5",
@@ -728749,7 +730542,7 @@
     },
     {
       "at": "2026-11-30T01:20:13.133376+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Marshawn Lynch Listed His Home for $1.4 Million Above His 2012 Purchase Price - Yahoo Sports",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRk9RcTQxLURyc1hYMUFzN0loY3Z4dXVtYUx4YzVaOGZkZjl4N3FIQ1M3WlFEMUpvLUNaQlMzTXJOZjg5OEpFYWV2T2xXbm0td3dfYnRyS1NkX19UTnh0ZjRVSFpqX1VYVlIzMFR6eng0VHdXeHB0ZGlyT2VtS1JJTGlkSDljLWJl?oc=5",
@@ -728821,7 +730614,7 @@
     },
     {
       "at": "2026-11-30T12:47:23.087829+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "An Australian sailor built his dream waterfront home in Sydney in the late 1950s; decades later, followin - The Times of India",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPcFJuUC0wdFFJV1hkcUY5bzZ5TkFHaTFmTWdxZDdzVy1ueHRhUmxpc01fMVBNbnZTX2RxSWN6WWJJaFY3eWt3bTctRGhiVnJwSVdWZTNOT1RSVDNjTmMzaVFYSzlsbnlucWRwQlhOR3NHV0NQUVNxRHRtTEh1T3U3V181eWRPdk1MaWhnaXZQUmNRaWp0d2RNNFVoWnVXVWpCQ0NEaTF1eWFVZTRSZHo3RkpCYXlGdUZMMkRWNGlvTVZfaDhlWjBrQmlJSmw2cnc2RHozTU1pUHI5RnhWdWtkQ01SX05JY3M3VkU1eVRJU1IzLU5MS1A5cXB3TkVlY3NCRWdnRV9kbERveVNRR1RGQlJ1MEJ1V1NDd2VFTzVWYVZMTDZ5Ylk5M0xyVFB4NVZpenl4ejZyZ25yVDB4RUlMMV9nN3pwRzhQN1V5WmdlcG5jQjcySlRfVkJSLVotVTJaa1ZsYVRjdG9NMzQyUjZrTTZDSGtvOTdMMU91VG04aWdaY196XzJoMU530gGPA0FVX3lxTE51TEMyUjBEWWxWMnVWZ0ZFRWowSm1kMTVEenVaX19pc2ZqQ0dVNlZtcGU2ZUk2alFjcmVteTloazVWT2lwUFlEMUVkOExKZkNkWXNRbjZBeDkwX245UFQ1Qnp0LWFSakFlSEZ6R0szTHFQV1pFaGN6RXU2WHhDX0czeGU2WEFqZ2NZdG82ejJzZjBmNk5EYTJxdUhjZ1Vhc0N1emdMZUN5Sm95N1UzVGdsUkpTaHB0VGd1cGU0YkpsQVVWRWxPRnR6YmFZSG02RjFBXy1XVjVHeU9RcE90YmVLenNnZE01WjF4Z0ttODRTOEhvU3pnMmNCM1ZqeC1ENVRaSnhKUkN6VTdmLTllUkoydUVxY0JkVjhYcVVwTzJ0VnlnUVNSbmgzcU5xMmNNd1ZtTVFtVDY4S0RNR1E0eHZyTTlWdmUzRFMtVmljWGFUY3pUQ2VlLWFxejFfVnJZV1VWWC0yVTY1NFhYWlM0TmpHeE9qTzVWSFA1X0hMeWRZM3VjWlp0SWt3eDJJQTR5Zw?oc=5",
@@ -728938,7 +730731,7 @@
     },
     {
       "at": "2026-12-01T01:08:24.347749+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Where are the (relatively) affordable homes on Lake Murray? Check out these five options. - Post and Courier",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWXpfbl9yQ3g5QlJvbnpKZkhTenZfYUVXX2Z1NlA1ZE5rVmExa1BRUUpqT19LS1NRQzhaVERYY0JHUnNoN1dvWUtTMVZwaHlHX0daRHdFdXJPM2VQMFZGX3BsWW94c3hWek9pbzhCLTh1c3RFQmtLaEktMFBJMVdrYmEzNlFaWmpaZTZQOXkzeGE4LXBsR2ZTbnc0UGFSeXBqQUFQVnZiMmt2VXdtWDNhZzREMmhMaFBsUXFPeVgzSHBnMjM0bXduZEhrUk8tMVZZenFCcklOVUhmV1c1dTB6eGxuUl81VUxteVhLTWNYMnA3aWs?oc=5",
@@ -728947,7 +730740,7 @@
     },
     {
       "at": "2026-12-01T02:20:43.963422+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Finance executives are driving Hong Kong\u2019s luxury homes market. Can it last? - South China Morning Post",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUllQmRRYUtXRlQ0dlpZd0pjWmRfZ3B0ZmVIUGRocG10bUE0T0tGc0phbHdKMnFidE5scmptNUhBNXBoTEV3SWZfc19JYUJDTlhRMVZoVkgzM0RvY1hpTTNWejh5NHJfMklvRHNWdXh5QVdxR21IdDZkZnhualhjbWY0dTlzeGRiekdUSGFJR3JIcWJ5NVVpTnlnX0VEaXZmUDd0NjUwU2tIbGZ5OHNESzlkNFROaVBQWjVB0gG7AUFVX3lxTE9VT1YzZmxTemdDbDg3amo2YUR2M1pUNHpzMks3ZDJLaHhFWVFDbkZZRTVkNHV6QjB6cmFfSnROUzY2X0RNa2VJV2J6UnlnSUZod0Q4SllNZlNGUkFXanVHNnVLdERGRXJ6Q3JXeXU4eWpfaGRlLUtFcXptN3ROT3ZldmlXYWVBRDlxLWZYMFh3d1JTdDgwSmE0M1lmWWJxUmFOTFhWVnd0bkZNN2JzVWZ4czc3cXZPN0RVUGc?oc=5",
@@ -729028,7 +730821,7 @@
     },
     {
       "at": "2026-12-01T11:08:49.012283+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Late Sugar Billionaire's $120 Million Palm Beach Lakefront Estate Tops This Week's Most Expensive Homes - Realtor.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDBBWkZ5Rjl1VnFDYjVpMGVZSTFPbXhqRzJPc2VyTXl6Vkt5MnowZ2xHM2tNb0xMMUh4YVNWQUYydFB0RVd6MjNweXZBNGhpclZhWjZsM3hrMWxRNmJuN0dfSUFaVDJZVEFETDk3REhJc0lENVlzRkVuQlNqcjMyWW5kbDh2eVBCWFdNOGJ5alFWMTd0VFpLSTJUbURHeFZCSEFsdw?oc=5",
@@ -729082,7 +730875,7 @@
     },
     {
       "at": "2026-12-01T20:05:19.807508+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "This $100 Million Palm Beach Mansion Brings Regency Style to the Waterfront - Robb Report",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3dmczJrOVZrcGpEdlBoWEc0Y2s5V00wem9vOElnNnRtMVVZN1lXUFR5cERSTUV5UkRoSC13XzhSdFJVUzA1SVJUYWJWSFlpNnN6cUhNcEZJMUtYSE12VXU3NGFrSDFzYk9NSWhXR3EwMk9BRklGSWpTNzktcU1qTUh6MkdkMTFmMWs0VkJXQVY0UU53T3ljUGxMRzlvNlBleC13RU5xdS1yQy1pM09Wcw?oc=5",
@@ -729118,7 +730911,7 @@
     },
     {
       "at": "2026-12-01T22:51:20.928289+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "From \u2018Winter White House\u2019 to \u2018Scarface\u2019 Mansion: The $237 Million Key Biscayne Estate - Mansion Global",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFUdDlqMTI5cGdaTlpBems3TGdWWS1tN0pZTlo4SmlkRzlwWk52VHFyakJBcnFhc0VOenRrbXM0ZUp2RVpfY2I4ZWNqbXc2VDVDeDVacGZWSllFcV9zOGhlZXNtdXNWWGhta1VqTEdWbUkxQmV2MzB0OHNrSFZWN0tsX0Fqc2dZVFVEVElhWUNqRHZsZHRPMzJQNWFQMGFaWm1HWU9BdEZKVUNTeVZBOXpIYmFiRzM4WEY5b3VwRXBwU0trU3c?oc=5",
@@ -729253,7 +731046,7 @@
     },
     {
       "at": "2026-12-02T08:55:34.973235+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Our five favourite luxury homes on the market where you can enjoy a swim - SMH.com.au",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUE4aHRROTg1b0R2NjYwQThldE9ISUs1SFBxOU9YWVJ4aEJDdGh4cjFOTWh2N3kwRlEzMmJINHhKSTliUUs4eWNwcmRKT2lad2hKbmppNVVBTUNMUjF4Z3pFTnBqMmtidTdUNURjdXltWmU0OFJWZU5SRk5NRzBEWUxvSVBib2h0ZXpNMVc0MjBkaUxTcG5FN0tsQzgyZzB2bXhzVW9oZ2JnTWhlV1pWMU1DWThXb0RfdUVDNGhVSDBoNDhweWltSUJn?oc=5",
@@ -729298,7 +731091,7 @@
     },
     {
       "at": "2026-12-02T12:00:42.206375+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "826 Somerville Rd, Somerville, ME 04348 [Updated 11/30] - Realtor.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPamNkOG1LZ3dKaGVLM2tuVDk3YXJpT0xHVjZteVNlZXktQmZtUXpobkpuRXk2TTR0TkVuVWhVb2JoVkFWU2Y2Q0t2bHNNdGg5QVZ2TnNCbFlFOG1NNktucXVmS1M4TkpsQUFvaG1nQWR6VTFwZi1JUWNvbnp0aUJsUk1LUHNzdl9lamVvajd4UDliLU51cUdRTzB2cXFScjZtTnc?oc=5",
@@ -729370,7 +731163,7 @@
     },
     {
       "at": "2026-12-03T13:49:15.674262+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Real Estate Paradox: Luxury Homebuyers Want Privacy, But Not Isolation - NDTV",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWTVjT1Y5LWlYODhfdHM1SUVvclZYbjQ2dkRUc2tucGNOS1NuQ0VvVC1yaENrOUloVEc2WlJHU05EbUhpcXdNaUEteHZMMGFGU3BVMzBRQXJrejFDVVE4UjQ2eWdNdmNocjY0b1ZhcG4xQURKN0lLb1F5ZWVEeGJ5c2NlQTNBMkxsOERhWDFtWGxLWmd2eGw3aFYxWW1OQnJ0RnNTMXU2cHJUS2xxYzlhNzh30gG6AUFVX3lxTE0xYUtGQnhQbTFwMlJnNU4zTmFzNnBuemFsaFJNQU95YmhUOERnSnhMamdTSzRJbzQydEl3YmpSaGxITXFVNGtzM2YwRkpzNEg2MHRfbks5ZjFKRDdGSE1RMlFMNkc4Q3AtSVp4YXN4aEtiYVROUko5aGNwcmlrdTlPMXcxbDE2bTR3OU01MUc3WV85NW9JcEh6d1psbEFhVXhIdE9WTS0ta0xYVW01VHZDY3pWUnl3Vk16UQ?oc=5",
@@ -729433,7 +731226,7 @@
     },
     {
       "at": "2026-12-04T08:41:15.056988+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Luxurious B.C. property listed at $18.5M sets historic sales record - Daily Hive",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ3A2RHlBNW5CX3M2c3FZRk1sS0ZtYXI0NGpZOVpWM1FEQTdQTlVGSUNxYXVOTTBsWWNnTndVQ043RjUzRDh1WWM3a1FKRTUzdXJhYUdJcmIxaXJoa2lRMkhxZTc1YkxuNXJGWTFocUpXSzVuTEpnZUg1TEEtN25IbldQaFBjTTQ?oc=5",
@@ -729460,7 +731253,7 @@
     },
     {
       "at": "2026-12-04T08:41:15.056988+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Shaping Asia\u2019s Next Luxury Houses: The Strategic Ascent From Singapore - LUXUO",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzdKQjFZRlphajV2RTVHX3NKMDlQdWNmdENSWjJvZTEtOUFQUFZReER6aFpyRnptcGJiRy1LV0FuNmdwWXdDb3ZvQ0pjZ05SdGhwVE1zU1hPTjViYXlzNFEwOTZuV3FodnhmS2VmbzBfZ3dDOUcxLUU0R3pIX25EVUsxQ0dZSmR1TU9zTDB3enVEcWdvajVLd3YyUlN2QXBmdHprWk1YTjV0OWoyTklwMFRJUzA2eVRldnhDeQ?oc=5",
@@ -729478,7 +731271,7 @@
     },
     {
       "at": "2026-12-04T08:41:15.056988+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Auston Matthews\u2019 Arizona home: Inside the Toronto Maple Leafs captain\u2019s reported $3.2 million Scottsdale - The Times of India",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQRTNacUVEcVZhN2h5Vi1TajNRdEZibDdKMlZkVGdpX0FLV2g4VW1NQkNnaHdJQXRkY3BZbnQ5eUpJTFJtNUVrVTlEVlFtODUzc3lQNllBbTNJU3lJSHlxRjhnVTEtX1ZnQWkyXy1VYnVteWtFSlZDQjBJaE9NUkVYdGMxdy1hNllwWWpMay1FaFFnb0RzT3FvdjlIT0h6ZUJhSm5OVlpENExzZUhfZFpVLTNlZEswcVo5eG1aRHp0VTJST0U1aklnVTY5NGY3Z281RzRmMWZ0UnNlQWduM1VlblJXZVJnWTIwdWRHcHFMS0FkSEtOM2tJXzdaSGJwWXRTU3Itd1A5TW54eE9fLW5oblJUQU8ycTZqTzZJMF9aMkhIb0k2U3dTVHVMdGd4dFRqVGRkdXMxd2JaOTE5R3lIVlhtRHpnRDlSdnBBOTV2MzNvOTNuaEk3d3M2TTlqMlZ0SzFBMGhZVzJONWk1ckHSAfMCQVVfeXFMTzd3SXBJT1B3RW1seU9kVkNFWHluNGhvMEg1MU5FZDBJZFhtY3B2bm5sblBuUlJyU3hiRXQ4TTRONXYxOHR5MWRfYnQ4cFFFS2tLaUVTNG9FalFndzlGNlp2UlJ2dHRMUFV6VkFVODdBSFA3UW9jLTBsVUUzNzVrX0ZDZDc2N21Lcjl2RGFXQ1lMSm1ldC1tOE5pNVpueVpFSGpwQ0c1TEszd3RGdExzRjFrSUI0ZUJWNjFOTHR1UVlSZlo2R3BOdjhGMXlMaWlyWHU1MWxsZnpDYnR6LWtyV2dTUDl6UVluNzlEcWZualJpamE4X0lrOUliY2tBYl9qQklwYzZkMmtBLUFQeDFiYnREMmpSVDJfLTdLV0VsYjRDTHpkanl4UUlQN2pIanhEUUo1TUlnMGtkMzFiWHBRa0UxRWtESUZLZ0VPS0FMX19VVWRWU2xOem56bXo1X184a2tuQld6TVdCMDFVaVR4allOR2M?oc=5",
@@ -729487,7 +731280,7 @@
     },
     {
       "at": "2026-12-04T08:41:15.056988+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "On the Street: Property sale sets Island record; community garden nets award - Times Colonist",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGZIRmlFejlFS2Ztclc4WHNCQTlUdHMzc2pRYVZCZ2c5aEcwM0RQVUxXalR4WTBnRmxhY1IwSnBVVGplZ0I4d2E5VVNEQnJaS2ZEc0EzMVdkUkJkMzNhc0JuZ0h6RW43bjlGdnY0X3ZlYjlTc25EbURTVlhHSVZ5aWtGbFQ0aVRQeDBnNG00czNTUkhPZVBIMVkyNEF5VUtjSGxhVTF4Z2lNdnY2SmlqUV9HYTJtYzlrcHU1M2UwTQ?oc=5",
@@ -729514,7 +731307,7 @@
     },
     {
       "at": "2026-12-04T08:41:15.056988+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Lower Township waterfront restaurant property on market for $4.2M - Press of Atlantic City",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEloSWpscWNyU1JSTlR2Zkl0LUg5M29pc0dUT2N0Z1AxdHFhRHlMYUFmUUMtZHNFbF85ZjNHeC1MVGVuLTd0YmJyNy1wNG9SLWhBU0RHRHdfZTdnQzgwYjNSeXp3c244SE55OE9QQ2lSZlJCZlNBWkEwZVBRaHhsdHpWS0RvTEZtZm9HMzAxTkxqZFF3S2VLQXN1T1cyU21TbS0zYzVMeUtIalVXS3F0SEtwX3JETFVo?oc=5",
@@ -729523,7 +731316,7 @@
     },
     {
       "at": "2026-12-04T15:08:09.041788+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Poland\u2019s luxury home sales forecast to fall 18.5% as five-star hotels expand - CEO Magazyn",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13YWM0NlhTZjBUalU4VmVTSURveUY0SmZQcExvX1hSaGZ4UnZEakdjazZYTFZ5OXRPdDBSR1VvU3lkenFBcDBkV25ZX2tKS0JVczREOXZudjBjQkdVRG5meG0zRm8xZHJ3R0Rn?oc=5",
@@ -729631,7 +731424,7 @@
     },
     {
       "at": "2026-12-05T00:09:13.757197+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Christie's International Real Estate Madrid Adds AI Search to Help Buyers Abroad Find Luxury Homes in Madrid - The Detroit News",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGh3N25yYlJubks2VUVhSDBYSkVITFdEMVJSZ196LXBTMnUxOHc4dFBVcDFIQ2hWS0tMM011MExmN0NMWk1QS25UeEZnZ1dUU2dScS04UUVmZVBDSjJJcXladk1fRmNsYWczVE5xMXlKRWRrWVFRZklkak9CUS12MHNNVm1vTmZyU2NPLU1VbHlqVXJVdV8yclkwMThmMkxmSjREWnpNNXh4QTZwYUc1bHFtdEUtazRMOXA2TzZMNkJSSU5sa1NkUldJZGZkX09pbmI4TTRKdjJRV0w3a0hYdGIwWDJ4Um5xeHF6U2lwSHBVT21KX0E?oc=5",
@@ -729640,7 +731433,7 @@
     },
     {
       "at": "2026-12-05T00:09:13.757197+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Costa Rica\u2019s Luxury Home Tax Is Due Jan. 15 and the 2027 Cutoff Isn\u2019t Out Yet - The Tico Times",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6ajhMbjRKc0ZuY1JPNC03dTVxOEdYaDZ6a09NeFp3RmktRF9raEE1N1otX3EzX3Q3MlMtOTJtUi1vQWN6bkt6V3NpOEZrQ0dKX215MU12OUlCUnh0bE1udkhqY09lTDliS2xqSXdVQ2RXMFRBRUpaR242Q2x5dw?oc=5",
@@ -729649,7 +731442,7 @@
     },
     {
       "at": "2026-12-05T00:09:13.757197+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Seattle-area ultra-luxury market reshuffles as 'millionaires tax' looms - Puget Sound Business Journal - The Business Journals",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFoyNGF4NWtNRU5Fek1EdXlpNDV5ZEFSazM4QVVlcTNqMWpJVjVHbmZRRThFS1VZbVFXWXlwb0JpalFlV1pvM3VaSFFTb2g3bVd6X3V1VmFYcFk3eVlYMml6ZFFnOEMtNFNjNG1iUy1fRUFaOURRcm53VmdYNjlfZEd0OU9nVnpvdXJHbHZPSE5GLWwwZnA4d1VaZ09ydFpuU0gzYXpwTlNtUQ?oc=5",
@@ -729685,7 +731478,7 @@
     },
     {
       "at": "2026-12-05T08:23:00.201728+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "San Francisco Sellers Are Underpricing Their Homes to Spark Bidding Wars - WSJ",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0dCWF9uVjhxaVFIaFJNVlVSXzFra2V1TFM2cHRoTkZvVHAtU2U4UzdaUTZLakdILTF4V3lXN21GZ1J6TWJnQ2lZRl9ubDJ3YlJTd3k4MG03RTF1cmZGangyb2daMEt1RWlhTm16QVFEWGl3d1pDdExyUkRoN1lGeW1hODRkRDg?oc=5",
@@ -729694,7 +731487,7 @@
     },
     {
       "at": "2026-12-05T08:23:00.201728+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Jalen Ramsey sells his Nashville luxury condo for $3.75 million after six years, turning his former home - The Times of India",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSzc3N3N2UnpQN2tEZXF6aENaNDc2YXVscENJYjlTOGpBWTk4bGFYZWp5RTFuQUZuNHl5b2JHNjNiVXJ1dkVIRkp4NnZSRGcxNDdaZjdkNXdlQlM5aWozQXdvTndEbWtmeW9aLXRVeElDZjNIczhZUzdIZ3M3RFBMMFVUUm9uSFcyUUlEWXRrOU5rcDdySWhXeEo2MUw3VFZGUllfcGlwaERrc1ZFZG5WeDlEbjl1NVhCX3dWOWJERDdVLTFNeWVCZGRQZ1lzajhKNTQzcEUyblV2NzZTSEVZeko1TTdwVXpSb3pGcUo5OVg1VTREWTYwd2JDNlJoWWxmaWo2cXhFMVFQa010ZlVtUnNLeW9vRDJKdkdTc0VobmpRLVdmYmdyZmJVb3FHRFhRR1930gG4AkFVX3lxTE5Hek1pNEpfQVp4MnBDNGQtNDdnTDYxVXliUWNoZ3dSVWVIZzFueFgxS3J2MVZSeFhpazVrRnBQdzhTcVBmQldPdV8xOG5zWmg4YUp4N09UUHktQ2NTTWMwaW1OWXlBdDE5UVdjbktZQkIwWks5OXVoWk9ZTEQxbmROLWNhRFhFZXg0UWl0WFlJcEpyMVZBaDIzU0tPbXVQN2tlcXI2bkRXN1kxX3VFVlZfbHd6Qk85R0VtVV9NeXg4Y0wwMDhtNjZBNFp3czctb2JLNUJMV3RzMFBiQ01Yd1BxelN1T0VpeW1qcW0xd1ZtRTlOc3ZpYTlPWVZKTVg3cHFGZGdKMXVqdHBWc0paaEhqaGpneXIwdTJSZE1FeTdGR1R4V0NyeVZlVHBsZDg4NTBLRnctYU95cQ?oc=5",
@@ -729766,7 +731559,7 @@
     },
     {
       "at": "2026-12-06T13:55:01.963911+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Waterfront Knl, Sharps Chapel, TN 37866 [Updated 11/30] - Realtor.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQekd0WndDbS03YjZZdEpWWjdSMWtKSVJrX2YxLTNMTHRxT25iYzhYWVU4a215UW80UEFuaDhjZzlBWDRhemNXX0VGdEIzTHFDM3VOUnNybTl6X1lFTTh4LVk0dVJuTEFiV192R09wSTFoZ2lTN2ZySU1qMWFYM21LTmtsSlY0a3R1UnRjTnN1OWhaTlg4OUYyX05oTWdUNi1aR3c?oc=5",
@@ -729775,7 +731568,7 @@
     },
     {
       "at": "2026-12-06T22:03:15.739247+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Security warning in Canada: Luxury home sale ads may reveal details that help thieves break in - arabcanadanews.ca",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWpxUFhwcjA3SmJzb3V5bEE5YnhjdDdXbnZmNFJoVUtwc1RpdGtOLWRGcXc3VThSeU45QWtyLUwwYXdFcjV6VXhtMWMzSkVoTzkwU09XaU5USHRrdjA4U0xKVzZKOENOQXkwSzliLTlLOHR2TUs5aE1LMFU5LV9mOG9namdhLWk1dV84bEo4dHpjeHVYbzl3SnF0UG93c0tIaXlFNFdmazlMN2NudlozNFVFeFdmaVhnQVdGaExiTmF6M2dIMEs3TVJ3?oc=5",
@@ -729793,7 +731586,7 @@
     },
     {
       "at": "2026-12-06T22:03:15.739247+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "881 Airport Loop, Homer, LA 71040 [Updated 12/4] - Realtor.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdXJ4NkFzSW4ycERicDRCMThuWHhOMHV1c1p1U3p5V1d6dVZfbXMwZzZJeXhZX2NiV0dYM2pPZ2V3ZjYyQjNqQkFqNlFGcVN6NjJjNXpzdi1xRWMxMDRWblk2aVprTWNPcXFQRkFnZDlVelVrMUZscEIzU212T0tjelNRaDlyNS0yNmxYNzkzSno5MXVUcUZINDNn?oc=5",
@@ -729802,7 +731595,7 @@
     },
     {
       "at": "2026-12-07T03:46:40.549682+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Top 10 Most Expensive Houses for Sale in Canada in... - arabcanadanews.ca",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWS1MSGsxWlBoQkw4eG5ZY0J0UTZfd2VuNk5xV2xLX200N3duYXhXbHBaQzhHZ0VDVV9HcXpxVnQweTFub2dIVU9UOGtXeGlLVkVwOU80Q3dqeXowcHN2VEJ4a1JOLXh1SnBzVjBoSnlrVW9QMktaTzlQVEd4eVhnQWJ4dldXd0hsTHRPb1NrWkpYOHdnMUhoV1VmeXRxWnVxcVgzUElzWTBDOVBURVFpY1phanFEZlU1RmpzR1JjTE12SFkyTDVvZUNQem9vbXVCa3kxdVJNWnh5ZF9UX3daZ2I4ampDUQ?oc=5",
@@ -729829,7 +731622,7 @@
     },
     {
       "at": "2026-12-07T16:11:04.672738+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Lakeside estate brings $75M, 3 weeks after it was listed in Palm Beach - Yahoo",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDF1Z0RYLXdxN05PYy1zLW1pb0lFR1dhdXRHU3FNYXY0SnVhNXlWMEEyZVExVjExS0VwUm1HdHMzUU5mM0FaV2dlVTRYS3lUNjk1Y3FwY2JGSl9VNnIzemRKcTdMMHFGTW9rOEdkTXNxWWpYc3JQVmtqUzh4YWNNNVFXNHNydnNjenhlTnhFM0FfdE5ESVk5QUgzOA?oc=5",
@@ -729838,7 +731631,7 @@
     },
     {
       "at": "2026-12-07T16:11:04.672738+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Silvia Mozer of RE/MAX Elite Holds the RE/MAX Circle of Legends Award in Brevard County - StreetInsider",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWWdiLVZna1BSSTl4S3hWb3lUZHgzT0J3bGFFenpFNmRlOTRaUVEzZUtPTEREQlBtM1huNk5kSTdDTnYzdS1BdTZxcVdXcEtTX0I4NUJQQU5QM0tnV0ppQ0JMbHk5Y0lMRk04N2ZkNUI1RUxPeXhBS2c5UngwQmkwUFBacDIwajNSWHdlaDIweHlfdF9GTTJGM3Vma3l1eVhmWXVBcmVnYjFoVE9MMW5XVHRtUEkwY29mdU1NZVg5VmJic1h4R3pRZVh5V0hrSEZHYUlOSTdUU0c3YnhK?oc=5",
@@ -729874,7 +731667,7 @@
     },
     {
       "at": "2026-12-08T02:06:10.040422+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Aaron Rodgers is preparing for retirement: He's putting three luxury properties up for sale to earn nearly $60 million - MARCA",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNX05yQjgtbTdkUzdxR01FSGg2U1NtYjNuVGRhT2xfdWtKdVFJNlBlZEllQWRORmQxOFR3QWNMbG5ZaWdZcmg4bkp6c2stVjRKMWNIVmZNY3VUMzdkSWlKMnRqTWlNVy1jNmc5WTcwWDN1dlF3Q3RnLTY5SWFTWkZGeENIeURRS3ZIMVp1MkJMYVJQc0NUWmZ4RVBlZ2pCZkYyWVBNZkdpbmZaVzJMUzQzVHpNTUNUaW5jbjJpd25UbElNT29uc0F2ZllSaEdFdkVsbG5VUFZjZkJVOWNBb251OWh1Rkw4dTBOVDJLRzc2UnVTajNoa3hQYlJVRGxscERLd1I3MWtQMlhfT21FQXfSAY4CQVVfeXFMTmRveTZ6THJmWlNTbkNYWWdXdkFkbWN4c0tNSlhVaDV0Vm5GR0hob0NqeWt3aHNIbDlyTzJlTU0wNk53OXM2N2hmZy14dG5jRUJiSEtPaWlZbThHamtYM1FUSUNGYzRXLVBCWXhtU1QwdE5pd0NWallJRklnNTQxWmxrcFdCNGEwc3lvRHBRcERQQVd5NHktU3o2WFZIU01NeElpTVNZZVA3YmxOdW9RSUNROHlFWGFaWTB3Q1BPWmtvUWJzQ3ZtMVVZWTNBdjdETnp3WXJ5aUs1dFZRbkY0TWZIaUVmSkpNRDNLQVZOMUVHOUJKR2ZJYzJCc3cxLVdSdnJCSnlkMzhDd2Q2Y3pB?oc=5",
@@ -729883,7 +731676,7 @@
     },
     {
       "at": "2026-12-08T02:06:10.040422+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Bronte councillor wants new waterfront land open to public by Canada Day - Oakville News",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMW15RXZDM1RvUzRTbGJQa0dneHBScGR5VFY0V25BWGJWYTRCOU1rM1ppNndKX1p3WGxaRTFaMmw5RGJwOXdJeWtiV0FiSDczYi1iekVURGZnVzUzYll4WExKcnNzaHNjUlBxeEowUDd3a2U3bEtMUWxVNkg1SHVrQVR4V2pSYXhUbHRIU3FnelFCZTJXeVh5VDE0NWJVRjVYYlRhWndGa3pGVGJfMjFkN2hKX0RpdUtwbjQtWkRB?oc=5",
@@ -729892,7 +731685,7 @@
     },
     {
       "at": "2026-12-08T15:05:06.541152+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Manhattan\u2019s Luxury Housing Market Notches Biggest Week in Five Years - Mansion Global",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamZmQUhfSVJKREQxOWVrZ0FYQTFfTGEzM1Jxc0lMaFVPdEowNEczZGFwN294VDRTVmJSY1ZmNnhCNFp0d3l2b2tkeDBVLWUtT1lCWnFURldJT3kxWFB3WkREYWF5dUdvS2FaaFBzUkVaY3R1cGVLOHFhenpVVlpzZXExa2VKbkdISmJEMFF4RFZXaDg0YmpwTWNpQjZFOUdnb1RBaEIyclVlVEVxRFpta3E2ZXZ2Z9IBuwFBVV95cUxPSFdLTnREWG1KZXZFODdHSjVCa0tZWXE1UEM2S2JqRXRhU05RQW1tZDR3RmVmbjJzSVVjbWRiX3JHX3hiZ0c1d0lnajRxZEYyUktId1ZKMF9YOEg5OHRtVm5aTnJKOHFKbHhQSDhhdTNoZGljTUE4UWlHWFVfQzV3SmZzS2tQNU5YS1cwZm4wS1I3bURsR1FvNmxiYjFfRVd0bDA4T3NmZHNnSWVrMk5YYUZxMDhkcGFQSjE4?oc=5",
@@ -729919,7 +731712,7 @@
     },
     {
       "at": "2026-12-08T15:05:06.541152+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Halle Berry\u2019s Longtime Home Sells for $10.5 Million - The New York Times",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSV8tQURCaFpxbldZZEV2OS1CQmtrTUFwWjdGR05JNk1zSUNjQlh1aEFzMGdFMWZrYzg1ZUZxY1haTFBmNUlrWWxXeHJ5U0p6b2pUaEd5bVNVNW9wampRSC1VNFlVSlJrVVYwLUUwWV9KN2UxRGNyQ0s3SkdmVVdabTJGV0U5MV8teHViOVNnTmN5TTJ5UkFQTC1xMnk5ZUh3alE?oc=5",
@@ -729928,7 +731721,7 @@
     },
     {
       "at": "2026-12-08T15:05:06.541152+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Coral Gables Mansion Under Construction Hits Market for an Eye-Watering $95 Million - Realtor.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaTgxMFRzZFVGTzZYODRnZVFjRkVfWWVUbjhBMkdLMEV3WlIxVzhXSjhYTWJLRzQxcVp6SnEzZUJXMUxGdnJrMDhMVmp3dnBiZ2haeEFjdjZsYVZiVmJzMmt6OXpXcG9ZR3V4UjJyaTd4WFcyTjRMTEFwbTloMjRMSnVETU9NMkhteFozeEZod0IyOVk?oc=5",
@@ -729937,7 +731730,7 @@
     },
     {
       "at": "2026-12-08T15:05:06.541152+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Owners put Wildwood Crest oceanfront motel up for sale, target residential developers - The Business Journals",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcFp6N1lCTTVOT2s5V0ZZRXZZa0dNNFc5ZmVCQ0hyWXFrMFpZazQzRHNENERqZUk0MHBWQTNFZWxVbHAzcGRSYS1IbXVLNGxZMWxvQVM2TjhQLVAweElzS1B5bjU2Ny11bWhiV09vUGpHWm54Y2lfZFhiSE5LVWhNV2dkZWJaX280dFRsWW5xVW91aGduY2xodjNwX1E0ZThfTTF1REN0NVBfYnFXYnFN?oc=5",
@@ -729955,7 +731748,7 @@
     },
     {
       "at": "2026-12-09T02:54:33.205210+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "This $4.75m luxury home sold at no profit to the vendor - AFR",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXBhLUU5VVMxNFY2NnRWcXIxdUZtR3R1WWdVN1pUQXlmUlJ3UC05QXRBX2VzSi1lLXVtMEtxcDFCaGpjZFQzblRLdkVXaUw5WldxN1h2SEVIX0ItTjB2NDBHSW5XSWhWSEc5V0VlZDdSNGRoc1Y5SVYzZ2dxU2s0b0JnTU14LUVZX29FS1A5bUxqNkl0N3BNR1FVbHd6alktUUN6SkVuamJTSk1sUkdFSQ?oc=5",
@@ -729964,7 +731757,7 @@
     },
     {
       "at": "2026-12-09T02:54:33.205210+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "LeBron James' $36.75 million Beverly Hills estate featuring two massive mansions draws attention as growi - The Times of India",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQZ2xCbGhMOGJqNW44Z3FsNkpZdUJudURVd2hTZ0p4S01FT0o5ODFtbXpxY241ZUJENzhWbGY1bXNKbVpJRnh5V0R0NzRkajZDOWdvcVNlNkJZWDlva2xhSnlNR1Z0WEx2X0FRZTA4VnAyeXo1cXduemtkVXlpU25RcTNfZW5RVzdRRDVTNFJkejJvNW55d3cwRUZ2VU4tX0VpcUk2RmZhNC01TGRGTG1CUmU5SUZRYVRQMnBHbFpiMjlJMVhyWmtwaHFiN0RiZG5Cb2FUMm4ySmk0aGFGdDlSMjlYSjMwQTZaY2d2N1lxWExQUmNMQnhhSF8yQzRzVDVuNVJrbXhTZmJMYXZjV0hZSGphdC0wVnlFa2oxU181b0h2cXlkeS0waWlXQmJ0QU1jQTVmMG96UlVTWmhaZU1HYWF4eFBZYTllZWRCRWlhNkQ3YXZ0NzgwN1VhZ0hLREdmR0ZNSzZqcXBpRWU2Zkg4MlJnRHM4OVoxS2RVNFRR0gGDA0FVX3lxTE1mcVBnMzVGMUprNkdyNzlNcWMxR205dENVU3hBaFpheWNWVXFpWlBVMjBrdmFIVjcyTjFFNEVqSGthb1FFWVYzX2dUcEhEWmpoUkZEcTNhWG55ZVkxOVpYeTk2Sm50RkoxSkd1a1pld29ScmFUejl1U0JTQ2gyVWYycVJFOVRKOHlGX3FPcmNOQzBJV09nVTMtM1JJZ1djVDRaUmh4ZUJGbGgyWTFWLTU4SEhhSGJFMEZFYXBqbElDSGQxT2F2ZkRZYTJ0TVRaNUxBX3Nud0lYRms4cU4xVzRNU21ZX3JJQjV5RF9lRWc2eXpCVkNOMHluSzlCMUdoaXkyYzktWU5fUnozdGRLSFU3b2JicFZMQjVpa2x4eEhydkhSWHhqYUlEVUhuckZYRjBZc3FqUXYwTUtsNnotMklFTHpoNkNxNnJYay1JbHk3M3ZsM2RQRzFPSW9YRlZocEwtLWRxaTNCSlV6bldJVG1waEhLOVVmZjNSY0s4ak1UQ3ZCaw?oc=5",
@@ -729982,7 +731775,7 @@
     },
     {
       "at": "2026-12-09T02:54:33.205210+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "$75M Palm Beach estate on Billionaires Row may face wrecking ball - Bradenton Herald",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LZk1mUE9hcUNYRWVMRGRBLTlNUllvQjh1NDFPSGQ0N1FDRlR5WklCR20xZzdTTTFWbFhvUExISndIQ1I1TVdPYldwNGZSSG1pcmg3XzZHZDBzNld1YmRyMVo4ZldDNEt6WjduTzZzdXV2Q29P?oc=5",
@@ -729991,7 +731784,7 @@
     },
     {
       "at": "2026-12-09T15:04:37.776585+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "New York City\u2019s property tax changes could make owning luxury real estate more expensive for celebrities - Yahoo",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFRONi1ZdUZUekZFX0RmRHZSeDFBT3hSOGJwZ09zN1p1NVJXOXRPX0xNblhjMnpPMmFxeEdlUVQxdGVZM2dGdUo1dkVXbWduTkp6NHozZm1Ndi1CWTl4QkNXQTBjUUY4b1V3eG1qeHVwZmtjNndfbnpHSUhoS1NYU0NpZkJSWlFlZXRSMTVBRkZOOVJ0?oc=5",
@@ -730000,7 +731793,7 @@
     },
     {
       "at": "2026-12-09T15:04:37.776585+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Luxury Sandbanks eco home set to be most valuable waterside property in the UK - The Independent",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbHNoN3JuVV9pV1F3U3ZIRXBKTGF4X2ZPU29ZUFFlLWxZTUFNSTV4dE5uX0tfMUhQTUpaQ3QybkotakJFeHEwSUZoclY2OVRVWm1MV081aDNYRGpqaHplVUNQU1RTR19oTzRZblM0eEtqWUdvWGRFNmM2T3J1YnJVOHFsSjVVYkNvWUsxdTBaT2N0enBuYnFObzlGaWQyYmxsbjk1bnh3?oc=5",
@@ -730018,7 +731811,7 @@
     },
     {
       "at": "2026-12-09T15:04:37.776585+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Strafford County home market improves. Here's highest and lowest price sales of November. - Foster's Daily Democrat",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU0hEMkhmVjgtV3dMVkF0V1FGcUhtZEVvSzIxbFhIQ1cxTENsVnRQX1pKcnptWXQzWk5GODdMczZEZlNELWNaSlBqNzgxWDdZNWxaZFFUMjIxaVBDd3VHMXRqajhUSzB1Qy1XTlpUNTN0dkRsdkV5bXkzeEZnNWN3RVd4WlloMWtOWTBjUUdldk1hT19TcnVWWG1jV2MzVlI0SFc3MUVRdmtYbTZXNU5xNlhxdm55UlRpZUdOc05jVXgxeXM?oc=5",
@@ -730027,7 +731820,7 @@
     },
     {
       "at": "2026-12-09T15:04:37.776585+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Florida top home sale was $6 million waterfront mansion near Jupiter - Treasure Coast News",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVGZKNXlaLVR4WnFaU0ZEc3NHR2diR0Z0azRlcnR3Wkd4R19OcUs4aFR0bmNKN3RVVEpzRmpzb2x2bUtNQWsxT2Vwckx3MnMtVG9wYTk3Q2FKQWpqNmduUHhDSWVVdUpLVG9VRG9GSW83djl5dXhCRGNmOTRyeTFIVzlsbW1YQWw4TjZ3S2c1VVY1c2xlb1VzYWtESnVMOW1vMl9EdUx0c3hqWXRGdldVcTIwQnE0S2tkOW10Qy1aNmQ2LW44OGRsX2o1YTQ4eWVBOG5GVm4wX3hqYWRrMTZFS0ZZYzlHekFrTHNPdHJRYw?oc=5",
@@ -730036,7 +731829,7 @@
     },
     {
       "at": "2026-12-09T15:04:37.776585+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "7th Heaven Properties: Iconic Anguilla Beachfront Resort Covecastles Cleared For Sale - Yahoo Finance",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREYxUXVfdHA2MTlVRkIyd1g1YUtHR2FWMTJLNGJDOGt0NEpfOW1wSkYzSDY3YVEzUzJhb0xld25oRnI5cVdDLUI4aDQwZVFHZ0JBWHFFY1VLZFFaSmFueEhMNHFGUE5LUWEySWlzU2NOLXRvYy15MjJ4Tkc4WDRxUDl1SWlFQWhYYUQyRHc1dmhFTGFvSzlTaVpZZjdqckFi?oc=5",
@@ -730045,7 +731838,7 @@
     },
     {
       "at": "2026-12-09T15:04:37.776585+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "S Scenic Dr, Montague, MI 49437 [Updated 12/3] - Realtor.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeF9fdVhTa1NXU194NDdmQ0liX0RvbVQxR00xRlRUNDRXazZzYTlvNnZ1aHZMaFdQeU1RZTh4aDdncFZFZVJjYmQ3T0xjeVBMbmwyQWhqazNkSWtxcWRiQVM0eWhZcjRXQVpUVmFoU3RUaFJ2OXZUb2o3NUdaSkxUdW5nU2tNOXkxbXNtQWJnc3RkN3piS0Zv?oc=5",
@@ -730081,7 +731874,7 @@
     },
     {
       "at": "2026-12-10T07:06:33.638804+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Exclusive | A California Mansion With a Moat and 1,000-Square-Foot Closet Asks $135 Million - WSJ",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelpNTjJmb0xJdnYzRTMzSVg4ZDc2QkM5VE1RSldQUUhNRnRuOUdkODZucUJEZUlReU9jV3NSMUk3WGJOTFpHRmlVRWhTVEliUDlvRXFXd0FFeVMyM1pvSGpsZHhpWUQ1aXcwelVPRF92Q1Q3Z0tyZUhUSUszWl9OOG12cWpmSWcyd0NiMTFfTkJkNVBoRlNsSWh1YmFsQQ?oc=5",
@@ -730090,7 +731883,7 @@
     },
     {
       "at": "2026-12-10T07:06:33.638804+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Luxury homes lead decline in Australia's housing market - Chosunbiz",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFlIZHlJaHVkc0U1TFpjR25lT3ZkM3ZtLVozUURQYTQ5SG14OFJNRGxpMjlWNFhOOGUwVXhaMHhoWnpiODd4R2x6R3RFdnFZaTV3MUV3Ykl5X0lDd0tSZ1U1QmtuUW44X3B0T0ZGREVYQ3h3ZG1OQUNUNUNuZmpPdEN0RGNiM3l30gGcAUFVX3lxTE5RWnJqd0VpWm1HdDNObUxkQzJBTk9HMFZUWDlEejYwcmZpQTNFM1lsUWc0MTZaejBIamRENVZ2ck5qYkNJamo2RGpGLVluSW5lQXNWTTVPY3pmUllpbzNqMi1tUXJnb3UwWFdJWXoxM2szMlNXTjhXakZKSEpYSkMzb1hQQVYwdEctSnJaMFdDQmpvZDVNNlhzU1hwLQ?oc=5",
@@ -730099,7 +731892,7 @@
     },
     {
       "at": "2026-12-10T07:06:33.638804+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-waterfront",
       "title": "Following price cut, $9M waterfront mansion tops Austin luxury trades - Yahoo Finance",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY21mNUd2TFM2Z3VDS29MSnhxZTJSd2h6amxsdnRKTjd4SE1nNHRfaGdaSHNYbHdSaU5lSnRiOU5qcnpuNUx2NTNHdUxQZnQ1SEFqMnVfMkNNeXgtSjJaM0p2RXppSE9hY1Z5Zmd0dzR5d084WV9OOE9zcjRDY2R4bm91LTdQUQ?oc=5",
@@ -730117,7 +731910,7 @@
     },
     {
       "at": "2026-12-10T15:04:21.177171+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "These Auction Winners Extract Appliances From Luxury Homes Slated for Demolition - The New York Times",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zRDFfUkJxc0R6bDN0MXNvZ003cVBTY2NnSEFWN3oxbllSbk5yMThORklBMk9ZR0xjSE9DVkJFZmNwQkhzY2RTVDBDbDFna3ltNVBxUnJfM3hzUVc2el9WTmp0ZXlJaF9RYVVLUFg0Sk13WlY1Y1kzQkI1VQ?oc=5",
@@ -730126,7 +731919,7 @@
     },
     {
       "at": "2026-12-10T15:04:21.177171+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "From Living in a Van to Forging a $58 Million Empire: How a Texas Homebuilder Conquered Luxury Real Estate - Realtor.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEN0RDRMZzhvMFdzZzN4RGRHS2JwS091RkZOYUdfTGZwLXMzZ1NNOXRaTzdsNGhGUWVzaXRuZHdwaHgzYXdMTDR0ZVpPSDUxWnhFQlM2VzhLUmw0NkxGZGpQWkpWaFFkMjJJR0xIdkJFbVVQYnN6Mm90ak9OV0s5NXJYdnlsR0FoOG9XVkRzeDhwS2t1b2JhZFhYNlA?oc=5",
@@ -730135,7 +731928,7 @@
     },
     {
       "at": "2026-12-10T15:04:21.177171+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Community Development Launches Residential Development Division to Acquire and Develop Luxury Homes for Resale - 24-7 Press Release",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOG9DdnhkZ3RVOHN6WFd6UXdQY1g1VVFrNzV1blBCQUVITHBDa3drT0lHVDg0N1RLWGh4MWRKX3dGRjNzRkJiV09iU2RDaTYwRU9xNUVQdVNMWmFIMl9JQTVTcFV4ZXNrX1hGR1RfR1lraWxrdF9jNTlIbkJGcVA1bEd4RG5zbmw2MzZDaHZCNUNzUDVxczJndzRBcVlYaG5qVHEzWVNWSWMxNnhCRGxvbHhzZGctX29BTHhwLVI0TElQZl9iZ25LUjJlNVQ3US14RTF1b3lLcDBYOU14cC1CbGZXNDV2VWUzSjNONnVrdDZoOFdOXzFF?oc=5",
@@ -730144,7 +731937,7 @@
     },
     {
       "at": "2026-12-10T15:04:21.177171+00:00",
-      "lastSeenAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Afghanistan cricket star Rashid Khan's Rs1.41bn mansion goes viral; video reveals luxury interiors - Gulf News",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFFKb1BmNUtFblk5TG95cmdfWlFJemNyY2p6YTR1Z2szdWJwWVhuZEZqcEFjR1pldDZVWEdXclZzMG55RGVUT1VNUU5qXy1qdzRWUmFvZE1WekotTnFRVXp0MExXb2ctS2tRQ0d4eFNlR2RLWmtPUy1WekpCZ0tZVGxGeHNXSUN1TmdNazNyRzA4TC1fSnljVGNuM01zRDdWRFdIZ090ZEkxQXNMVHVsQUtNOFVUYjBKaEZTOUxxM0txU015WVlpR3RGR3FUMmgwamo2M1RtTDlyd9IB7AFBVV95cUxObm52ZkRJWEFJS1RFV0IyNDhiV0JfQ2ZURGpoYnhNcWp4TDU2aWc1VTB3cTB3X1ZkeXg3UVRyU3B4M0djMFpROUFhem5QMXRDeHJNUzhidDRoU2phX2FEQ1ZpdUNaelRRSG1Sa1hCMWNVMDRIaGdrTkhIUG5kMWluLXA0VDhRV0ZqUmpnSzlZZ2N3czJPV0U2TF8yMDZ3ZHJYZS1ITmV0V0VFdi1HVTBzXzB5TjRFUlFTLUJpbzRQNjlIRmlOT3VpTHo4ZWlJVm8tcWFGSkxYdEtKQmQtOElmV1hibXNoZ3dvSHRheA?oc=5",
@@ -730153,10 +731946,37 @@
     },
     {
       "at": "2026-12-10T15:08:08.358719+00:00",
-      "lastSeenAt": "2026-12-10T15:08:08.358719+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
       "sourceId": "google-luxury",
       "title": "Year-ender 2026: Real estate holds steady as gold and equities swing; offices, warehousing and luxury homes drive growth | Real Estate News - Hindustan Times",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSnFDYXlkNlZsTEsxLVRHREZVZzRJZzFKQk9jU3VLVGJRRTNoWUFIa1NHdEhEX2pPZGJ4azNOb2pOejk3QXRBV2NrMm9ST24xdnpNRFNFWmZtSFdMdV9RRlZwQ1l2WkZWV1F2ZlB6cEJ0TEVERTgyZmhNQ3JHSkFCZjlSU3JBNmJUZ2s4OTlEY1dUaWhLWm4yeXRHWmVveXZSLW1WRVBHTnZibGRnTkFDaDE3Ylh2eEpZNlpsVXk0WVhteXVtMy1tOUFkLVlyNG9tbmZCOGNRcFpiQVVJR1FacDJzeWowOXJUZlZCMEhXR0lZU05aSU5WN0pWMGpNeXYzakhZVnFrRmRTUUsx0gGSAkFVX3lxTFBHNTRDcXVLd2pnOWpUMDdNV3BIU1pLeldvUElpamVVRmhLb1Q5SlBibi1oaU1jSjBMSnVhV2pfZmtkQTVkd1AwNUR2Zkp4aTdscmFXZjF4Qmk1Y01wSk0wNU1sc2JuNFFSZWFJeHBSejNYdmdOUmQyX0VKeGNVcVNkMEJJcjktN1V2ZkU0dFJQcTkwS0ZvT1JXTi1LWWVQeTVNanBXbWlFUGRadEtHSnJ5R2dPbDdXaFZudk9XVXhvRndITS1JSXE1OERKMG9VVm9kX0xtV0NTT2RyWHJycEZrZk9HMmxjOERmOEl6dlhZbGhuRDFENDNkcHFCa2Jud1ZQTE1ETy1iWkhNN1hTdmNDRFE?oc=5",
+      "sourceDate": "2026-12-10",
+      "status": "original-publisher-link-required; not auto-published from Google redirect"
+    },
+    {
+      "at": "2026-12-11T00:37:03.859735+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
+      "sourceId": "google-luxury",
+      "title": "Luxury Real Estate Is Shifting From Premium Apartments To Lifestyle-led Communities, Says BPTP\u2019s Amaan Chawla - BW Marketing World",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVUJVMkFSNWJEOWU4NjVUUXBGT1I2bDIyZEhVSHB2dkl2SGNUOXV5WW96ckJDM0xpRzBNbnNKbjFHMjFtWmZMaTlOYkRHWWdLMVZ0N3E3VWV2b0hLRmo0WXF1VkpTY29uYkZENkFKQjNTRnFXbk5yZ3JqVHNzcGlxZWloaDY1b2NWb1J5d3F1M2dSZkdxZnFIblhVWVhtdmVvQldBY291elNDMmtqOVZRLThUZ3VLUGpreEFYdFp0VHhCWlJySXJYQ1FOaDVTX2p2cUtsN1VlQXduVUZOX1JfekhORnFPSjctYS11QQ?oc=5",
+      "sourceDate": "2026-12-10",
+      "status": "original-publisher-link-required; not auto-published from Google redirect"
+    },
+    {
+      "at": "2026-12-11T00:37:03.859735+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
+      "sourceId": "google-luxury",
+      "title": "Mumbai's ultra-luxury buyers favour larger homes, mid-sized communities; 70% prefer Worli\u2013Prabhadevi | Real Estate News - Hindustan Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMXZTdm5KYzlLRmpZVGRPRWtHMG1xTGxTRURvaXY0RnlaSGM1c1FLTU1XZFpLSWRoMXFqd3VGb3pUMFVMaGdTNmNyQk50cU83ZkVzNDNxNHhTalVCX21BNHJsXzVhU3RPaWRNZmp2WlBEbVpwZ255Qlk0TUtBYjZkeWI5eE1XMmlHZ0ZKc1hpMjB1dlAzVlotU2VmUGtqVTAzR0RtSDZmbFlkeTZINTBZaDBicTdkc256WGxIYm9vcWdEWjNhcVF3SmxtZ1lBWlI1dGVxSlp4azJWR0RXcTIyUHZLN1hCSC1Gakw5NWlCM3bSAfYBQVVfeXFMUFFwamlqS3ExUC0zaFdnck83a3NOdHZpeEFWdGRkTWs1ZjRPdlNmZVhQMWxsVDhGNGRicERwSjVhalRWd1dPaEJNaTZ2MjVkMENLc3FZMThDN0liWHdia0FqMFBOS3kwbkNfbXRIanVGWXlxTlU3MC05a0swaFBQTjgtN1E5U0hWZExNVnhFX3FsMjBOTFNlTWY3R1dhTmxMQktWNy02YXNLdE0wd1l0aW9TSXZ6aHQ4dWNZanhoT1ZfTUJ0ODhoR3NfUXozMm5MNlNSZ3ptWk1vdXVBVDlyajhDcTMyVGhmOGNLNzZkMFlFMXBtdlpR?oc=5",
+      "sourceDate": "2026-12-09",
+      "status": "original-publisher-link-required; not auto-published from Google redirect"
+    },
+    {
+      "at": "2026-12-11T00:37:03.859735+00:00",
+      "lastSeenAt": "2026-12-11T00:37:03.859735+00:00",
+      "sourceId": "google-waterfront",
+      "title": "Boca Bayou Condos For Sale Offer Gated Waterfront Living in East Boca Raton - Florida Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ1lGR3AyWndCMFhyS2x1TFpCeUdGbE5CZVlwQ1MyT1BDUWFETVBzbi1SWl9PNTlUYW8wWW1mejBpTkVoVDdReU02UkFrTUR0eERvbGFJQXVZNmxjbFdGSm9VdGJ3dXZsQXQtcXJKeVBtYW11aUJ2dXlCUG1ENjZ2RkJ3Slo3WkUwdV85QW4tWlZabXRHdFltNmJtdGJ5Qm56Mll5NWVZclh5NG1GQnJETlNqM3lQSlYtelVaeXh2RU92T3kxVHNwWWhxR0E?oc=5",
       "sourceDate": "2026-12-10",
       "status": "original-publisher-link-required; not auto-published from Google redirect"
     }
@@ -731092,7 +732912,7 @@
       "attempts": 1,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "not-individual-property",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://www.countrylife.co.uk/property/home-counties/a-timeless-georgian-home-for-sale-in-the-south-downs-graced-by-the-spirit-of-ecstasy": {
@@ -733973,7 +735793,7 @@
       "attempts": 5,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://www.elledecor.com/celebrity-style/luxury-real-estate/a74400546/gilded-age-estates-for-sale|property:hillandale-hunt-and-hunt-stamford": {
@@ -734413,7 +736233,7 @@
       "attempts": 5,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://robbreport.com/shelter/homes-for-sale/waterfront-mansion-palm-beach-estate-section-for-sale-1238858516": {
@@ -734753,7 +736573,7 @@
       "attempts": 5,
       "lastError": "HTTP Error 403: Forbidden",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://robbreport.com/shelter/homes-for-sale/perigon-miami-beach-upper-penthouse-1238871710": {
@@ -734777,7 +736597,7 @@
       "attempts": 5,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://robbreport.com/shelter/homes-for-sale/ski-retreat-colorado-vail-mirada-1238871631": {
@@ -734828,7 +736648,7 @@
       "attempts": 5,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://www.countrylife.co.uk/property/a-cambridgeshire-address-with-star-quality-for-sale": {
@@ -734875,7 +736695,7 @@
       "attempts": 5,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://www.realtor.com/news/trends/murphy-brown-candice-bergen-manhattan-apartment-sold|property:1040-fifth-avenue-sixteenth-floor": {
@@ -735058,7 +736878,7 @@
       "attempts": 5,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://robbreport.com/shelter/homes-for-sale/carmel-estate-listening-room-1238878423": {
@@ -735082,7 +736902,7 @@
       "attempts": 5,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://www.realtor.com/news/unique-homes/cartier-family-upper-east-side-new-york-mansion-for-sale": {
@@ -735368,7 +737188,7 @@
       "discoveredAt": "2026-12-04T15:08:09.041788+00:00",
       "status": "quarantined-retry-exhausted",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null,
       "checks": 5,
       "lastAttemptAt": "2026-12-06T13:55:01.963911+00:00",
@@ -735581,7 +737401,7 @@
       "attempts": 5,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null
     },
     "https://www.countrylife.co.uk/property/wales/two-decades-ago-this-house-was-a-burnt-out-shell-its-now-pristine-and-up-for-sale-after-the-most-remarkable-country-house-rescue-ever-undertaken-in-wales": {
@@ -735762,7 +737582,7 @@
       "discoveredAt": "2026-12-06T15:09:44.548724+00:00",
       "status": "quarantined-retry-exhausted",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null,
       "checks": 5,
       "lastAttemptAt": "2026-12-08T17:08:11.101470+00:00",
@@ -735943,14 +737763,14 @@
         "priority": 3
       },
       "discoveredAt": "2026-12-07T16:11:04.672738+00:00",
-      "status": "queued-next-cycle",
-      "checks": 4,
-      "lastAttemptAt": "2026-12-09T17:19:06.969666+00:00",
-      "attempts": 4,
+      "status": "retry",
+      "checks": 5,
+      "lastAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+      "attempts": 5,
       "lastError": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
-      "lastDisposition": "deferred-attempt-budget",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
-      "nextAttemptAt": "2026-12-10T15:15:41.130222+00:00"
+      "lastDisposition": "attempt-failed",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": null
     },
     "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909": {
       "item": {
@@ -735967,14 +737787,14 @@
         "priority": 2
       },
       "discoveredAt": "2026-12-08T02:06:10.040422+00:00",
-      "status": "retry",
+      "status": "queued-next-cycle",
       "checks": 4,
       "lastAttemptAt": "2026-12-10T15:15:41.130222+00:00",
       "attempts": 4,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "lastDisposition": "attempt-failed",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
-      "nextAttemptAt": "2026-12-10T21:15:41.130222+00:00"
+      "lastDisposition": "deferred-attempt-budget",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00"
     },
     "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061": {
       "item": {
@@ -735991,14 +737811,14 @@
         "priority": 2
       },
       "discoveredAt": "2026-12-08T02:06:10.040422+00:00",
-      "status": "retry",
+      "status": "queued-next-cycle",
       "checks": 4,
       "lastAttemptAt": "2026-12-10T15:15:41.130222+00:00",
       "attempts": 4,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "lastDisposition": "attempt-failed",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
-      "nextAttemptAt": "2026-12-10T21:15:41.130222+00:00"
+      "lastDisposition": "deferred-attempt-budget",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00"
     },
     "https://robbreport.com/shelter/homes-for-sale/fendi-chateau-miami-condo-1238891038": {
       "item": {
@@ -736071,7 +737891,7 @@
       "discoveredAt": "2026-12-08T15:05:06.541152+00:00",
       "status": "quarantined-retry-exhausted",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null,
       "checks": 5,
       "lastAttemptAt": "2026-12-10T15:11:59.127645+00:00",
@@ -736314,7 +738134,7 @@
       "attempts": 5,
       "lastError": "HTTP Error 403: Forbidden",
       "lastDisposition": "quarantined-retry-exhausted",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
       "nextAttemptAt": null,
       "reviewedMediaRevision": "9ad02e4750879d76c1e8699852499e208f4994bb7cea4bf661e782632ed24f63"
     },
@@ -736518,7 +738338,7 @@
         "summaryHash": "eec8ce7a92cf2fc019704b1d289101f612c6d73be334bf71de29a83d908e6a45",
         "collection": "mansions",
         "priority": 0,
-        "sourcePageSha256": "dc9442e3ba9ae1f084cfb626aacef95dd88d7229fc3e7199d03e005b64ee338b",
+        "sourcePageSha256": "67ba8c4f6c62dc47af173594718dbf23d37822adba476b46b138c992f015d7c8",
         "intake": "reviewed-original-property-source"
       },
       "discoveredAt": "2026-12-10T07:06:33.638804+00:00",
@@ -736528,8 +738348,8 @@
       "attempts": 1,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "deferred-attempt-budget",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
-      "nextAttemptAt": "2026-12-10T15:15:41.130222+00:00"
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00"
     },
     "https://robbreport.com/shelter/homes-for-sale/381-warren-street-brookline-ma-lists-1238881871": {
       "item": {
@@ -736552,8 +738372,8 @@
       "attempts": 1,
       "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "lastDisposition": "deferred-attempt-budget",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
-      "nextAttemptAt": "2026-12-10T15:15:41.130222+00:00"
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00"
     },
     "https://robbreport.com/shelter/homes-for-sale/upper-west-side-condo-1238898153": {
       "item": {
@@ -736570,10 +738390,10 @@
         "priority": 2
       },
       "discoveredAt": "2026-12-10T07:06:33.638804+00:00",
-      "status": "retry-cooldown",
-      "lastDisposition": "retry-cooldown",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
-      "nextAttemptAt": "2026-12-10T21:11:59.127645+00:00",
+      "status": "queued-next-cycle",
+      "lastDisposition": "deferred-attempt-budget",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
       "checks": 1,
       "lastAttemptAt": "2026-12-10T15:11:59.127645+00:00",
       "attempts": 1,
@@ -736594,10 +738414,10 @@
         "priority": 2
       },
       "discoveredAt": "2026-12-10T15:04:21.177171+00:00",
-      "status": "retry-cooldown",
-      "lastDisposition": "retry-cooldown",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
-      "nextAttemptAt": "2026-12-10T21:11:59.127645+00:00",
+      "status": "queued-next-cycle",
+      "lastDisposition": "deferred-attempt-budget",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
       "checks": 1,
       "lastAttemptAt": "2026-12-10T15:11:59.127645+00:00",
       "attempts": 1,
@@ -736618,10 +738438,10 @@
         "priority": 3
       },
       "discoveredAt": "2026-12-10T15:04:21.177171+00:00",
-      "status": "retry",
-      "lastDisposition": "attempt-failed",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
-      "nextAttemptAt": "2026-12-10T21:15:41.130222+00:00",
+      "status": "queued-next-cycle",
+      "lastDisposition": "deferred-attempt-budget",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T00:37:03.859735+00:00",
       "checks": 1,
       "lastAttemptAt": "2026-12-10T15:15:41.130222+00:00",
       "attempts": 1,
@@ -736721,18 +738541,18 @@
         "propertyId": "1019-edgecliff-drive-sanctuary-cove",
         "collection": "waterfront",
         "priority": 0,
-        "sourcePageSha256": "2492d311ba99908cfe7dec8ad37e271cc063d87a5fe35c3c3bccca9b643cfc16",
+        "sourcePageSha256": "96b22b34370f57f4632d62ae0c377d9943637916e081834e43bd4979497841b7",
         "intake": "reviewed-original-property-source"
       },
       "discoveredAt": "2026-12-10T15:08:08.358719+00:00",
-      "status": "retry-cooldown",
-      "checks": 1,
-      "lastAttemptAt": "2026-12-10T15:08:08.358719+00:00",
-      "attempts": 1,
+      "status": "retry",
+      "checks": 2,
+      "lastAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+      "attempts": 2,
       "lastError": "HTTP Error 429: Too Many Requests",
-      "lastDisposition": "retry-cooldown",
-      "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
-      "nextAttemptAt": "2026-12-10T21:08:08.358719+00:00"
+      "lastDisposition": "attempt-failed",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T06:37:03.859735+00:00"
     },
     "https://fwnbc.marketminute.com/article/gnwcq-2026-12-9-post-completes-protection-of-historic-sargent-ranch-with-final-480-acre-purchase-safeguarding-core-of-juristac-tribal-cultural-landscape|property:sargent-ranch-juristac-gilroy": {
       "item": {
@@ -736841,6 +738661,54 @@
       "lastDisposition": "stored-awaiting-verification",
       "lastCheckedAt": "2026-12-10T15:15:41.130222+00:00",
       "nextAttemptAt": null
+    },
+    "https://robbreport.com/shelter/celebrity-homes/edward-robson-house-aspen-colorado-1238901826": {
+      "item": {
+        "title": "Neverland Ranch\u2019s Architect Designed This $65 Million Home in Aspen",
+        "url": "https://robbreport.com/shelter/celebrity-homes/edward-robson-house-aspen-colorado-1238901826",
+        "sourceId": "robb-property",
+        "publisher": "Robb Report",
+        "feedUrl": "https://robbreport.com/shelter/feed/",
+        "feedPublishedAt": "2026-12-10T21:00:00+00:00",
+        "sourceDate": "2026-12-10",
+        "summary": "Offered for the first time in over four decades, the Rocky Mountain escape pairs rushing water frontage with sweeping ski-slope views.",
+        "summaryHash": "1f7e82e6fc008c60694a2f141506aa76fcd65c9429a7c516acbe712e8e0d57c4",
+        "collection": "ranches",
+        "priority": 2
+      },
+      "discoveredAt": "2026-12-11T00:37:03.859735+00:00",
+      "status": "retry",
+      "checks": 1,
+      "lastAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+      "attempts": 1,
+      "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "lastDisposition": "attempt-failed",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T06:37:03.859735+00:00"
+    },
+    "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224": {
+      "item": {
+        "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
+        "url": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
+        "sourceId": "robb-property",
+        "publisher": "Robb Report",
+        "feedUrl": "https://robbreport.com/shelter/feed/",
+        "feedPublishedAt": "2026-12-10T19:00:00+00:00",
+        "sourceDate": "2026-12-10",
+        "summary": "The two-story pad affords panoramic views of Coachella Valley and the Santa Rosa Mountains.",
+        "summaryHash": "03c2634c324d211f5b34f9c4795e29a3290146c2bae1f51625d8e98e791e8a3a",
+        "collection": "mansions",
+        "priority": 2
+      },
+      "discoveredAt": "2026-12-11T00:37:03.859735+00:00",
+      "status": "retry",
+      "checks": 1,
+      "lastAttemptAt": "2026-12-11T00:37:03.859735+00:00",
+      "attempts": 1,
+      "lastError": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "lastDisposition": "attempt-failed",
+      "lastCheckedAt": "2026-12-11T00:37:03.859735+00:00",
+      "nextAttemptAt": "2026-12-11T06:37:03.859735+00:00"
     }
   },
   "archiveMediaRepairQueue": {
@@ -736860,11 +738728,11 @@
     }
   },
   "collectionLastAttemptAt": {
-    "mansions": "2026-12-10T15:15:41.130222+00:00",
+    "mansions": "2026-12-11T00:37:03.859735+00:00",
     "acreage": "2026-12-09T15:04:37.776585+00:00",
-    "waterfront": "2026-12-10T15:11:59.127645+00:00",
+    "waterfront": "2026-12-11T00:37:03.859735+00:00",
     "penthouses": "2026-12-10T15:08:08.358719+00:00",
-    "ranches": "2026-12-10T15:08:08.358719+00:00",
+    "ranches": "2026-12-11T00:37:03.859735+00:00",
     "beach-properties": "2026-12-05T15:12:04.591992+00:00"
   },
   "historyArchives": [
