@@ -119,9 +119,10 @@ jobs:
         run: |
           if [ -f operations/latest-run.json ]; then
             python3 scripts/verify_property_publication.py --failure
+            python3 scripts/refresh_manual_publication_proof.py --cloud
             git config user.name SHTFTV
             git config user.email 264305872+SHTFTV@users.noreply.github.com
-            git add operations/runtime-access.json operations/publisher-state.json operations/latest-run.json public/publishing-status.json public/publication-results.json public/images/source-properties
+            git add operations/runtime-access.json operations/publisher-state.json operations/latest-run.json public/publishing-status.json public/publication-results.json public/images/source-properties public/daily-publication-proof.json
             if ! git diff --cached --quiet; then
               git commit -m 'Record failed Love Our Listings publication check'
               git push origin HEAD:main
