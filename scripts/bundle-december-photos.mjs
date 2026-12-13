@@ -37,6 +37,8 @@ const results=await Promise.allSettled(assets.map(async entry=>{
   const dest='public'+entry.imageUrl;
   const cached=cache+'/'+fingerprint(entry.originalImageUrl);
   const bytes=fs.existsSync(dest)?fs.readFileSync(dest):fs.existsSync(cached)?fs.readFileSync(cached):await download(entry.originalImageUrl);
+  fs.mkdirSync('public/journal-press',{recursive:true});
+  fs.writeFileSync('public/journal-press/'+entry.slug+'.txt',bytes.toString('base64'));
   const [width,height]=dimensions(bytes);
   const digest=fingerprint(bytes);
   const rendering=entry.selection==='developer-architectural-rendering' && entry.digest && entry.digest===digest;
