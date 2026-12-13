@@ -356,3 +356,12 @@
   letter-spacing: .05em; pointer-events: none;
 }
 .lol-magazine-photo-brand img { width: 14px; height: 19px; object-fit: contain; }
+
+/* Preserve the full frame of native listing photographs and architectural drawings. */
+.lol-section-magazine .is-lead:is([data-media-kind="listing-photograph"],[data-media-kind="developer-architectural-rendering"]) .lol-photo-set > img:first-child {
+  aspect-ratio: auto;
+  height: auto;
+}
+.lol-section-magazine .lol-section-magazine__rail [data-media-kind="listing-photograph"] .lol-photo-set > img:first-child {
+  object-fit: cover;
+}

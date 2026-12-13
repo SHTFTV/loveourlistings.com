@@ -1,3 +1,4 @@
+await import('./bundle-december-photos.mjs');
 await import('./apply-property-media.mjs');
 await import('./build-editorial-index.mjs');
 import { build } from 'vite';
