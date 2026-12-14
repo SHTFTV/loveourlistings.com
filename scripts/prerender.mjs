@@ -29,9 +29,19 @@ for(const p of propertyCollections){
  const extra={'@context':'https://schema.org','@graph':[{'@type':'CollectionPage','@id':canonical+'#page',url:canonical,name:p.title+' & Luxury Property Guides | Love Our Listings',description:p.copy,isPartOf:{'@id':origin+'/#website'},mainEntity:{'@type':'ItemList',numberOfItems:related.length,itemListElement:related.map((a,i)=>({'@type':'ListItem',position:i+1,url:origin+a.canonicalPath,name:a.title}))}},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Love Our Listings',item:origin+'/'},{'@type':'ListItem',position:2,name:p.title,item:canonical}]}]};
  const file=path.join(dist,route.slice(1),'index.html');fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,document(template,{title:p.title+' & Luxury Property Guides | Love Our Listings',description:p.copy,canonical,markup:renderRoute(route),extra}));
 }
-// Preserve every original static journal body/date/image decision; add brand and breadcrumb metadata only.
+// The archive includes older, already-published articles and a standalone index.
+const credit = 'Powered by <a href="https://www.industryarmymarketing.com/" rel="nofollow">Industry Army Marketing</a>';
+function addJournalCredit(html) {
+ return html.replace(/<footer class="lol-mag-footer">[\s\S]*?<\/footer>/gi, footer => {
+  if (footer.includes('industryarmymarketing.com/')) return footer;
+  return footer.replace(/<\/p>\s*<\/footer>$/i, '<br>' + credit + '</p></footer>');
+ });
+}
+const journalIndex = path.join(dist, 'journal', 'index.html');
+if (fs.existsSync(journalIndex)) fs.writeFileSync(journalIndex, addJournalCredit(fs.readFileSync(journalIndex, 'utf8')));
+// Preserve the original journal body, publication date and image credits.
 for(const a of articles){
- const file=path.join(dist,'journal',a.slug,'index.html');let html=fs.readFileSync(file,'utf8');
+ const file=path.join(dist,'journal',a.slug,'index.html');let html=addJournalCredit(fs.readFileSync(file,'utf8'));
  html=html.replaceAll('https://loveourlistings.com','https://www.loveourlistings.com');
  // Repair literal escaped punctuation in visible legacy HTML without altering datePublished.
  html=html.replace(/\\u([0-9a-f]{4})/gi,(m,h)=>{const n=parseInt(h,16);return n>=0x80?String.fromCharCode(n):m});
