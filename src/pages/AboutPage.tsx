@@ -32,6 +32,9 @@ const AboutPage = () => (
             Headquartered in the Lower Mainland with editorial desks aligned to Toronto, Beverly Hills, Monaco,
             and London — wherever the listings live, we cover them.
           </p>
+          <h2 id="publisher" className="scroll-mt-28 font-display text-3xl font-bold text-foreground">Publisher and editorial policy</h2>
+          <p>Industry Army Marketing publishes Love Our Listings. Agents and brokers can pay for territory placements and sponsored listing features. We label these placements so readers can distinguish them from stories our editors select.</p>
+          <p>Payment does not secure independent coverage or an endorsement of an agent or property. To correct a listing detail, credit or disclosure, email <a className="underline" href="mailto:love@loveourlistings.com">love@loveourlistings.com</a> with the page link and supporting information.</p>
         </div>
       </motion.div>
     </section>

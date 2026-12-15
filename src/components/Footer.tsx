@@ -9,6 +9,7 @@ const CORE = [
   { label: "SEO Realtor Page", href: "/seo-realtor" },
   { label: "Celebrity Estates", href: "/celebrity-estates" },
   { label: "Heart-Shaped Sign", href: "/pricing#heart-sign" },
+  { label: "Publisher and editorial policy", href: "/about#publisher" },
   { label: "About Love Our Listings", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];
