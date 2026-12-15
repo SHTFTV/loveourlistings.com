@@ -1,11 +1,11 @@
 {
-  "startedAt": "2026-12-14T15:20:01.186640+00:00",
+  "startedAt": "2026-12-15T21:01:20.550329+00:00",
   "sopVersion": 13,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 13,
     "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "daadf61fc5d337927ef3c55067dbc33c1042e5a1",
+    "sourceCommit": "281ee31ca7ca06e07f2584f53eec15774c919778",
     "trigger": "operator-assisted-recovery"
   },
   "runUrl": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/latest-run.json",
@@ -14,14 +14,15 @@
       "id": "sothebys-property",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T15:20:01.186640+00:00",
+      "fetchedAt": "2026-12-15T21:01:20.550329+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
+        "candidate-admitted": 1,
         "not-individual-property": 4,
         "already-published": 2,
-        "outside-lookback": 4
+        "outside-lookback": 3
       },
       "errors": [],
       "finalUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/"
@@ -30,14 +31,13 @@
       "id": "robb-property",
       "url": "https://robbreport.com/shelter/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T15:20:01.186640+00:00",
+      "fetchedAt": "2026-12-15T21:01:20.550329+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
         "candidate-admitted": 7,
-        "not-individual-property": 2,
-        "already-published": 1
+        "not-individual-property": 3
       },
       "errors": [],
       "finalUrl": "https://robbreport.com/shelter/feed/"
@@ -46,21 +46,21 @@
       "id": "mansion-global",
       "url": "https://www.mansionglobal.com/rss/luxury-real-estate-news",
       "status": "error",
-      "fetchedAt": "2026-12-14T15:20:01.186640+00:00",
+      "fetchedAt": "2026-12-15T21:01:20.550329+00:00",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "christies-property",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "status": "error",
-      "fetchedAt": "2026-12-14T15:20:01.186640+00:00",
+      "fetchedAt": "2026-12-15T21:01:20.550329+00:00",
       "error": "DTD/entity declarations rejected"
     },
     {
       "id": "google-luxury",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-12-14T15:20:01.186640+00:00",
+      "fetchedAt": "2026-12-15T21:01:20.550329+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": true,
@@ -74,28 +74,33 @@
       "id": "google-waterfront",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-12-14T15:20:01.186640+00:00",
-      "items": 30,
-      "parseRejected": 0,
+      "fetchedAt": "2026-12-15T21:01:20.550329+00:00",
+      "items": 29,
+      "parseRejected": 1,
       "discoveryOnly": true,
       "dispositions": {
-        "discovery-original-link-required": 30
+        "discovery-original-link-required": 29
       },
-      "errors": [],
+      "errors": [
+        {
+          "title": "Waterfront @ Faber - 99.co",
+          "reason": "Missing substantive source summary"
+        }
+      ],
       "finalUrl": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     {
       "id": "countrylife-property",
       "url": "https://www.countrylife.co.uk/feeds/tag/property",
       "status": "ok",
-      "fetchedAt": "2026-12-14T15:20:01.186640+00:00",
+      "fetchedAt": "2026-12-15T21:01:20.550329+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
-        "candidate-admitted": 3,
+        "candidate-admitted": 4,
         "not-individual-property": 7,
-        "already-published": 4,
+        "already-published": 3,
         "outside-lookback": 16
       },
       "errors": [],
@@ -104,19 +109,37 @@
   ],
   "articles": [
     {
-      "slug": "we-love-waterfront-2026-12-14-b920fb6380",
-      "title": "We Love This Listing: A twelve-foot opening towards the D\u2019Entrecasteaux Channel",
-      "collection": "waterfront",
-      "url": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-14-b920fb6380/",
-      "publishedAt": "2026-12-14T08:20:01-07:00",
-      "sourceUrl": "https://www.realestate.com.au/property-house-tas-gordon-153167172",
-      "propertyId": "5204-channel-highway-gordon"
+      "slug": "we-love-acreage-2026-12-15-360a6c4f88",
+      "title": "We Love This Listing: The lawn comes right up to the house on Hopkins Falls Road",
+      "collection": "acreage",
+      "url": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-15-360a6c4f88/",
+      "publishedAt": "2026-12-15T14:01:20-07:00",
+      "sourceUrl": "https://www.realestate.com.au/property-acreage%2Bsemi-rural-vic-cudgee-153175008",
+      "propertyId": "436-hopkins-falls-road-cudgee"
+    },
+    {
+      "slug": "we-love-beach-properties-2026-12-15-5e6e7f2ffe",
+      "title": "We Love This Listing: Louvres and sliding doors open a Black Point house to the shore",
+      "collection": "beach-properties",
+      "url": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-15-5e6e7f2ffe/",
+      "publishedAt": "2026-12-15T14:01:20-07:00",
+      "sourceUrl": "https://www.realestate.com.au/property-house-sa-black%2Bpoint-153143932",
+      "propertyId": "115-black-point-drive-black-point"
+    },
+    {
+      "slug": "we-love-acreage-2026-12-15-792a5bc74e",
+      "title": "We Love This Listing: A spring supplies the old homestead on Little Snowy Creek Road",
+      "collection": "acreage",
+      "url": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-15-792a5bc74e/",
+      "publishedAt": "2026-12-15T14:01:20-07:00",
+      "sourceUrl": "https://www.realestate.com.au/property-acreage%2Bsemi-rural-vic-eskdale-153173384",
+      "propertyId": "265-little-snowy-creek-road-eskdale"
     }
   ],
-  "duplicates": 98,
-  "quarantined": 3,
-  "discovered": 0,
-  "productionVerified": true,
+  "duplicates": 83,
+  "quarantined": 2,
+  "discovered": 11,
+  "productionVerified": false,
   "automaticTriggerProof": {
     "verified": false,
     "reason": "Explicit owner-requested manual recovery; this run does not verify unattended GitHub Actions execution."
@@ -842,11 +865,18 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/waterfront-mansion-palm-beach-estate-section-for-sale-1238858516",
+      "propertyId": null,
+      "collection": "waterfront",
+      "title": "We Love This Listing: Two rows of windows mark the approach to 200 Via Palma",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://thespaces.com/jules-gregory-s-wave-house-is-for-sale-in-new-jersey/",
       "propertyId": null,
       "collection": "mansions",
       "title": "We Love This Listing: Three curves frame the garden windows at Wave House",
-      "reason": "Recovery transport rejects unreviewed origin: thespaces.com"
+      "reason": "Reviewed property source outside current lookback"
     },
     {
       "sourceUrl": "https://www.ekaestates.com/single-post/october-2026-market-report-two-montecito-estates-top-50-million-as-a-summerland-polo-ranch-sells-f",
@@ -860,6 +890,13 @@
       "propertyId": "7110-gobernador-canyon-road-carpinteria",
       "collection": "acreage",
       "title": "We Love This Listing: An open-air fireside in the Carpinteria foothills",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/kristen-wiig-house-pasadena-san-rafael-hills-1238867745",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "We Love This Listing: Redwood and white brick frame the hearth at Kristen Wiig\u2019s former Pasadena home",
       "reason": "Reviewed property source outside current lookback"
     },
     {
@@ -888,7 +925,7 @@
       "propertyId": "1040-fifth-avenue-sixteenth-floor",
       "collection": "mansions",
       "title": "We Love This Listing: Glass parapets keep Central Park in view at 1040 Fifth Avenue",
-      "reason": "Recovery transport rejects unreviewed origin: www.realtor.com"
+      "reason": "Reviewed property source outside current lookback"
     },
     {
       "sourceUrl": "https://www.realtor.com/news/unique-homes/new-york-homes-overlooking-macys-thanksgiving-day-parade-route/",
@@ -1007,7 +1044,7 @@
       "propertyId": "275-la-casa-grande-rancho-dos-pueblos",
       "collection": "ranches",
       "title": "We Love This Listing: A break in the hedge frames the Ranch House at Dos Pueblos",
-      "reason": "Recovery transport rejects unreviewed origin: montecitoproperties.com"
+      "reason": "Reviewed property source outside current lookback"
     },
     {
       "sourceUrl": "https://montecitoproperties.com/hows-the-market-50/",
@@ -1056,7 +1093,7 @@
       "propertyId": "776-boylston-street-boston-penthouse-2b",
       "collection": "penthouses",
       "title": "We Love This Listing: Two balconies overlook Back Bay from Penthouse 2B",
-      "reason": "Recovery transport rejects unreviewed origin: www.steinmetzrealestate.com"
+      "reason": "Reviewed property source outside current lookback"
     },
     {
       "sourceUrl": "https://nypost.com/2026/12/03/real-estate/the-dakota-in-nyc-sees-a-record-number-of-listings/",
@@ -1318,31 +1355,11 @@
       "reason": "Recovery transport rejects unreviewed origin: nation.cymru"
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/alan-jay-wildstein-penthouse-south-florida-1238911223",
+      "title": "This $17 Million Penthouse at Miami\u2019s Porsche Design Tower Comes With a 4-Car Sky Garage",
       "propertyId": null,
       "collection": "penthouses",
-      "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "quarantined-retry-exhausted",
-      "nextAttemptAt": null
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
@@ -1363,19 +1380,37 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
       "propertyId": null,
-      "collection": "mansions",
-      "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
+      "collection": "penthouses",
+      "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
       "propertyId": null,
-      "collection": "penthouses",
-      "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+      "collection": "mansions",
+      "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "retryStatus": "quarantined-retry-exhausted",
+      "nextAttemptAt": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
@@ -1390,15 +1425,6 @@
       "nextAttemptAt": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/thierry-henry-penthouse-new-york-manhattan-1238904386",
-      "propertyId": null,
-      "collection": "penthouses",
-      "title": "Soccer Star Thierry Henry\u2019s Triplex Penthouse in N.Y.C. Fetched $23.5 Million",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00"
-    },
-    {
       "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
       "propertyId": null,
       "collection": "mansions",
@@ -1406,13 +1432,6 @@
       "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
-      "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
-      "propertyId": null,
-      "collection": "mansions",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
     },
     {
       "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
@@ -1431,51 +1450,10 @@
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "retryStatus": "quarantined-retry-exhausted",
       "nextAttemptAt": null
-    },
-    {
-      "sourceUrl": "https://www.countrylife.co.uk/property/northern-england/an-immaculate-home-amid-an-idyllic-english-landscape",
-      "title": "A classic country house dream for sale: An immaculate home in an idyllic English landscape",
-      "propertyId": null,
-      "collection": "mansions",
-      "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image."
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/abbe-lane-house-bel-air-1238899429",
-      "title": "Midcentury Siren Abbe Lane\u2019s Longtime Bel Air Home Lists for $26 Million",
-      "propertyId": null,
-      "collection": "mansions",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling"
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/moors-end-house-nantucket-massachusetts-1238904294",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "Nantucket\u2019s Oldest Brick Home Can Be Yours for $34 Million",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00"
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/warren-buffett-property-portfolio-1238898083",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "Inside Warren Buffett\u2019s Surprisingly Modest Real Estate Portfolio",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00"
-    },
-    {
-      "sourceUrl": "https://www.countrylife.co.uk/property/a-palatial-victorian-home-with-one-of-the-greatest-roof-terraces-weve-seen-in-years",
-      "propertyId": null,
-      "collection": "mansions",
-      "title": "An exquisite family home with a grandstand view of one of the greatest engineering marvels of the Victorian era",
-      "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
-      "retryStatus": "retry-cooldown",
-      "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00"
     }
   ],
-  "reviewedCandidateIntake": 32,
-  "newCandidatesDiscovered": 1,
+  "reviewedCandidateIntake": 34,
+  "newCandidatesDiscovered": 11,
   "candidateChecks": [
     {
       "sourceUrl": "https://robbreport.com/shelter/art-collectibles/renaissance-church-facade-spain-reward-1238834153",
@@ -1490,22 +1468,22 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/alan-jay-wildstein-penthouse-south-florida-1238911223",
       "sourceId": "robb-property",
-      "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
-      "collection": "mansions",
-      "outcome": "quarantined-retry-exhausted",
-      "failedAttempts": 5,
-      "checks": 5,
-      "nextAttemptAt": null,
+      "title": "This $17 Million Penthouse at Miami\u2019s Porsche Design Tower Comes With a 4-Car Sky Garage",
+      "collection": "penthouses",
+      "outcome": "attempt-failed",
+      "failedAttempts": 1,
+      "checks": 1,
+      "nextAttemptAt": "2026-12-16T03:01:20.550329+00:00",
       "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://www.realestate.com.au/property-house-tas-gordon-153167172",
+      "sourceUrl": "https://www.realestate.com.au/property-acreage%2Bsemi-rural-vic-cudgee-153175008",
       "sourceId": "reviewed-realestate-au",
-      "title": "A twelve-foot opening towards the D\u2019Entrecasteaux Channel",
-      "collection": "waterfront",
+      "title": "The lawn comes right up to the house on Hopkins Falls Road",
+      "collection": "acreage",
       "outcome": "stored-awaiting-verification",
       "failedAttempts": 0,
       "checks": 1,
@@ -1514,27 +1492,27 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
-      "sourceId": "robb-property",
-      "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
-      "collection": "penthouses",
-      "outcome": "quarantined-retry-exhausted",
-      "failedAttempts": 5,
-      "checks": 5,
+      "sourceUrl": "https://www.realestate.com.au/property-house-sa-black%2Bpoint-153143932",
+      "sourceId": "reviewed-realestate-au",
+      "title": "Louvres and sliding doors open a Black Point house to the shore",
+      "collection": "beach-properties",
+      "outcome": "stored-awaiting-verification",
+      "failedAttempts": 0,
+      "checks": 1,
       "nextAttemptAt": null,
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "reason": "New feature awaits actual deployment and live verification",
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
-      "sourceId": "robb-property",
-      "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+      "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-the-lucy-drexel-dahlgren-house-in-manhattan",
+      "sourceId": "sothebys-property",
+      "title": "Inside the Lucy Drexel Dahlgren House in Manhattan",
       "collection": "mansions",
-      "outcome": "quarantined-retry-exhausted",
-      "failedAttempts": 5,
-      "checks": 5,
-      "nextAttemptAt": null,
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 0,
+      "checks": 0,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
       "duplicateOfArticleSlug": null
     },
     {
@@ -1562,9 +1540,117 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+      "sourceUrl": "https://www.realestate.com.au/property-acreage%2Bsemi-rural-vic-eskdale-153173384",
+      "sourceId": "reviewed-realestate-au",
+      "title": "A spring supplies the old homestead on Little Snowy Creek Road",
+      "collection": "acreage",
+      "outcome": "stored-awaiting-verification",
+      "failedAttempts": 0,
+      "checks": 1,
+      "nextAttemptAt": null,
+      "reason": "New feature awaits actual deployment and live verification",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/pierre-cartier-manhattan-townhouse-1238903188",
       "sourceId": "robb-property",
-      "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
+      "title": "A Manhattan Townhouse Once Owned by Pierre Cartier Lists for $65 Million",
+      "collection": "mansions",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 0,
+      "checks": 0,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+      "sourceId": "robb-property",
+      "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+      "collection": "penthouses",
+      "outcome": "quarantined-retry-exhausted",
+      "failedAttempts": 5,
+      "checks": 5,
+      "nextAttemptAt": null,
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://www.realestate.com.au/property-acreage%2Bsemi-rural-vic-nicholson-153167088",
+      "sourceId": "reviewed-realestate-au",
+      "title": "Two road entrances and three paddocks at a Nicholson homestead",
+      "collection": "acreage",
+      "outcome": "deferred-attempt-budget",
+      "failedAttempts": 0,
+      "checks": 0,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/home-design/dan-fink-upper-east-side-home-tour-1238901710",
+      "sourceId": "robb-property",
+      "title": "How Interior Designer Dan Fink Added History and Grandeur to a New Upper East Side Home",
+      "collection": "mansions",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 0,
+      "checks": 0,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/thierry-henry-penthouse-new-york-manhattan-1238904386",
+      "sourceId": "robb-property",
+      "title": "Soccer Star Thierry Henry\u2019s Triplex Penthouse in N.Y.C. Fetched $23.5 Million",
+      "collection": "penthouses",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 2,
+      "checks": 2,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/home-design/two-fold-minnesota-home-design-1238911741",
+      "sourceId": "robb-property",
+      "title": "Inside a Playful Minnesota Home With a Secret Soundproof Room for Whiskey and Tunes",
+      "collection": "mansions",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 0,
+      "checks": 0,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/5124-wissioming-road-bethesda-md-1238904367",
+      "sourceId": "robb-property",
+      "title": "A Modern Maryland Home Hidden in the Woods Above the Potomac River Lists for $12.5 Million",
+      "collection": "mansions",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 0,
+      "checks": 0,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://www.countrylife.co.uk/property/a-family-home-that-with-moat-and-drawbridge-that-was-designed-by-a-pupil-of-christopher-wren",
+      "sourceId": "countrylife-property",
+      "title": "This family home with moat and drawbridge was designed by a pupil of Sir Christopher Wren",
+      "collection": "mansions",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 0,
+      "checks": 0,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+      "sourceId": "robb-property",
+      "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
       "collection": "mansions",
       "outcome": "quarantined-retry-exhausted",
       "failedAttempts": 5,
@@ -1574,10 +1660,22 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
       "sourceId": "robb-property",
-      "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
-      "collection": "penthouses",
+      "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+      "collection": "mansions",
+      "outcome": "quarantined-retry-exhausted",
+      "failedAttempts": 5,
+      "checks": 5,
+      "nextAttemptAt": null,
+      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+      "sourceId": "robb-property",
+      "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
+      "collection": "mansions",
       "outcome": "quarantined-retry-exhausted",
       "failedAttempts": 5,
       "checks": 5,
@@ -1598,18 +1696,6 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/thierry-henry-penthouse-new-york-manhattan-1238904386",
-      "sourceId": "robb-property",
-      "title": "Soccer Star Thierry Henry\u2019s Triplex Penthouse in N.Y.C. Fetched $23.5 Million",
-      "collection": "penthouses",
-      "outcome": "retry-cooldown",
-      "failedAttempts": 2,
-      "checks": 2,
-      "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "duplicateOfArticleSlug": null
-    },
-    {
       "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
       "sourceId": "countrylife-property",
       "title": "A classic Georgian mansion for sale, with orchard, billiard room and an outstanding cantilevered staircase",
@@ -1619,18 +1705,6 @@
       "checks": 5,
       "nextAttemptAt": null,
       "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
-      "duplicateOfArticleSlug": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
-      "sourceId": "robb-property",
-      "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
-      "collection": "mansions",
-      "outcome": "attempt-failed",
-      "failedAttempts": 3,
-      "checks": 3,
-      "nextAttemptAt": "2026-12-14T21:20:01.186640+00:00",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
       "duplicateOfArticleSlug": null
     },
     {
@@ -1658,39 +1732,15 @@
       "duplicateOfArticleSlug": null
     },
     {
-      "sourceUrl": "https://www.countrylife.co.uk/property/northern-england/an-immaculate-home-amid-an-idyllic-english-landscape",
-      "sourceId": "countrylife-property",
-      "title": "A classic country house dream for sale: An immaculate home in an idyllic English landscape",
-      "collection": "mansions",
-      "outcome": "attempt-failed",
-      "failedAttempts": 3,
-      "checks": 3,
-      "nextAttemptAt": "2026-12-14T21:20:01.186640+00:00",
-      "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
-      "duplicateOfArticleSlug": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/abbe-lane-house-bel-air-1238899429",
-      "sourceId": "robb-property",
-      "title": "Midcentury Siren Abbe Lane\u2019s Longtime Bel Air Home Lists for $26 Million",
-      "collection": "mansions",
-      "outcome": "attempt-failed",
-      "failedAttempts": 4,
-      "checks": 4,
-      "nextAttemptAt": "2026-12-14T21:20:01.186640+00:00",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-      "duplicateOfArticleSlug": null
-    },
-    {
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/381-warren-street-brookline-ma-lists-1238881871",
       "sourceId": "robb-property",
       "title": "A Boston-Area Estate With Two Pools and a Tennis Court Lists for $23 Million",
       "collection": "mansions",
-      "outcome": "deferred-attempt-budget",
+      "outcome": "deferred-article-limit",
       "failedAttempts": 3,
       "checks": 3,
-      "nextAttemptAt": "2026-12-14T15:20:01.186640+00:00",
-      "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
       "duplicateOfArticleSlug": null
     },
     {
@@ -1698,11 +1748,11 @@
       "sourceId": "robb-property",
       "title": "An Architect\u2019s Playful Pink London Home Lists for $3.2 Million",
       "collection": "mansions",
-      "outcome": "deferred-attempt-budget",
+      "outcome": "deferred-article-limit",
       "failedAttempts": 1,
       "checks": 1,
-      "nextAttemptAt": "2026-12-14T15:20:01.186640+00:00",
-      "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
       "duplicateOfArticleSlug": null
     },
     {
@@ -1710,11 +1760,11 @@
       "sourceId": "robb-property",
       "title": "Mark Wahlberg Linked to the Record-Breaking $59.5 Million Sale of a James Bond\u2013Inspired Florida Estate",
       "collection": "mansions",
-      "outcome": "deferred-attempt-budget",
+      "outcome": "deferred-article-limit",
       "failedAttempts": 1,
       "checks": 1,
-      "nextAttemptAt": "2026-12-14T15:20:01.186640+00:00",
-      "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
       "duplicateOfArticleSlug": null
     },
     {
@@ -1722,11 +1772,11 @@
       "sourceId": "robb-property",
       "title": "Nantucket\u2019s Oldest Brick Home Can Be Yours for $34 Million",
       "collection": "mansions",
-      "outcome": "retry-cooldown",
+      "outcome": "deferred-article-limit",
       "failedAttempts": 1,
       "checks": 1,
-      "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
       "duplicateOfArticleSlug": null
     },
     {
@@ -1734,11 +1784,11 @@
       "sourceId": "robb-property",
       "title": "Inside Warren Buffett\u2019s Surprisingly Modest Real Estate Portfolio",
       "collection": "mansions",
-      "outcome": "retry-cooldown",
+      "outcome": "deferred-article-limit",
       "failedAttempts": 2,
       "checks": 2,
-      "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00",
-      "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
       "duplicateOfArticleSlug": null
     },
     {
@@ -1746,24 +1796,60 @@
       "sourceId": "countrylife-property",
       "title": "An exquisite family home with a grandstand view of one of the greatest engineering marvels of the Victorian era",
       "collection": "mansions",
-      "outcome": "retry-cooldown",
+      "outcome": "deferred-article-limit",
       "failedAttempts": 1,
       "checks": 1,
-      "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00",
-      "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
+      "sourceId": "robb-property",
+      "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
+      "collection": "mansions",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 3,
+      "checks": 3,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/abbe-lane-house-bel-air-1238899429",
+      "sourceId": "robb-property",
+      "title": "Midcentury Siren Abbe Lane\u2019s Longtime Bel Air Home Lists for $26 Million",
+      "collection": "mansions",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 4,
+      "checks": 4,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://www.countrylife.co.uk/property/northern-england/an-immaculate-home-amid-an-idyllic-english-landscape",
+      "sourceId": "countrylife-property",
+      "title": "A classic country house dream for sale: An immaculate home in an idyllic English landscape",
+      "collection": "mansions",
+      "outcome": "deferred-article-limit",
+      "failedAttempts": 3,
+      "checks": 3,
+      "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+      "reason": "Per-run article limit; independent queued item remains eligible",
       "duplicateOfArticleSlug": null
     }
   ],
   "collections": [
     {
       "name": "waterfront",
-      "eligible": 2,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 1,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "mansions",
-      "eligible": 16,
+      "eligible": 22,
       "newFeatures": 0,
       "status": "blocked-eligible-property"
     },
@@ -1781,26 +1867,26 @@
     },
     {
       "name": "acreage",
-      "eligible": 0,
-      "newFeatures": 0,
-      "status": "blocked-eligible-property"
+      "eligible": 3,
+      "newFeatures": 2,
+      "status": "built-for-publication"
     },
     {
       "name": "beach-properties",
-      "eligible": 0,
-      "newFeatures": 0,
-      "status": "blocked-eligible-property"
+      "eligible": 1,
+      "newFeatures": 1,
+      "status": "built-for-publication"
     }
   ],
-  "status": "published-and-verified-with-blockers",
-  "finishedAt": "2026-12-14T15:20:59.779638+00:00",
+  "status": "built-for-publication",
+  "finishedAt": "2026-12-15T21:01:55.438767+00:00",
   "queueProgress": {
-    "checkedAt": "2026-12-14T15:20:59.779638+00:00",
+    "checkedAt": "2026-12-15T21:01:55.438767+00:00",
     "runtimeState": "operator-assisted-recovery-finished",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 110,
+    "feedItemsParsed": 109,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -1817,9 +1903,10 @@
         "itemsParsed": 10,
         "parseRejected": 0,
         "dispositions": {
+          "candidate-admitted": 1,
           "not-individual-property": 4,
           "already-published": 2,
-          "outside-lookback": 4
+          "outside-lookback": 3
         }
       },
       {
@@ -1828,8 +1915,7 @@
         "parseRejected": 0,
         "dispositions": {
           "candidate-admitted": 7,
-          "not-individual-property": 2,
-          "already-published": 1
+          "not-individual-property": 3
         }
       },
       {
@@ -1854,10 +1940,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 30,
-        "parseRejected": 0,
+        "itemsParsed": 29,
+        "parseRejected": 1,
         "dispositions": {
-          "discovery-original-link-required": 30
+          "discovery-original-link-required": 29
         }
       },
       {
@@ -1865,28 +1951,28 @@
         "itemsParsed": 30,
         "parseRejected": 0,
         "dispositions": {
-          "candidate-admitted": 3,
+          "candidate-admitted": 4,
           "not-individual-property": 7,
-          "already-published": 4,
+          "already-published": 3,
           "outside-lookback": 16
         }
       }
     ],
-    "newCandidatesDiscovered": 1,
-    "candidatesConsidered": 23,
-    "inScopeQueueCandidates": 22,
+    "newCandidatesDiscovered": 11,
+    "candidatesConsidered": 32,
+    "inScopeQueueCandidates": 31,
     "attemptedThisRun": 4,
-    "skippedThisRun": 19,
+    "skippedThisRun": 28,
     "outcomes": {
       "not-individual-property": 1,
-      "quarantined-retry-exhausted": 11,
-      "stored-awaiting-verification": 1,
-      "retry-cooldown": 4,
-      "attempt-failed": 3,
-      "deferred-attempt-budget": 3
+      "attempt-failed": 1,
+      "stored-awaiting-verification": 3,
+      "deferred-article-limit": 16,
+      "quarantined-retry-exhausted": 10,
+      "deferred-attempt-budget": 1
     },
-    "newFeaturesStored": 1,
-    "verifiedPublicationsThisRun": 1,
+    "newFeaturesStored": 3,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -1902,22 +1988,22 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/alan-jay-wildstein-penthouse-south-florida-1238911223",
         "sourceId": "robb-property",
-        "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
-        "collection": "mansions",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
+        "title": "This $17 Million Penthouse at Miami\u2019s Porsche Design Tower Comes With a 4-Car Sky Garage",
+        "collection": "penthouses",
+        "outcome": "attempt-failed",
+        "failedAttempts": 1,
+        "checks": 1,
+        "nextAttemptAt": "2026-12-16T03:01:20.550329+00:00",
         "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.realestate.com.au/property-house-tas-gordon-153167172",
+        "sourceUrl": "https://www.realestate.com.au/property-acreage%2Bsemi-rural-vic-cudgee-153175008",
         "sourceId": "reviewed-realestate-au",
-        "title": "A twelve-foot opening towards the D\u2019Entrecasteaux Channel",
-        "collection": "waterfront",
+        "title": "The lawn comes right up to the house on Hopkins Falls Road",
+        "collection": "acreage",
         "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
         "checks": 1,
@@ -1926,27 +2012,27 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/new-construction/oystra-penthouse-uae-majesty-65-yacht-1238871522",
-        "sourceId": "robb-property",
-        "title": "This Luxe Penthouse on the Gulf Comes With a Matching 65-Foot Yacht",
-        "collection": "penthouses",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
+        "sourceUrl": "https://www.realestate.com.au/property-house-sa-black%2Bpoint-153143932",
+        "sourceId": "reviewed-realestate-au",
+        "title": "Louvres and sliding doors open a Black Point house to the shore",
+        "collection": "beach-properties",
+        "outcome": "stored-awaiting-verification",
+        "failedAttempts": 0,
+        "checks": 1,
         "nextAttemptAt": null,
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
-        "sourceId": "robb-property",
-        "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+        "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-the-lucy-drexel-dahlgren-house-in-manhattan",
+        "sourceId": "sothebys-property",
+        "title": "Inside the Lucy Drexel Dahlgren House in Manhattan",
         "collection": "mansions",
-        "outcome": "quarantined-retry-exhausted",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1974,9 +2060,117 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+        "sourceUrl": "https://www.realestate.com.au/property-acreage%2Bsemi-rural-vic-eskdale-153173384",
+        "sourceId": "reviewed-realestate-au",
+        "title": "A spring supplies the old homestead on Little Snowy Creek Road",
+        "collection": "acreage",
+        "outcome": "stored-awaiting-verification",
+        "failedAttempts": 0,
+        "checks": 1,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/pierre-cartier-manhattan-townhouse-1238903188",
         "sourceId": "robb-property",
-        "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
+        "title": "A Manhattan Townhouse Once Owned by Pierre Cartier Lists for $65 Million",
+        "collection": "mansions",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+        "sourceId": "robb-property",
+        "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
+        "collection": "penthouses",
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.realestate.com.au/property-acreage%2Bsemi-rural-vic-nicholson-153167088",
+        "sourceId": "reviewed-realestate-au",
+        "title": "Two road entrances and three paddocks at a Nicholson homestead",
+        "collection": "acreage",
+        "outcome": "deferred-attempt-budget",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/home-design/dan-fink-upper-east-side-home-tour-1238901710",
+        "sourceId": "robb-property",
+        "title": "How Interior Designer Dan Fink Added History and Grandeur to a New Upper East Side Home",
+        "collection": "mansions",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/thierry-henry-penthouse-new-york-manhattan-1238904386",
+        "sourceId": "robb-property",
+        "title": "Soccer Star Thierry Henry\u2019s Triplex Penthouse in N.Y.C. Fetched $23.5 Million",
+        "collection": "penthouses",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 2,
+        "checks": 2,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/home-design/two-fold-minnesota-home-design-1238911741",
+        "sourceId": "robb-property",
+        "title": "Inside a Playful Minnesota Home With a Secret Soundproof Room for Whiskey and Tunes",
+        "collection": "mansions",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/5124-wissioming-road-bethesda-md-1238904367",
+        "sourceId": "robb-property",
+        "title": "A Modern Maryland Home Hidden in the Woods Above the Potomac River Lists for $12.5 Million",
+        "collection": "mansions",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.countrylife.co.uk/property/a-family-home-that-with-moat-and-drawbridge-that-was-designed-by-a-pupil-of-christopher-wren",
+        "sourceId": "countrylife-property",
+        "title": "This family home with moat and drawbridge was designed by a pupil of Sir Christopher Wren",
+        "collection": "mansions",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/liberace-cloisters-palm-springs-estate-1238874503",
+        "sourceId": "robb-property",
+        "title": "Liberace\u2019s Former Palm Springs Home Hits the Market for $6.9 Million",
         "collection": "mansions",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
@@ -1986,10 +2180,22 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/penthouse-e-rosewood-residences-beverly-hills-1238874002",
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
         "sourceId": "robb-property",
-        "title": "A Beverly Hills Penthouse With a Private Rooftop Pool Lists for $35 Million",
-        "collection": "penthouses",
+        "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+        "collection": "mansions",
+        "outcome": "quarantined-retry-exhausted",
+        "failedAttempts": 5,
+        "checks": 5,
+        "nextAttemptAt": null,
+        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/renovated-upper-west-side-townhouse-asking-14-9-million-1238878314",
+        "sourceId": "robb-property",
+        "title": "This $14.9 Million Upper West Side Townhouse Has Six Floors, Three Terraces, and a Private Garden",
+        "collection": "mansions",
         "outcome": "quarantined-retry-exhausted",
         "failedAttempts": 5,
         "checks": 5,
@@ -2010,18 +2216,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/thierry-henry-penthouse-new-york-manhattan-1238904386",
-        "sourceId": "robb-property",
-        "title": "Soccer Star Thierry Henry\u2019s Triplex Penthouse in N.Y.C. Fetched $23.5 Million",
-        "collection": "penthouses",
-        "outcome": "retry-cooldown",
-        "failedAttempts": 2,
-        "checks": 2,
-        "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
         "sourceId": "countrylife-property",
         "title": "A classic Georgian mansion for sale, with orchard, billiard room and an outstanding cantilevered staircase",
@@ -2031,18 +2225,6 @@
         "checks": 5,
         "nextAttemptAt": null,
         "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
-        "sourceId": "robb-property",
-        "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
-        "collection": "mansions",
-        "outcome": "attempt-failed",
-        "failedAttempts": 3,
-        "checks": 3,
-        "nextAttemptAt": "2026-12-14T21:20:01.186640+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
         "duplicateOfArticleSlug": null
       },
       {
@@ -2070,39 +2252,15 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.countrylife.co.uk/property/northern-england/an-immaculate-home-amid-an-idyllic-english-landscape",
-        "sourceId": "countrylife-property",
-        "title": "A classic country house dream for sale: An immaculate home in an idyllic English landscape",
-        "collection": "mansions",
-        "outcome": "attempt-failed",
-        "failedAttempts": 3,
-        "checks": 3,
-        "nextAttemptAt": "2026-12-14T21:20:01.186640+00:00",
-        "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/abbe-lane-house-bel-air-1238899429",
-        "sourceId": "robb-property",
-        "title": "Midcentury Siren Abbe Lane\u2019s Longtime Bel Air Home Lists for $26 Million",
-        "collection": "mansions",
-        "outcome": "attempt-failed",
-        "failedAttempts": 4,
-        "checks": 4,
-        "nextAttemptAt": "2026-12-14T21:20:01.186640+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/381-warren-street-brookline-ma-lists-1238881871",
         "sourceId": "robb-property",
         "title": "A Boston-Area Estate With Two Pools and a Tennis Court Lists for $23 Million",
         "collection": "mansions",
-        "outcome": "deferred-attempt-budget",
+        "outcome": "deferred-article-limit",
         "failedAttempts": 3,
         "checks": 3,
-        "nextAttemptAt": "2026-12-14T15:20:01.186640+00:00",
-        "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
       {
@@ -2110,11 +2268,11 @@
         "sourceId": "robb-property",
         "title": "An Architect\u2019s Playful Pink London Home Lists for $3.2 Million",
         "collection": "mansions",
-        "outcome": "deferred-attempt-budget",
+        "outcome": "deferred-article-limit",
         "failedAttempts": 1,
         "checks": 1,
-        "nextAttemptAt": "2026-12-14T15:20:01.186640+00:00",
-        "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
       {
@@ -2122,11 +2280,11 @@
         "sourceId": "robb-property",
         "title": "Mark Wahlberg Linked to the Record-Breaking $59.5 Million Sale of a James Bond\u2013Inspired Florida Estate",
         "collection": "mansions",
-        "outcome": "deferred-attempt-budget",
+        "outcome": "deferred-article-limit",
         "failedAttempts": 1,
         "checks": 1,
-        "nextAttemptAt": "2026-12-14T15:20:01.186640+00:00",
-        "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
       {
@@ -2134,11 +2292,11 @@
         "sourceId": "robb-property",
         "title": "Nantucket\u2019s Oldest Brick Home Can Be Yours for $34 Million",
         "collection": "mansions",
-        "outcome": "retry-cooldown",
+        "outcome": "deferred-article-limit",
         "failedAttempts": 1,
         "checks": 1,
-        "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
       {
@@ -2146,11 +2304,11 @@
         "sourceId": "robb-property",
         "title": "Inside Warren Buffett\u2019s Surprisingly Modest Real Estate Portfolio",
         "collection": "mansions",
-        "outcome": "retry-cooldown",
+        "outcome": "deferred-article-limit",
         "failedAttempts": 2,
         "checks": 2,
-        "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00",
-        "reason": "No usable exact-source featured photo: Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling; Native source image must support1600x900 without upscaling",
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       },
       {
@@ -2158,18 +2316,55 @@
         "sourceId": "countrylife-property",
         "title": "An exquisite family home with a grandstand view of one of the greatest engineering marvels of the Victorian era",
         "collection": "mansions",
-        "outcome": "retry-cooldown",
+        "outcome": "deferred-article-limit",
         "failedAttempts": 1,
         "checks": 1,
-        "nextAttemptAt": "2026-12-14T21:07:28.456681+00:00",
-        "reason": "Source photograph held by verified official terms: country-life-future-source-photography; Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
+        "sourceId": "robb-property",
+        "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
+        "collection": "mansions",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 3,
+        "checks": 3,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/abbe-lane-house-bel-air-1238899429",
+        "sourceId": "robb-property",
+        "title": "Midcentury Siren Abbe Lane\u2019s Longtime Bel Air Home Lists for $26 Million",
+        "collection": "mansions",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 4,
+        "checks": 4,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.countrylife.co.uk/property/northern-england/an-immaculate-home-amid-an-idyllic-english-landscape",
+        "sourceId": "countrylife-property",
+        "title": "A classic country house dream for sale: An immaculate home in an idyllic English landscape",
+        "collection": "mansions",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 3,
+        "checks": 3,
+        "nextAttemptAt": "2026-12-15T21:01:20.550329+00:00",
+        "reason": "Per-run article limit; independent queued item remains eligible",
         "duplicateOfArticleSlug": null
       }
     ]
   },
   "executionMode": "operator-assisted-recovery",
   "newlyStoredThisRecovery": [
-    "we-love-waterfront-2026-12-14-b920fb6380"
-  ],
-  "verifiedAt": "2026-12-14T15:23:21.235152+00:00"
+    "we-love-acreage-2026-12-15-360a6c4f88",
+    "we-love-beach-properties-2026-12-15-5e6e7f2ffe",
+    "we-love-acreage-2026-12-15-792a5bc74e"
+  ]
 }
