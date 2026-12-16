@@ -90,6 +90,16 @@ def paired_urls(page, source, hero):
                 return list(dict.fromkeys(u for u in images if u != hero and
                     u.startswith(folder+"/"+property_prefix+"_") and not GENERIC.search(u)
                     and not re.search(r"stage|render|floor.?plan",u,re.I)))
+    if urlsplit(source).hostname == "www.charlesmccarthy.com" and urlsplit(source).path.startswith("/property/"):
+        gallery = re.findall(r'data-flickity-lazyload="(https://www\.brightlogic-estateagents\.co\.uk/CMMC/upload/[0-9]+-[0-9]+\.jpg)"',page)
+        if hero in gallery:
+            listing_prefix = hero.rsplit("-",1)[0]+"-"
+            return list(dict.fromkeys(u for u in gallery if u != hero and u.startswith(listing_prefix)))
+    if urlsplit(source).hostname == "www.hawaiilife.com" and urlsplit(source).path.startswith("/blog/"):
+        feature = re.search(r'<figure class="ar-hero [^"]*">.*?<img src="([^"]+)".*?</figure>\s*<div class="ar-body"><article class="ar-prose post-prose">(.*?)</article>', page, re.S)
+        if feature and urljoin(source,feature[1]) == hero:
+            frames = re.findall(r'<figure class="wp-block-image [^"]*">\s*<img src="(/optimized/v1/blog/wp/[^"]+)"',feature[2])
+            return list(dict.fromkeys(urljoin(source,u) for u in frames if not GENERIC.search(u)))
     return []
 
 def listing_gallery(media,root,fetch=get,reviewed=None):
