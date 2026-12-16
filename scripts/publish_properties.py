@@ -315,7 +315,12 @@ def main(root=ROOT,fetch=get,now=None):
   latest=max(a['publishedAt'] for a in state['articles']);body=re.sub(r'Latest article: <time datetime="[^"]+">[^<]+</time>', 'Latest article: <time datetime="'+latest+'">'+latest[:10]+'</time>',body,count=1)
  index.write_text(body)
  feed_items=[];manifest=[]
- for a in reversed(state['articles']):
+ # Retain independently edited journal entries when the automated feed is rebuilt.
+ curated_file=root/'operations/curated-journal.json'
+ curated=json.loads(curated_file.read_text()) if curated_file.exists() else []
+ known_slugs={a['slug'] for a in state['articles']}
+ editions=list(reversed(state['articles']))+[a for a in curated if a['slug'] not in known_slugs and (public/'journal'/a['slug']/'index.html').is_file()]
+ for a in sorted(editions,key=lambda row:datetime.fromisoformat(row['publishedAt']).timestamp(),reverse=True):
   url=cfg['origin']+'/journal/'+a['slug']+'/';feed_items.append('<item><title>'+E(a['title'])+'</title><link>'+url+'</link><guid>'+url+'</guid><pubDate>'+format_datetime(datetime.fromisoformat(a['publishedAt']))+'</pubDate><description>'+E(a['deck'])+'</description></item>');manifest.append({k:a[k] for k in ['slug','collection','title','deck','publishedAt','image','imageAlt','imageCredit']})
  (public/'journal/feed.xml').write_text('<?xml version="1.0"?><rss version="2.0"><channel><title>Love Our Listings · We Love This Listing</title><link>'+cfg['origin']+'/journal/</link><description>Independent attributed property features</description>'+''.join(feed_items)+'</channel></rss>');(public/'journal/published.json').write_text(json.dumps(manifest,indent=2)+'\n')
  sm=public/'sitemap.xml'
