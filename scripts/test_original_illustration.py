@@ -16,7 +16,7 @@ class Illustration(unittest.TestCase):
   h=render(a,'https://www.loveourlistings.com');self.assertIn('noindex,nofollow',h);self.assertIn('Unpublished editorial preview',h);self.assertNotIn('datePublished',h);self.assertIn(LABEL,h);self.assertIn('/editorial-preview/preview/',h)
 
 class PreviewIsolation(unittest.TestCase):
- def test_actual_publisher_previews_without_appending_or_resolving_hold(self):
+ def test_publisher_holds_illustration_without_creating_a_preview(self):
   from test_property_publisher import TestPublisher,DIRECT,NOW,rss
   from unittest.mock import patch
   from publish_properties import main
@@ -24,21 +24,19 @@ class PreviewIsolation(unittest.TestCase):
    root=Path(t);TestPublisher().fixture(root,[DIRECT])
    media={'status':'verified-original-illustration','sourceUrl':'https://robbreport.com/home','imageUrl':'/images/editorial-illustrations/art.jpg','imageSha256':'a'*64,'width':1600,'height':900,'sourceImageAlt':'Concept only','credit':LABEL,'label':LABEL,'isIllustration':True,'releaseReady':False,'visualQa':{'image':True,'desktop':False,'phone':False}}
    source=rss('Malibu Home With a Private Observatory','https://robbreport.com/home','An ocean-view residence with a private observatory and a substantial source description.')
-   with patch('publish_properties.resolve_media',side_effect=ValueError('native image too small')),patch('publish_properties.illustration_record',return_value={'revision':1}),patch('publish_properties.resolve_illustration',return_value=media):
+   with patch('publish_properties.resolve_media',return_value=media):
     result=main(root,lambda _:source,NOW);self.assertEqual(result['status'],'no-eligible-content')
    state=json.loads((root/'operations/publisher-state.json').read_text());self.assertEqual(state['articles'],[])
-   report=json.loads((root/'operations/latest-run.json').read_text());self.assertEqual(report['articles'],[]);self.assertFalse(report['productionVerified']);self.assertIsNone(report['previews'][0]['url']);self.assertIn('contentSha256',report['previews'][0])
-   draft=state['candidateQueue']['https://robbreport.com/home']['illustrationDraft'];self.assertTrue(draft['preview']);self.assertTrue(list((root/'work/editorial-previews').glob('*/receipt.json')))
+   report=json.loads((root/'operations/latest-run.json').read_text());self.assertEqual(report['articles'],[]);self.assertFalse(report['productionVerified']);self.assertFalse(report.get('previews'))
+   self.assertIn('Real listing photography required',state['candidateQueue']['https://robbreport.com/home']['lastError'])
 
 class ArchiveIllustrationGate(unittest.TestCase):
- def test_archive_recreation_requires_real_layout_approval_and_never_fetches_restricted_photo(self):
+ def test_archive_illustrations_are_held_even_after_layout_approval(self):
   from reviewed_properties import reviewed_media
   from property_media import MediaUnavailable
   from unittest.mock import patch,Mock
   item={'url':'https://example.com/story','summaryHash':'facts'};fetch=Mock(side_effect=AssertionError('Restricted source photo must remain unused'))
   for ready in [False,True]:
    with patch('original_illustration.resolve',return_value={'releaseReady':ready,'imageUrl':'/images/editorial-illustrations/a.jpg','width':1600,'height':900}):
-    if ready:self.assertEqual(reviewed_media(item,Path('.'),{'originalIllustration':True},fetch)['originalWidth'],1600)
-    else:
-     with self.assertRaises(MediaUnavailable):reviewed_media(item,Path('.'),{'originalIllustration':True},fetch)
+    with self.assertRaises(MediaUnavailable):reviewed_media(item,Path('.'),{'originalIllustration':True},fetch)
   fetch.assert_not_called()

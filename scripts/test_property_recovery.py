@@ -1,12 +1,13 @@
 import unittest,tempfile,json
 from pathlib import Path
 from unittest.mock import patch
-from test_property_publisher import TestPublisher,DIRECT,NOW,rss,MEDIA
+from test_property_publisher import TestPublisher,DIRECT,NOW,rss,MEDIA,GALLERY
 from publish_properties import main
 from reviewed_properties import record_for,reviewed_media,manual_candidates
 import hashlib
 class Recovery(unittest.TestCase):
- def test_failed_candidate_survives_feed_rotation_and_retries(self):
+ @patch("publish_properties.listing_gallery", return_value=GALLERY)
+ def test_failed_candidate_survives_feed_rotation_and_retries(self, gallery):
   with tempfile.TemporaryDirectory() as t:
    root=Path(t);TestPublisher().fixture(root,[DIRECT])
    source=rss('Malibu Home With a Private Observatory','https://robbreport.com/home','An ocean-view residence with a private observatory and a substantial source description.')
@@ -33,7 +34,8 @@ class ReviewedIntake(unittest.TestCase):
    items,blocks=manual_candidates(root,{'collections':['penthouses'],'lookbackDays':14},NOW,fetch=lambda _:b'A genuine ranch');self.assertEqual(items,[]);self.assertIn('category mismatch',blocks[0]['reason'])
 
 class RoundupIdentity(unittest.TestCase):
- def test_distinct_properties_share_a_real_source_without_collapsing(self):
+ @patch("publish_properties.listing_gallery", return_value=GALLERY)
+ def test_distinct_properties_share_a_real_source_without_collapsing(self, gallery):
   import copy
   with tempfile.TemporaryDirectory() as t:
    root=Path(t);TestPublisher().fixture(root,[DIRECT]);cfg=json.loads((root/'operations/site-sop.json').read_text());cfg.update(collections=['ranches','acreage'],collectionPriority=['ranches','acreage'],maxArticlesPerRun=1,maxReviewedArticlesPerRun=2);(root/'operations/site-sop.json').write_text(json.dumps(cfg))
@@ -63,7 +65,8 @@ class ReviewedPhotoDescriptions(unittest.TestCase):
   self.assertEqual(result['sourceImageAlt'],r['media']['alt'])
 
 class ChangedReviewedMediaRecovery(unittest.TestCase):
- def test_new_fingerprint_bound_media_gets_one_bounded_retry_without_erasing_history(self):
+ @patch("publish_properties.listing_gallery", return_value=GALLERY)
+ def test_new_fingerprint_bound_media_gets_one_bounded_retry_without_erasing_history(self, gallery):
   from datetime import timedelta
   with tempfile.TemporaryDirectory() as t:
    root=Path(t);TestPublisher().fixture(root,[DIRECT]);source=rss('Malibu Home With a Private Observatory','https://robbreport.com/home','An ocean-view residence with a private observatory and a substantial source description.')

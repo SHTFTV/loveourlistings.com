@@ -17,3 +17,18 @@ class ListingPhotos(unittest.TestCase):
   page='<script type="application/ld+json">'+block+'</script>'
   self.assertEqual(paired_urls(page,src,hero),[more])
   self.assertEqual(paired_urls(page,src,'https://img.example.org/unmatched.jpg'),[])
+
+ def test_sothebys_listing_gallery_requires_exact_hero(self):
+  base='https://img.gtsstatic.net/reno/imagereader.aspx?option=N&permitphotoenlargement=false&w=1800&imageurl=//openapi.images.anywhere.re/'
+  hero=base+'front'; patio=base+'patio'
+  page='<div class="listing_images"><div data-large="'+hero+'"></div><div data-large="'+patio+'"></div></div>'
+  self.assertEqual(paired_urls(page,'https://sothebysrealty.ca/en/property/a',hero),[patio])
+  self.assertEqual(paired_urls(page,'https://sothebysrealty.ca/en/property/a',base+'other'),[])
+
+ def test_press_gallery_does_not_include_related_homes(self):
+  base='https://www.toptenrealestatedeals.com/wp-content/uploads/'
+  hero=base+'house.jpg';inside=base+'dining.jpg';other=base+'other.jpg'
+  def link(u):return '<a href="'+u+'" data-fancybox="gallery">'
+  page='<div class="featured__home--gallery group">'+link(hero)+link(inside)+'</div><!--Ends content slider condition-->'+link(other)
+  self.assertEqual(paired_urls(page,'https://www.toptenrealestatedeals.com/house',hero),[inside])
+  self.assertEqual(paired_urls(page,'https://www.toptenrealestatedeals.com/house',other),[])

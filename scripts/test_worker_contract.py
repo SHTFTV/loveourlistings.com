@@ -2,10 +2,11 @@ import hashlib,json,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 from datetime import timedelta
-from test_property_publisher import TestPublisher,DIRECT,NOW,rss,MEDIA
+from test_property_publisher import TestPublisher,DIRECT,NOW,rss,MEDIA,GALLERY
 from publish_properties import main
 class WorkerContract(unittest.TestCase):
- def test_exhausted_failure_does_not_starve_healthy_candidate_or_hide_sot(self):
+ @patch("publish_properties.listing_gallery", return_value=GALLERY)
+ def test_exhausted_failure_does_not_starve_healthy_candidate_or_hide_sot(self, gallery):
   with tempfile.TemporaryDirectory() as t:
    root=Path(t);TestPublisher().fixture(root,[DIRECT])
    broken=rss('Malibu Home With a Private Observatory','https://robbreport.com/broken','An ocean-view residence with a private observatory and a substantial source description.')

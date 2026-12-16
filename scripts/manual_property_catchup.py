@@ -23,6 +23,7 @@ os.environ['LOADED_SOURCE_COMMIT'] = sha
 os.environ['GITHUB_EVENT_NAME'] = 'operator-assisted-recovery'
 publisher.manual_candidates = functools.partial(reviewed_properties.manual_candidates, fetch=fetch)
 publisher.reviewed_media = functools.partial(reviewed_properties.reviewed_media, fetch=fetch)
+publisher.listing_gallery = functools.partial(publisher.listing_gallery, fetch=fetch)
 publisher.resolve_media = functools.partial(property_media.resolve, fetch=fetch)
 publisher.recover_evidence = functools.partial(property_evidence.recover, fetch=fetch)
 config = json.loads((ROOT / 'operations/site-sop.json').read_text())

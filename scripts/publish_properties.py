@@ -77,7 +77,10 @@ def gallery_html(a):
  article_credit=a.get('imageCredit') or ''
  for g in items:
   credit=g.get('credit') or ''
-  caption=f'<figcaption>{E(credit)}</figcaption>' if credit and credit!=article_credit else ''
+  description=g.get('alt') or ''
+  if description.startswith('Listing photograph '): description=''
+  label=' · '.join(filter(None,[description,credit if credit!=article_credit else '']))
+  caption=f'<figcaption>{E(label)}</figcaption>' if label else ''
   parts.append(f'<figure><img src="{g["imageUrl"]}" width="{g["width"]}" height="{g["height"]}" alt="{E(g.get("alt") or a["imageAlt"])}">{caption}</figure>')
  return '<div class="lol-gallery" aria-label="More photographs of this property">'+''.join(parts)+'</div>'
 def kudos_html(a):
@@ -234,7 +237,7 @@ def main(root=ROOT,fetch=get,now=None):
    reviewed=record_for(item,records)
    sourceImage=reviewed_media(item,root,reviewed) if reviewed else resolve_media(item['url'],root,publisher=item['publisher'])
    require_photo(sourceImage)
-   photos=listing_gallery(sourceImage,root)
+   photos=listing_gallery(sourceImage,root,reviewed=reviewed)
    if not photos:raise MediaUnavailable('Additional matching listing photographs required. Hold for gallery review.')
    a=feature(item,collection,now,cfg,sourceImage,reviewed)
    a['gallery']=photos

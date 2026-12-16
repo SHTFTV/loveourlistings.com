@@ -6,6 +6,7 @@ from datetime import datetime,timezone
 from publish_properties import main,feature,validate,category
 from rss_runtime import parse_feed
 MEDIA={'status':'verified-public-source','imageUrl':'/images/source-properties/test.jpg','sourceImageAlt':'The actual fixture property','credit':'Fixture publisher','sourceUrl':'https://robbreport.com/home'}
+GALLERY=[{"imageUrl":"/images/source-properties/test2.jpg","width":1600,"height":900}]
 NOW=datetime(2026,11,9,23,59,tzinfo=timezone.utc)
 DIRECT={'id':'robb','name':'Robb Report','url':'https://robbreport.com/shelter/feed/','articleHosts':['robbreport.com'],'priority':1}
 GOOGLE={'id':'google','name':'Google RSS discovery','url':'https://news.google.com/rss/search?q=waterfront','articleHosts':['news.google.com'],'priority':10,'discoveryOnly':True}
@@ -13,7 +14,7 @@ def rss(title,url,summary,date='Mon, 09 Nov 2026 16:00:00 +0000'):
  return ('<rss><channel><item><title>'+title+'</title><link>'+url+'</link><pubDate>'+date+'</pubDate><description><![CDATA['+summary+']]></description></item></channel></rss>').encode()
 class TestPublisher(unittest.TestCase):
  def setUp(self):
-  self.gallery=patch('publish_properties.listing_gallery',return_value=[{'imageUrl':'/images/source-properties/test2.jpg','width':1600,'height':900}]);self.gallery.start();self.addCleanup(self.gallery.stop)
+  self.gallery=patch('publish_properties.listing_gallery',return_value=GALLERY);self.gallery.start();self.addCleanup(self.gallery.stop)
   self.media=patch('publish_properties.resolve_media',return_value=MEDIA);self.media.start();self.addCleanup(self.media.stop);self.evidence=patch('publish_properties.recover_evidence',side_effect=ValueError('Insufficient fixture source facts'));self.evidence.start();self.addCleanup(self.evidence.stop)
  def fixture(self,r,sources):
   (r/'operations').mkdir();(r/'public/journal').mkdir(parents=True);(r/'src/data').mkdir(parents=True);(r/'operations/prior-posts.json').write_text('[]');(r/'public/journal/index.html').write_text('<html><h1>The journal.</h1><p>Latest article: <time datetime="2026-01-01">January 1</time></p></html>');(r/'public/sitemap.xml').write_text('<urlset></urlset>');(r/'src/data/latestPublished.ts').write_text('export const latestPublished = [];');cfg={'version':7,'origin':'https://www.loveourlistings.com','timezone':'America/Vancouver','sources':sources,'lookbackDays':14,'maxArticlesPerRun':2,'collectionPriority':['waterfront','mansions'],'collections':['waterfront','mansions']};(r/'operations/site-sop.json').write_text(json.dumps(cfg))
