@@ -102,6 +102,13 @@ def validate(a):
  if 'Want to see your property here?' not in str(a['paragraphs']):raise ValueError('Required feature CTA missing')
  return words
 
+def prepared_copy(item,records,validated):
+ if source_key(item) not in validated or item.get('intake')!='reviewed-original-property-source':return False
+ try:record=record_for(item,records)
+ except ValueError:return False
+ return bool(record and not record.get('reviewRequired') and not record.get('mediaOnly')
+             and all(record.get(k) for k in ('title','deck','paragraphs','media','requiredSourceEvidence','reviewedAt','reviewBasis')))
+
 def main(root=ROOT,fetch=get,now=None):
  now=now or datetime.now(UTC);cfg=json.loads((root/'operations/site-sop.json').read_text());prior=json.loads((root/'operations/prior-posts.json').read_text());sp=root/'operations/publisher-state.json';state=json.loads(sp.read_text()) if sp.exists() else {'schemaVersion':1,'runs':[],'articles':[],'quarantine':[],'discovery':[]}
  urls={canonical(u) for p in prior for u in p['sourceUrls'] if u.startswith('https://')};urls.update(source_key(a['source']) for a in state['articles'])
@@ -199,6 +206,15 @@ def main(root=ROOT,fetch=get,now=None):
   if not any(source_key(x)==source_key(i) for x in candidates):candidates.append(i)
  sp.write_text(json.dumps(state,indent=2)+'\n')
  retry=cfg.get('retryPolicy',{});attempted=0
+ if os.environ.get('LOL_REVIEWED_ONLY')=='1':
+  report['writerMode']='reviewed-only'
+  reason='Writer API unavailable. Only validated prewritten features can proceed.'
+  report.setdefault('publicationBlocks',[]).append({'title':'Writer access','reason':reason,'sourceUrl':None})
+  ready=[]
+  for candidate in candidates:
+   if prepared_copy(candidate,records,manual_valid_ids):ready.append(candidate)
+   else:decision(report,candidate,queue[source_key(candidate)],'deferred-writer-access',reason)
+  candidates=ready
  for collection,item in fair_candidates(candidates,queue,state,cfg['collectionPriority'],source_key):
   row=queue[source_key(item)]
   record=records.get(item['url'],{})

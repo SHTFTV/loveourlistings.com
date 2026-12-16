@@ -12,9 +12,18 @@ def check(root=ROOT,extension=False):
   if subprocess.check_output(['git','remote','get-url','origin'],cwd=root,text=True).strip().removesuffix('.git')!='https://github.com/SHTFTV/loveourlistings.com':raise RuntimeError('Canonical repository mismatch')
   if not os.environ.get('GITHUB_ACTIONS'):raise RuntimeError('Actual cloud runtime required for access proof')
   from property_writer import response
-  result=response('Return ready true. This is a scoped API access check for the existing LoveOurListings publisher.',{'purpose':'Verify configured existing writer access'}, {'type':'object','properties':{'ready':{'type':'boolean'}},'required':['ready'],'additionalProperties':False})
-  if result.get('ready') is not True:raise RuntimeError('Writer API did not complete access test')
-  receipt.update(status='passed',writerAccess='actual Responses request completed',model=os.environ.get('OPENAI_MODEL'))
+  try:
+   result=response('Return ready true. This is a scoped API access check for the existing LoveOurListings publisher.',{'purpose':'Verify configured existing writer access'}, {'type':'object','properties':{'ready':{'type':'boolean'}},'required':['ready'],'additionalProperties':False})
+   if result.get('ready') is not True:raise RuntimeError('Writer API did not complete access test')
+   receipt.update(status='passed',writerAccess='actual Responses request completed',model=os.environ.get('OPENAI_MODEL'))
+  except Exception as exc:
+   # Only the external writer probe may degrade. Repository and extension checks stay mandatory.
+   if extension or not os.environ.get('GITHUB_ENV'):raise
+   reason=type(exc).__name__
+   if getattr(exc,'code',None) in (401,403,429):reason+=' '+str(exc.code)
+   receipt.update(status='reviewed-only',writerAccess='unavailable',cause=reason)
+   with open(os.environ['GITHUB_ENV'],'a') as out:print('LOL_REVIEWED_ONLY=1',file=out)
+   print('::warning::Writer unavailable ('+reason+'). Only source-validated finished copy can proceed.')
   if extension:
    proof=json.loads((root/'operations/build-contract.json').read_text())
    if not all(proof['gates'].get(x,{}).get('verified') is True for x in ['canonicalSourceProduction','secureRuntimeAccess','minimalProductionWorkflow']):raise RuntimeError('Dependent extension held: required pre-build gate unverified')
@@ -27,9 +36,11 @@ def check(root=ROOT,extension=False):
  return receipt
 def fence(root=ROOT):
  receipt=json.loads((root/'operations/runtime-access.json').read_text());current=sot(root)
- if receipt['status']!='passed' or any(receipt['sotLoad'][k]!=current[k] for k in ['version','sha256','sourceCommit']):raise RuntimeError('Loaded approved SOP/source changed during job')
+ expected='reviewed-only' if os.environ.get('LOL_REVIEWED_ONLY')=='1' else 'passed'
+ if receipt['status']!=expected or receipt.get('runId')!=os.environ.get('GITHUB_RUN_ID') or any(receipt['sotLoad'][k]!=current[k] for k in ['version','sha256','sourceCommit']):raise RuntimeError('Loaded approved SOP/source changed during job')
  remote=subprocess.check_output(['git','rev-parse','origin/main'],cwd=root,text=True).strip()
  if remote!=current['sourceCommit']:raise RuntimeError('Canonical main advanced; next sole-writer run must load latest approved source')
  report=json.loads((root/'operations/latest-run.json').read_text())
+ if expected=='reviewed-only' and report.get('writerMode')!='reviewed-only':raise RuntimeError('Reviewed-only mode lost')
  if report.get('sotLoad',{}).get('sha256')!=current['sha256']:raise RuntimeError('Publisher did not load the approved SOP hash')
 if __name__=='__main__':fence() if '--fence' in sys.argv else check(extension='--extension' in sys.argv)

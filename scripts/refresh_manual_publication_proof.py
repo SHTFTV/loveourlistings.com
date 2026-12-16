@@ -17,6 +17,17 @@ for run in state['runs']:
     if run.get('productionVerified') and run.get('verifiedAt'):
         for article in run.get('articles', []):
             verified[article['slug']] = {**article, 'verifiedAt': run['verifiedAt'], 'executionMode': run.get('executionMode', 'recorded-existing-publisher')}
+# Include only independently verified curated pages with matching publication receipts.
+curated_path = ROOT / 'operations/curated-journal.json'
+if curated_path.exists():
+    receipts = {e['url']: e for e in json.loads((ROOT / 'public/publication-results.json').read_text())['events']
+                if e.get('status') == 'done' and e.get('verifiedAt') and e.get('url')}
+    for entry in json.loads(curated_path.read_text()):
+        event = receipts.get(entry['url'])
+        if (event and event.get('publishedAt') == entry['publishedAt'] and event.get('title') == entry['title']
+                and event['verifiedAt'] == entry.get('verifiedAt') and entry.get('sourceUrl')):
+            verified.setdefault(entry['slug'], {**{k:entry[k] for k in ('slug','title','collection','url','publishedAt','sourceUrl','verifiedAt')},
+                'propertyId':entry['slug'], 'executionMode':'operator-assisted-recovery'})
 # A new journal URL can repeat an already verified source event. Keep its
 # publication receipt, but credit only the first publication of each property
 # on that source. Property IDs distinguish separate houses in one roundup.
