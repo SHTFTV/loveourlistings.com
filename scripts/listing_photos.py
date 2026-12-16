@@ -1,5 +1,6 @@
 """Publication gate and additional media from the exact listing."""
 import hashlib, html, io, json, re
+from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
 from PIL import Image, ImageChops, ImageOps, ImageStat
 from property_media import MediaUnavailable, GENERIC, get
@@ -12,6 +13,29 @@ def require_photo(media):
         or re.search(r"illustration|rendering|floor.?plan|concept|generated|stock.photo|\.svg", " ".join(
             str(media.get(k,"")) for k in ("selection","imageUrl","originalImageUrl","sourceImageAlt")),re.I)):
         raise MediaUnavailable("Real listing photography required. Hold for exact-property source review.")
+
+class SquarespaceListingGallery(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.depth = 0
+        self.groups = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "div":
+            if self.depth:
+                self.depth += 1
+            elif "sqs-gallery" in (attrs.get("class") or "").split():
+                self.depth = 1
+                self.groups.append([])
+        if self.depth and tag == "img":
+            url = attrs.get("data-src") or ""
+            if url.startswith("https://images.squarespace-cdn.com/content/v1/") and not GENERIC.search(url):
+                self.groups[-1].append(url)
+
+    def handle_endtag(self, tag):
+        if self.depth and tag == "div":
+            self.depth -= 1
 
 def paired_urls(page, source, hero):
     """Only use a gallery that contains the exact hero on the same source page."""
@@ -49,6 +73,23 @@ def paired_urls(page, source, hero):
             if hero in urls:
                 return list(dict.fromkeys(u for u in urls if u != hero and
                     u.startswith("https://www.toptenrealestatedeals.com/wp-content/uploads/") and not GENERIC.search(u)))
+    if urlsplit(source).hostname == "www.macleod-group.com" and urlsplit(source).path.startswith("/listings/"):
+        gallery = SquarespaceListingGallery()
+        gallery.feed(page)
+        for urls in gallery.groups:
+            if hero in urls:
+                return list(dict.fromkeys(u for u in urls if u != hero))
+    if (urlsplit(source).hostname == "platinumluxuryauctions.com"
+        and urlsplit(source).path.startswith("/listings/")):
+        primary = re.search(r'<meta property="og:image" content="([^"]+)"',page)
+        if primary and html.unescape(primary[1]) == hero:
+            folder, filename = hero.rsplit("/",1)
+            property_prefix = filename.split("_")[0]
+            if "_" in filename and folder.startswith("https://platinumluxuryauctions.com/wp-content/uploads/"):
+                images = re.findall(r'<img\b[^>]*data-nectar-img-src="([^"]+)"',page)
+                return list(dict.fromkeys(u for u in images if u != hero and
+                    u.startswith(folder+"/"+property_prefix+"_") and not GENERIC.search(u)
+                    and not re.search(r"stage|render|floor.?plan",u,re.I)))
     return []
 
 def listing_gallery(media,root,fetch=get,reviewed=None):
@@ -92,13 +133,18 @@ def listing_gallery(media,root,fetch=get,reviewed=None):
             if digest in seen: continue
             with Image.open(io.BytesIO(raw)) as im:
                 w,h=im.size
+                extension = {"JPEG":"jpg","PNG":"png","WEBP":"webp"}.get(im.format)
                 if im.format not in ("JPEG","PNG","WEBP") or w<900 or h<550 or w*h>48000000: continue
                 im.verify()
             photo = selected.get(url)
             if photo and (digest != photo["imageSha256"] or (w,h) != (photo["width"],photo["height"])):
                 raise MediaUnavailable("Reviewed listing gallery photograph changed")
+            local = "/images/source-properties/"+digest+"."+extension
+            path = root/"public"/local.lstrip("/")
+            path.parent.mkdir(parents=True,exist_ok=True)
+            path.write_bytes(raw)
             seen.add(digest)
-            out.append(dict(imageUrl=html.escape(url,quote=True),width=w,height=h,credit=media["credit"],
+            out.append(dict(localImageUrl=local,imageUrl=html.escape(url,quote=True),width=w,height=h,credit=media["credit"],
                             alt=photo["alt"] if photo else "Listing photograph "+str(len(out)+2),sourceUrl=source,imageSha256=digest))
         except (OSError,ValueError,Image.DecompressionBombError):
             continue

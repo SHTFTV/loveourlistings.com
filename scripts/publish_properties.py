@@ -81,7 +81,7 @@ def gallery_html(a):
   if description.startswith('Listing photograph '): description=''
   label=' · '.join(filter(None,[description,credit if credit!=article_credit else '']))
   caption=f'<figcaption>{E(label)}</figcaption>' if label else ''
-  parts.append(f'<figure><img src="{g["imageUrl"]}" width="{g["width"]}" height="{g["height"]}" alt="{E(g.get("alt") or a["imageAlt"])}">{caption}</figure>')
+  parts.append(f'<figure><img src="{g.get("localImageUrl") or g["imageUrl"]}" width="{g["width"]}" height="{g["height"]}" alt="{E(g.get("alt") or a["imageAlt"])}">{caption}</figure>')
  return '<div class="lol-gallery" aria-label="More photographs of this property">'+''.join(parts)+'</div>'
 def kudos_html(a):
  source=a['source']
