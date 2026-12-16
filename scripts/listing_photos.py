@@ -95,6 +95,12 @@ def paired_urls(page, source, hero):
         if hero in gallery:
             listing_prefix = hero.rsplit("-",1)[0]+"-"
             return list(dict.fromkeys(u for u in gallery if u != hero and u.startswith(listing_prefix)))
+    if source == "https://www.waldrealestate.com/property/500-c-grand-street-apt-2e/":
+        frames = re.findall(r'data-srcset="([^"]+)"', page)
+        urls = [u for frame in frames for u in re.findall(
+            r'(https://www[.]waldrealestate[.]com/wp-content/uploads/2026/12/500C_Grand_Street_2E_[A-Za-z0-9_-]+-2048x1365[.]jpg) 2048w', frame)]
+        if hero in urls:
+            return list(dict.fromkeys(u for u in urls if u != hero and not GENERIC.search(u)))
     if urlsplit(source).hostname == "www.hawaiilife.com" and urlsplit(source).path.startswith("/blog/"):
         feature = re.search(r'<figure class="ar-hero [^"]*">.*?<img src="([^"]+)".*?</figure>\s*<div class="ar-body"><article class="ar-prose post-prose">(.*?)</article>', page, re.S)
         if feature and urljoin(source,feature[1]) == hero:
