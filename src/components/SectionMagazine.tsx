@@ -2,14 +2,14 @@ import articleIndex from "@/data/articleIndex.json";
 import { ArticleFeatureCard } from "./ArticleFeatureCard";
 import "./section-magazine.css";
 
-const approvedImages = new Set(["verified-public-source", "verified-original-illustration", "original-editorial"]);
+const approvedImages = new Set(["verified-public-source", "linked-listing-gallery", "original-editorial"]);
 const orderedStories = articleIndex
   .filter((story) => story.image && story.imageCredit && approvedImages.has(story.sourceImageStatus))
   .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
 
 // The developer-supplied Beach House rendering is labelled and stored at its native resolution.
 const featuredStories = orderedStories.filter((story) => {
-  if (story.sourceImageStatus !== "verified-public-source") return false;
+  if (!["verified-public-source","linked-listing-gallery"].includes(story.sourceImageStatus)) return false;
   if (story.sourceMediaKind === "developer-architectural-rendering")
     return story.slug === "beach-house-turnberry-sole-mia-north-miami"
       && story.imageWidth === 1500 && story.imageHeight === 1000 && /rendering/i.test(story.imageCredit);
@@ -99,7 +99,7 @@ export function SectionMagazine({ collection, title, intro, id, pageHeading = fa
       </div>}
       <footer className="lol-section-magazine__archive" style={{flexWrap:"wrap",gap:"1rem 2rem"}}>
         {collection && !showArchive && allChoices.slice(0, 4)
-          .filter(s => s.sourceImageStatus === "original-editorial" && s.image?.startsWith("/images/journal/") && !selectedSlugs.has(s.slug))
+          .filter(s => s.sourceImageStatus === "linked-listing-gallery" && !selectedSlugs.has(s.slug))
           .map(s => <a key={s.slug} href={s.canonicalPath}>{s.title.replace(/^We Love This Listing: /, "")} ↗</a>)}
         <a href={archive}>{collection ? 'Explore the ' + title.toLowerCase() + ' archive' : "Explore the journal archive"} <span aria-hidden="true">↗</span></a>
       </footer>

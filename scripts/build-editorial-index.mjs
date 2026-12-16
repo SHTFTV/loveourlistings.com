@@ -10,6 +10,7 @@ const manifest=readJSON(path.join(root,'public/journal/published.json'),[]);
 const media=new Map(manifest.map(x=>[x.slug,x]));
 const pipeline=new Map(readJSON(path.join(root,'operations/publisher-state.json'),{articles:[]}).articles.map(x=>[x.slug,x]));
 const propertyMedia=readJSON(path.join(root,'operations/property-media.json'),{articles:{}}).articles;
+const linkedListings=new Map(readJSON(path.join(root,'operations/curated-journal.json'),[]).map(a=>[a.slug,a]));
 const oldSources=new Map(prior.map(x=>[x.slug,x.sourceUrls]));
 const reviewedProperties=readJSON(path.join(root,'operations/reviewed-properties.json'),{items:{}}).items;
 const sourceKey=u=>u?.replace(/\/$/,'');
@@ -37,13 +38,19 @@ for(const dir of fs.readdirSync(path.join(root,'public/journal'),{withFileTypes:
  const price=decode((article.match(/<p class="lol-listing-price">([\s\S]*?)<\/p>/i)?.[1]||'').replace(/<[^>]+>/g,'').trim());
  const sourceUrls=oldSources.get(slug)||(pipeline.get(slug)?.source?.url?[pipeline.get(slug).source.url]:[]);
  const sourceImage=propertyMedia[slug]||record?.sourceImage||pipeline.get(slug)?.sourceImage;
- const sourceDerived=sourceUrls.length>0||slug.startsWith('we-love-');
+ const linked=linkedListings.get(slug);
+ if(linked){
+  const images=new Set(linked.photos);
+  if(!linked.photoSource?.startsWith('https://')||images.size<2||linked.photos[0]!==linked.image||!html.includes(linked.photoSource)||!html.includes(linked.sourceUrl)||
+     [...images].some(url=>!url.startsWith('https://')||!html.includes('src="'+url+'"')||/\.svg|illustration|placeholder/i.test(url)))throw Error('Missing exact listing gallery for '+slug);
+ }
+ const sourceDerived=!!linked||sourceUrls.length>0||slug.startsWith('we-love-');
  const source=pipeline.get(slug)?.source;
  const reviewedRecord=Object.entries(reviewedProperties).find(([key,r])=>source&&sourceKey(r.item?.url||key)===sourceKey(source.url)&&(r.propertyId??null)===(source.propertyId??null)&&r.summaryHash===source.summaryHash)?.[1];
  const approved=Boolean((approvedSourcePhoto(sourceImage,sourceUrls,{record:reviewedRecord,source})||approvedOriginalIllustration(sourceImage,sourceUrls)));
  const figure=article.match(/<figure\b[^>]*>([\s\S]*?)<\/figure>/i)?.[1]||'';
  const originalImage=figure.match(/<img[^>]+src="([^"]+)"/)?.[1];
- const image=approved?sourceImage.imageUrl:!sourceDerived?originalImage||null:null;
+ const image=linked?linked.image:approved?sourceImage.imageUrl:!sourceDerived?originalImage||null:null;
  const gallery=html.match(/<!-- CURATED_GALLERY_START -->([\s\S]*?)<!-- CURATED_GALLERY_END -->/i)?.[1]||html.match(/<div\b[^>]*class="lol-gallery"[^>]*>([\s\S]*?)<\/div>/i)?.[1]||'';
  const photos=[];
  if(image)photos.push(image);
@@ -51,13 +58,13 @@ for(const dir of fs.readdirSync(path.join(root,'public/journal'),{withFileTypes:
   const src=match[1];
   if(!src||src.includes('/love-logo-')||photos.includes(src))continue;
   photos.push(src);
-  if(photos.length>=8)break;
+  if(!linked&&photos.length>=8)break;
  }
  const watch=article.match(/https:\/\/(?:www\.)?youtube\.com\/watch\?v=[\w-]+/)?.[0]||((article.match(/youtube\.com\/embed\/([\w-]+)/)?.[1])? 'https://www.youtube.com/watch?v='+article.match(/youtube\.com\/embed\/([\w-]+)/)[1]:null);
  const caption=decode(figure.match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1].replace(/<[^>]+>/g,'')||'');
  const canonical=html.match(/rel="canonical"[^>]+href="https:\/\/(?:www\.)?loveourlistings\.com([^"#]+)"/)?.[1]||'/journal/'+slug+'/';
  const updatedAt=record?.updatedAt && Date.parse(record.updatedAt)>Date.parse(publishedAt) ? record.updatedAt : null;
- articles.push({updatedAt,...(prior.find(p=>p.slug===slug)?.curatedFeed?{curatedFeed:true}:{}),...(approved&&sourceImage.rasterBranded?{rasterBranded:true}:{}),...(price?{price}:{}),slug,title,deck:meta(html,'description'),publishedAt,dateLabel:(updatedAt?'Updated ':'')+new Intl.DateTimeFormat('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:publishedAt.length===10?'UTC':'America/Vancouver'}).format(new Date(updatedAt||publishedAt)),collection,collections:sellerGuides.has(slug)?[]:[...new Set([collection,...(extra[slug]||[])])],canonicalPath:canonical,image,photos,imageAlt:approved?(sourceImage.sourceImageAlt||title):caption,imageCredit:approved?sourceImage.credit:caption,imageSourceUrl:approved?sourceImage.sourceUrl:null,imageWidth:approved?sourceImage.width:sellerGuides.has(slug)?1600:1200,imageHeight:approved?sourceImage.height:sellerGuides.has(slug)?900:700,imageOriginalWidth:approved?sourceImage.originalWidth:null,imageOriginalHeight:approved?sourceImage.originalHeight:null,sourceMediaKind:approved?(sourceImage.isIllustration?"original-editorial-illustration":sourceImage.selection):null,watchUrl:watch,sourceDerived,sourceImageStatus:approved?sourceImage.status:sourceDerived?'not-verified':'original-editorial',tourCredit:watch?(caption.match(/Original film: ([^.]+)\./)?.[1]||caption.match(/Original listing tour from ([^,]+),/)?.[1]||'Original publisher tour'):null,sourceImageEvidence:approved?sourceImage.originalImageUrl:null});
+ articles.push({updatedAt,...(prior.find(p=>p.slug===slug)?.curatedFeed?{curatedFeed:true}:{}),...(approved&&sourceImage.rasterBranded?{rasterBranded:true}:{}),...(price?{price}:{}),slug,title,deck:meta(html,'description'),publishedAt,dateLabel:(updatedAt?'Updated ':'')+new Intl.DateTimeFormat('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:publishedAt.length===10?'UTC':'America/Vancouver'}).format(new Date(updatedAt||publishedAt)),collection,collections:sellerGuides.has(slug)?[]:[...new Set([collection,...(extra[slug]||[])])],canonicalPath:canonical,image,photos,imageAlt:linked?linked.imageAlt:approved?(sourceImage.sourceImageAlt||title):caption,imageCredit:linked?linked.imageCredit:approved?sourceImage.credit:caption,imageSourceUrl:linked?linked.photoSource:approved?sourceImage.sourceUrl:null,imageWidth:linked?linked.photoWidth:approved?sourceImage.width:sellerGuides.has(slug)?1600:1200,imageHeight:linked?linked.photoHeight:approved?sourceImage.height:sellerGuides.has(slug)?900:700,imageOriginalWidth:linked?linked.photoWidth:approved?sourceImage.originalWidth:null,imageOriginalHeight:linked?linked.photoHeight:approved?sourceImage.originalHeight:null,sourceMediaKind:linked?'linked-listing-gallery':approved?(sourceImage.isIllustration?"original-editorial-illustration":sourceImage.selection):null,watchUrl:watch,sourceDerived,sourceImageStatus:linked?'linked-listing-gallery':approved?sourceImage.status:sourceDerived?'not-verified':'original-editorial',tourCredit:watch?(caption.match(/Original film: ([^.]+)\./)?.[1]||caption.match(/Original listing tour from ([^,]+),/)?.[1]||'Original publisher tour'):null,sourceImageEvidence:linked?linked.image:approved?sourceImage.originalImageUrl:null});
 }
 articles.sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
 fs.mkdirSync(path.join(root,'src/data'),{recursive:true});

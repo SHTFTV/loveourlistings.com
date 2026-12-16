@@ -1,0 +1,22 @@
+
+.lol-journal-article .property-photos{margin:0 auto 44px;max-width:100%}
+.property-photos .photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.property-photos .photo-grid a{display:block;position:relative;background:#edeae3;overflow:hidden;cursor:zoom-in}
+.property-photos .photo-grid a:first-child{grid-column:1/-1}
+.property-photos .photo-grid img{display:block;width:100%;height:auto;object-fit:cover;aspect-ratio:3/2}
+.property-photos .photo-grid a:first-child img{height:auto;aspect-ratio:auto;object-fit:contain;margin:auto}
+.property-photos .photo-grid a:focus-visible{outline:4px solid #9e382e;outline-offset:2px}
+.property-photos .photo-grid a:first-child:after{content:attr(data-open);position:absolute;bottom:15px;right:15px;color:white;background:#141a17df;padding:10px 15px;font:600 13px system-ui;border-radius:3px}
+.property-photos figcaption a{text-decoration:underline}
+.photo-dialog{box-sizing:border-box;width:100%;height:100dvh;max-width:100%;max-height:100dvh;padding:0;background:#101310;color:#fff;border:0}
+.photo-dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px}
+.photo-dialog::backdrop{background:#101310}
+.photo-dialog nav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 4vw;font:14px system-ui}
+.photo-dialog button,.property-photos button{background:#202821;color:white;font:600 14px system-ui;cursor:pointer;padding:12px 18px;border:1px solid #899388;border-radius:4px}
+.property-photos button{margin-top:12px;width:100%}
+.photo-dialog button:hover{background:#435345}
+.photo-dialog img{display:block;max-width:100%;max-height:100%;height:auto;width:auto;object-fit:contain;align-self:center;justify-self:center;min-height:0;margin:auto;touch-action:pan-y pinch-zoom}
+body:has(.photo-dialog[open]){overflow:hidden}
+.photo-dialog nav:last-child{padding-bottom:max(15px,env(safe-area-inset-bottom))}
+@media(max-width:600px){.property-photos .photo-grid{gap:4px}.photo-dialog nav{font-size:12px}.photo-dialog button{padding:12px}}
+@media print{.property-photos .photo-grid a:nth-child(n+4),.property-photos button{display:none}}

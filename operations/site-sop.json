@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 13,
+  "version": 14,
   "origin": "https://www.loveourlistings.com",
   "timezone": "America/Vancouver",
   "brand": "Love Our Listings",
@@ -135,7 +135,9 @@
     "Native source must support1600x900 without upscaling; exact1600x900 featured derivative; actual image, desktop, phone and branding QA required.",
     "A source, writing or image fault blocking eligible content is a failed publication outcome, not healthy nothing-new. Keep durable reasons and continue independent candidates.",
     "Every job records exact loaded canonical SOP SHA256 and source commit; commit rejects changed approved canonical SOP.",
-    "Bound retries and candidate work; failures remain visible while independent candidates continue. Never label partial failure fully healthy."
+    "Bound retries and candidate work; failures remain visible while independent candidates continue. Never label partial failure fully healthy.",
+    "No created or generated imagery, drawings, renderings, stock, generic substitutes or photos of other properties. Hold missing or mismatched listing photography for review.",
+    "Show multiple distinct photos from the exact listing, including interiors and exteriors when available. Use original linked photos at their native size without enlargement. Maintain the 1600x900 standard for magazine feature placement. Verify gallery image responses, captions, article, cards and social metadata."
   ],
   "decisions": [
     {
@@ -173,18 +175,15 @@
     "authority": "Explicit user correction: actual property source photos with attribution; do not invent written-licence requirements, claims or generic fallback images",
     "resolver": "scripts/property_media.py",
     "projection": "operations/property-media.json; scripts/apply-property-media.mjs; scripts/build-editorial-index.mjs",
-    "sourceOrder": "Exact source featured metadata or exact listing hero; original-property tour-host preview only when actual listing photo unavailable",
+    "sourceOrder": "Use actual photographs from the exact property listing. Verify identity, credit and link the listing. A video may accompany the gallery.",
     "quality": "Native image at least1600x900 after EXIF orientation;16:9 crop/downsample to exact1600x900 JPEG90; never upscale. Preserve original/output hashes and dimensions.",
     "credit": "Source/author credit and original source link; no licence badge or claim. Respect explicit source reuse prohibition; unsupported media quarantined before article append.",
     "futureGate": "Source photo must decode, retain exact source pairing and support1600x900 without upscaling before article append. Actual visual/crop QA remains a separate required integration.",
     "readerTreatment": "Real image on card and article header, modest LOLlabel outsidephoto; no review notices or defaultplayoverlay",
     "preservation": "24articles original routes,publication/source dates,existingSEO/SSR/canonicals/categorysections preserved",
     "illustrationFallback": {
-      "manifest": "operations/original-illustrations.json",
-      "priority": "Only after exact source photograph fails; original media always first",
-      "description": "Original source-topic editorial art, never represented as the actual property; visible label on card/header and explicit credit/alt",
-      "requirements": "Source summary and image SHA256 bound; native1600x900; image, desktop and phone QA true before article append",
-      "preview": "Existing publisher may write a noindex editorial preview before layout QA; no publication receipt or hold recovery until verified release"
+      "enabled": false,
+      "rule": "No created or generated imagery, drawings, renderings, stock, generic substitutes or photos of other properties. Hold missing or mismatched listing photography for review."
     },
     "knownImageUseHolds": {
       "checkedAt": "2026-12-02",
@@ -273,7 +272,8 @@
         "tests": "scripts/test_known_photo_holds.py;6meaningfulofflinecasesPASS; existing8mediafixturesPASS",
         "runtimeProof": "Sourceguardandfixtureproofonly; native scheduledworker/livequarantineexecutionunverified"
       }
-    }
+    },
+    "gallery": "Show multiple distinct photos from the exact listing, including interiors and exteriors when available. Use original linked photos at their native size without enlargement. Maintain the 1600x900 standard for magazine feature placement. Verify gallery image responses, captions, article, cards and social metadata."
   },
   "maxReviewedArticlesPerRun": 6,
   "retryPolicy": {
@@ -322,7 +322,7 @@
         "workflow": ".github/workflows/role-visual.yml",
         "scope": "Actual public homepage, journal and latest verified published article, desktop1440x1000 and phone390x844 Chromium screenshots, images/cards, readability and overflow",
         "minimumSpacingMinutes": 15,
-        "protectedIllustrationApproval": "Separate exact frozen-preview review remains required; this checker does not set those approval flags",
+        "protectedIllustrationApproval": "Disabled for property listings. No illustration approval can override the listing-photo requirement.",
         "readabilityMetrics": "Measured article body in viewport plus screenshot, body minimum14px, credits minimum12px; exact current public page/article images, overflow and per-page metadata checks. Protected preview approval remains separate."
       },
       "supervisor": {
@@ -353,7 +353,7 @@
       "Own relevant page title/description/canonical/OG and Twitter image/title/description",
       "Proper existing favicon and icons",
       "Source-grounded editorial and appropriate schema for SEO/AEO/GEO/LLM readability; no invented geographic or property facts",
-      "Preserve exact media/illustration disclosures and all approval gates"
+      "Preserve exact source photo attribution and all approval gates"
     ],
     "pageQualityVersion": 1,
     "checkerRecovery": "Existing sole publisher dispatches only stale inactive visual/supervisor workflows with actual originating publisher run verified against GitHub API. No content writer is added. Native cron remains backup; accepted dispatch is not execution."
