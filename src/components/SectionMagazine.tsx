@@ -97,7 +97,10 @@ export function SectionMagazine({ collection, title, intro, id, pageHeading = fa
           {rail.map((story) => <ArticleFeatureCard article={story} key={story.slug} magazine collectionFeature={story.slug === coverageSlug ? collection : undefined} />)}
         </div>
       </div>}
-      <footer className="lol-section-magazine__archive">
+      <footer className="lol-section-magazine__archive" style={{flexWrap:"wrap",gap:"1rem 2rem"}}>
+        {collection && !showArchive && allChoices.slice(0, 4)
+          .filter(s => s.sourceImageStatus === "original-editorial" && s.image?.startsWith("/images/journal/") && !selectedSlugs.has(s.slug))
+          .map(s => <a key={s.slug} href={s.canonicalPath}>{s.title.replace(/^We Love This Listing: /, "")} ↗</a>)}
         <a href={archive}>{collection ? 'Explore the ' + title.toLowerCase() + ' archive' : "Explore the journal archive"} <span aria-hidden="true">↗</span></a>
       </footer>
     </section>
