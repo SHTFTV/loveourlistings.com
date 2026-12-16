@@ -138,6 +138,18 @@ def listing_gallery(media,root,fetch=get,reviewed=None):
                 raise MediaUnavailable("Press-kit photograph differs from the source gallery")
     urls = paired_urls(page,source,reference or hero)
     selected = {photo["imageUrl"]: photo for photo in (reviewed or {}).get("additionalReviewedPhotos", [])}
+    # Independently licensed views of the same building on separate Commons file pages.
+    if (source == 'https://commons.wikimedia.org/wiki/File%3ANo_1_Hyde_Park%2C_London.jpg'
+        and hero == 'https://upload.wikimedia.org/wikipedia/commons/9/93/No_1_Hyde_Park%2C_London.jpg'
+        and (reviewed or {}).get("propertyId") == 'one-hyde-park-knightsbridge-duplex'):
+        gallery_source = 'https://commons.wikimedia.org/wiki/File%3AOne_Hyde_Park_-_Knightsbridge_%2820826078708%29.jpg'
+        frame = 'https://upload.wikimedia.org/wikipedia/commons/7/7c/One_Hyde_Park_-_Knightsbridge_%2820826078708%29.jpg'
+        if set(selected) != {frame} or selected[frame].get("sourceUrl") != gallery_source:
+            raise MediaUnavailable("Unrecognized One Hyde Park photograph")
+        evidence = fetch(gallery_source).decode("utf8", "replace")
+        if not all(key in evidence for key in (frame, "Elliott Brown", "creativecommons.org/licenses/by-sa/2.0/", "One Hyde Park")):
+            raise MediaUnavailable("One Hyde Park source or licence evidence changed")
+        urls = [frame]
     if selected:
         if not selected.keys() <= set(urls):
             raise MediaUnavailable("Reviewed gallery photograph missing from exact listing gallery")
@@ -160,8 +172,8 @@ def listing_gallery(media,root,fetch=get,reviewed=None):
             path.parent.mkdir(parents=True,exist_ok=True)
             path.write_bytes(raw)
             seen.add(digest)
-            out.append(dict(localImageUrl=local,imageUrl=html.escape(url,quote=True),width=w,height=h,credit=media["credit"],
-                            alt=photo["alt"] if photo else "Listing photograph "+str(len(out)+2),sourceUrl=source,imageSha256=digest))
+            out.append(dict(localImageUrl=local,imageUrl=html.escape(url,quote=True),width=w,height=h,credit=photo["credit"] if photo and photo.get("sourceUrl") != source and photo.get("credit") else media["credit"],
+                            alt=photo["alt"] if photo else "Listing photograph "+str(len(out)+2),sourceUrl=photo.get("sourceUrl",source) if photo else source,imageSha256=digest))
         except (OSError,ValueError,Image.DecompressionBombError):
             continue
     if selected and len(out) != len(selected):

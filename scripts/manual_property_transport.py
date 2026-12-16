@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {
+    'ateliermbent.com', 'commons.wikimedia.org', 'upload.wikimedia.org',
     'www.waldrealestate.com',
     'www.sothebysrealty.com', 'robbreport.com', 'www.mansionglobal.com',
     'www.christiesrealestate.com', 'news.google.com', 'www.countrylife.co.uk',
