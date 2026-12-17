@@ -20,7 +20,9 @@ def main():
   if report.get('status') in ['publication-failed','all-property-sources-failed']:findings.append('publisher-runtime-or-publication-fault')
   elif report.get('publicationBlocks'):findings.append('publisher-item-check-valves-held; intake-continues')
   access=json.loads((ROOT/'operations/runtime-access.json').read_text());d['apiAccessReceipt']={'runId':access.get('runId'),'status':access.get('status'),'checkedAt':access.get('checkedAt')}
-  if access.get('status')!='passed' or str(access.get('runId'))!=report.get('runUrl','').rsplit('/',1)[-1]:findings.append('required-API-access-failed-or-unmatched')
+  prepared_only=(access.get('status')=='reviewed-only' and access.get('writerAccess')=='disabled-by-policy'
+                 and report.get('writerMode')=='reviewed-only' and report.get('writerAccess')=='disabled-by-policy')
+  if (access.get('status')!='passed' and not prepared_only) or str(access.get('runId'))!=report.get('runUrl','').rsplit('/',1)[-1]:findings.append('required-API-access-failed-or-unmatched')
   def public(path):
    with urllib.request.urlopen('https://www.loveourlistings.com'+path,timeout=20) as response:return response.read().decode()
   publication=publication_health(json.loads(public('/publication-results.json')).get('events',[]));d['publicationFreshness']=publication

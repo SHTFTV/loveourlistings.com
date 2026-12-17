@@ -214,10 +214,14 @@ def main(root=ROOT,fetch=get,now=None):
   if not any(source_key(x)==source_key(i) for x in candidates):candidates.append(i)
  sp.write_text(json.dumps(state,indent=2)+'\n')
  retry=cfg.get('retryPolicy',{});attempted=0
- if os.environ.get('LOL_REVIEWED_ONLY')=='1':
+ prepared_only=os.environ.get('LOL_PREPARED_ONLY')=='1'
+ if prepared_only or os.environ.get('LOL_REVIEWED_ONLY')=='1':
   report['writerMode']='reviewed-only'
   reason='Writer API unavailable. Only validated prewritten features can proceed.'
-  report.setdefault('publicationBlocks',[]).append({'title':'Writer access','reason':reason,'sourceUrl':None})
+  if prepared_only:
+   reason='Only prepared features are enabled. Writer API disabled.'
+   report['writerAccess']='disabled-by-policy'
+  else:report.setdefault('publicationBlocks',[]).append({'title':'Writer access','reason':reason,'sourceUrl':None})
   ready=[]
   for candidate in candidates:
    if prepared_copy(candidate,records,manual_valid_ids):ready.append(candidate)

@@ -47,3 +47,28 @@ class TestReviewedOnly(unittest.TestCase):
         for change in (dict(summaryHash='changed'), dict(reviewRequired=True), dict(mediaOnly=True),
                        dict(paragraphs=[]), dict(requiredSourceEvidence=[]), dict(media=None)):
             self.assertFalse(prepared_copy(item, {url:{**record, **change}}, valid))
+
+class TestPreparedOnly(unittest.TestCase):
+    def test_no_paid_probe_or_generation(self):
+        import property_writer
+        flags = {'GITHUB_ACTIONS':'true', 'LOL_PREPARED_ONLY':'1', 'LOL_REVIEWED_ONLY':'1',
+                 'OPENAI_API_KEY':'synthetic-test-only', 'OPENAI_MODEL':'test'}
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, flags):
+            root = Path(tmp)
+            (root / 'operations').mkdir()
+            (root / 'operations/site-sop.json').write_text('{"version":14}')
+            origin = 'https://github.com/SHTFTV/loveourlistings.com'
+            with patch('subprocess.check_output', side_effect=['head', origin]), patch('property_writer.response') as probe:
+                receipt = worker_preflight.check(root)
+                probe.assert_not_called()
+                self.assertEqual(receipt['writerAccess'], 'disabled-by-policy')
+            with patch('urllib.request.urlopen') as request:
+                with self.assertRaisesRegex(RuntimeError, 'disabled'):
+                    property_writer.response('test', {}, {})
+                request.assert_not_called()
+
+    def test_workflow_has_no_writer_credentials(self):
+        workflow = (Path(__file__).resolve().parents[1] / '.github/workflows/property-publisher.yml').read_text()
+        self.assertNotIn('OPENAI_', workflow)
+        for flag in ['LOL_PREPARED_ONLY=1', 'LOL_REVIEWED_ONLY=1']:
+            self.assertLess(workflow.index(flag), workflow.index('python3 scripts/worker_preflight.py'))

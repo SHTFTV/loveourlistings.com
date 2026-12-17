@@ -14,6 +14,8 @@ ARTICLE = obj({'title': S, 'deck': S, 'sections': {'type': 'array', 'items': obj
 AUDIT = obj({'pass': {'type': 'boolean'}, 'issues': {'type': 'array', 'items': S}})
 
 def response(instructions, context, schema, request=None):
+    if os.environ.get('LOL_PREPARED_ONLY') == '1':
+        raise RuntimeError('Writer disabled by prepared-only policy')
     key, model = os.environ.get('OPENAI_API_KEY'), os.environ.get('OPENAI_MODEL')
     if not key:
         raise RuntimeError('LOL_OPENAI_KEY_MISSING')

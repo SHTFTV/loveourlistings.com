@@ -35,22 +35,22 @@ jobs:
         run: python3 -m pip install --disable-pip-version-check Pillow==12.0.0
       - name: Verify source/date/deduplication/feature rules
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
-      - name: Validate required scoped writer access in the actual cloud runtime
+      - name: Use prepared copy only for scheduled, manual and recovery runs
+        run: |
+          echo "LOL_PREPARED_ONLY=1" >> "$GITHUB_ENV"
+          echo "LOL_REVIEWED_ONLY=1" >> "$GITHUB_ENV"
+      - name: Validate repository and prepared-only policy
         env:
           GITHUB_TOKEN: ${{ github.token }}
           LOL_AUTOMATIC_RECOVERY: ${{ github.event.inputs.automatic_recovery || 'false' }}
           LOL_RECOVERY_ORIGIN_RUN: ${{ github.event.inputs.recovery_origin_run || '' }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
         run: python3 scripts/worker_preflight.py
-      - name: Load current SOP, collect property and Google RSS, write original features
+      - name: Load current SOP, collect property and Google RSS, select prepared features
         id: collect
         env:
           GITHUB_TOKEN: ${{ github.token }}
           LOL_AUTOMATIC_RECOVERY: ${{ github.event.inputs.automatic_recovery || 'false' }}
           LOL_RECOVERY_ORIGIN_RUN: ${{ github.event.inputs.recovery_origin_run || '' }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
         run: |
           export LOADED_SOURCE_COMMIT="$(git rev-parse HEAD)"
           python3 scripts/publish_properties.py

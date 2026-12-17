@@ -11,19 +11,24 @@ def check(root=ROOT,extension=False):
  try:
   if subprocess.check_output(['git','remote','get-url','origin'],cwd=root,text=True).strip().removesuffix('.git')!='https://github.com/SHTFTV/loveourlistings.com':raise RuntimeError('Canonical repository mismatch')
   if not os.environ.get('GITHUB_ACTIONS'):raise RuntimeError('Actual cloud runtime required for access proof')
-  from property_writer import response
-  try:
-   result=response('Return ready true. This is a scoped API access check for the existing LoveOurListings publisher.',{'purpose':'Verify configured existing writer access'}, {'type':'object','properties':{'ready':{'type':'boolean'}},'required':['ready'],'additionalProperties':False})
-   if result.get('ready') is not True:raise RuntimeError('Writer API did not complete access test')
-   receipt.update(status='passed',writerAccess='actual Responses request completed',model=os.environ.get('OPENAI_MODEL'))
-  except Exception as exc:
-   # Only the external writer probe may degrade. Repository and extension checks stay mandatory.
-   if extension or not os.environ.get('GITHUB_ENV'):raise
-   reason=type(exc).__name__
-   if getattr(exc,'code',None) in (401,403,429):reason+=' '+str(exc.code)
-   receipt.update(status='reviewed-only',writerAccess='unavailable',cause=reason)
-   with open(os.environ['GITHUB_ENV'],'a') as out:print('LOL_REVIEWED_ONLY=1',file=out)
-   print('::warning::Writer unavailable ('+reason+'). Only source-validated finished copy can proceed.')
+  if os.environ.get('LOL_PREPARED_ONLY')=='1':
+   if extension or os.environ.get('LOL_REVIEWED_ONLY')!='1':raise RuntimeError('Prepared-only policy requires reviewed copy and no extensions')
+   receipt.update(status='reviewed-only',writerAccess='disabled-by-policy')
+   print('Prepared features only. No writer API probe or generation.')
+  else:
+   from property_writer import response
+   try:
+    result=response('Return ready true. This is a scoped API access check for the existing LoveOurListings publisher.',{'purpose':'Verify configured existing writer access'}, {'type':'object','properties':{'ready':{'type':'boolean'}},'required':['ready'],'additionalProperties':False})
+    if result.get('ready') is not True:raise RuntimeError('Writer API did not complete access test')
+    receipt.update(status='passed',writerAccess='actual Responses request completed',model=os.environ.get('OPENAI_MODEL'))
+   except Exception as exc:
+    # Only the external writer probe may degrade. Repository and extension checks stay mandatory.
+    if extension or not os.environ.get('GITHUB_ENV'):raise
+    reason=type(exc).__name__
+    if getattr(exc,'code',None) in (401,403,429):reason+=' '+str(exc.code)
+    receipt.update(status='reviewed-only',writerAccess='unavailable',cause=reason)
+    with open(os.environ['GITHUB_ENV'],'a') as out:print('LOL_REVIEWED_ONLY=1',file=out)
+    print('::warning::Writer unavailable ('+reason+'). Only source-validated finished copy can proceed.')
   if extension:
    proof=json.loads((root/'operations/build-contract.json').read_text())
    if not all(proof['gates'].get(x,{}).get('verified') is True for x in ['canonicalSourceProduction','secureRuntimeAccess','minimalProductionWorkflow']):raise RuntimeError('Dependent extension held: required pre-build gate unverified')
