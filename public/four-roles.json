@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-13T15:07:22.116423+00:00",
+  "checkedAt": "2026-12-17T06:21:54.069534+00:00",
   "sotLoad": {
-    "version": 13,
-    "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-    "sourceCommit": "851995ab4cbe9990ee1e4eced3e031c134f7e956",
+    "version": 14,
+    "sha256": "e311399f91870fd54527953703ec765c30837f5abe1ebbd4dd4817ffc6446b23",
+    "sourceCommit": "e90ffd1de0d8f985ff114c2915f55379ebf0dcf4",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,16 +13,17 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-13T15:07:13.669498+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49125606419",
-      "trigger": "push",
+      "checkedAt": "2026-12-17T06:21:45.156794+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49991015729",
+      "trigger": "workflow_dispatch",
       "sotLoad": {
-        "version": 13,
-        "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "6e0d2ce164fd6372211bd112a19139b84f1b7547",
-        "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
+        "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
+        "version": 14,
+        "sha256": "e311399f91870fd54527953703ec765c30837f5abe1ebbd4dd4817ffc6446b23",
+        "sourceCommit": "a2e1baa2872379944d3af7b19c97098b0500c280",
+        "trigger": "workflow_dispatch"
       },
-      "runtimeVerified": false,
+      "runtimeVerified": true,
       "unattendedExecution": false,
       "automaticOriginProof": {
         "verified": false
@@ -30,2288 +31,560 @@
       "verified": false,
       "status": "failed",
       "findings": [
-        "HTTP Error 401: Unauthorized"
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback"
       ],
-      "outcome": "publication-failed",
-      "runtimeHealth": "unknown",
-      "queueProgress": null,
-      "operationalStatus": "publication-failed",
-      "fresh": false,
-      "expiresAt": "2026-12-13T15:37:13.669498+00:00",
+      "outcome": "no-eligible-content",
+      "runtimeHealth": "running",
+      "queueProgress": {
+        "checkedAt": "2026-12-17T06:21:45.156794+00:00",
+        "runtimeState": "running",
+        "publicationOutcome": "no-eligible-content",
+        "feedsChecked": 7,
+        "feedsHealthy": 5,
+        "feedItemsParsed": 110,
+        "feedErrors": [
+          {
+            "sourceId": "mansion-global",
+            "reason": "HTTP 404"
+          },
+          {
+            "sourceId": "christies-property",
+            "reason": "DTD/entity declarations rejected"
+          }
+        ],
+        "sourceDispositions": [
+          {
+            "sourceId": "sothebys-property",
+            "itemsParsed": 10,
+            "parseRejected": 0,
+            "dispositions": {
+              "candidate-admitted": 1,
+              "not-individual-property": 4,
+              "already-published": 1,
+              "outside-lookback": 4
+            }
+          },
+          {
+            "sourceId": "robb-property",
+            "itemsParsed": 10,
+            "parseRejected": 0,
+            "dispositions": {
+              "not-individual-property": 3,
+              "candidate-admitted": 7
+            }
+          },
+          {
+            "sourceId": "mansion-global",
+            "itemsParsed": 0,
+            "parseRejected": 0,
+            "dispositions": {}
+          },
+          {
+            "sourceId": "christies-property",
+            "itemsParsed": 0,
+            "parseRejected": 0,
+            "dispositions": {}
+          },
+          {
+            "sourceId": "google-luxury",
+            "itemsParsed": 30,
+            "parseRejected": 0,
+            "dispositions": {
+              "discovery-original-link-required": 30
+            }
+          },
+          {
+            "sourceId": "google-waterfront",
+            "itemsParsed": 30,
+            "parseRejected": 0,
+            "dispositions": {
+              "discovery-original-link-required": 30
+            }
+          },
+          {
+            "sourceId": "countrylife-property",
+            "itemsParsed": 30,
+            "parseRejected": 0,
+            "dispositions": {
+              "candidate-admitted": 4,
+              "not-individual-property": 7,
+              "already-published": 1,
+              "outside-lookback": 18
+            }
+          }
+        ],
+        "newCandidatesDiscovered": 0,
+        "candidatesConsidered": 25,
+        "inScopeQueueCandidates": 0,
+        "attemptedThisRun": 0,
+        "skippedThisRun": 25,
+        "outcomes": {
+          "not-individual-property": 1,
+          "deferred-writer-access": 24
+        },
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
+        "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
+        "candidateChecks": [
+          {
+            "sourceUrl": "https://robbreport.com/shelter/art-collectibles/renaissance-church-facade-spain-reward-1238834153",
+            "sourceId": "robb-property",
+            "title": "A Man Who Discovered a Renaissance Church Facade in His House Will Get Over $1 Million",
+            "collection": "mansions",
+            "outcome": "not-individual-property",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "Cached art/news item is outside the individual-property feature scope",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.sothebysrealty.com/extraordinary-living-blog/inside-the-lucy-drexel-dahlgren-house-in-manhattan",
+            "sourceId": "sothebys-property",
+            "title": "Inside the Lucy Drexel Dahlgren House in Manhattan",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/billionaire-sam-arnaout-australian-estate-lists-1238912871",
+            "sourceId": "robb-property",
+            "title": "A Billionaire Lists His 119-Acre Australian Wine Country Estate for $16.3 Million",
+            "collection": "acreage",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/labelle-tadler-house-long-island-new-york-1238912878",
+            "sourceId": "robb-property",
+            "title": "This 1940s Long Island Cottage Has Been Transformed Into a Chic Coastal Sanctuary",
+            "collection": "waterfront",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/inside-18-million-sea-ranch-lakes-florida-home-1238913536",
+            "sourceId": "robb-property",
+            "title": "This $18 Million Florida Mansion Has a Marble Interior and a Prime Spot on the Intracoastal",
+            "collection": "ranches",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/pierre-cartier-manhattan-townhouse-1238903188",
+            "sourceId": "robb-property",
+            "title": "A Manhattan Townhouse Once Owned by Pierre Cartier Lists for $65 Million",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/alan-jay-wildstein-penthouse-south-florida-1238911223",
+            "sourceId": "robb-property",
+            "title": "This $17 Million Penthouse at Miami\u2019s Porsche Design Tower Comes With a 4-Car Sky Garage",
+            "collection": "penthouses",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/home-design/dan-fink-upper-east-side-home-tour-1238901710",
+            "sourceId": "robb-property",
+            "title": "How Interior Designer Dan Fink Added History and Grandeur to a New Upper East Side Home",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/home-design/two-fold-minnesota-home-design-1238911741",
+            "sourceId": "robb-property",
+            "title": "Inside a Playful Minnesota Home With a Secret Soundproof Room for Whiskey and Tunes",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.countrylife.co.uk/property/a-family-home-that-with-moat-and-drawbridge-that-was-designed-by-a-pupil-of-christopher-wren",
+            "sourceId": "countrylife-property",
+            "title": "This family home with moat and drawbridge was designed by a pupil of Sir Christopher Wren",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.countrylife.co.uk/property/a-palatial-victorian-home-with-one-of-the-greatest-roof-terraces-weve-seen-in-years",
+            "sourceId": "countrylife-property",
+            "title": "An exquisite family home with a grandstand view of one of the greatest engineering marvels of the Victorian era",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.countrylife.co.uk/property/northern-england/an-immaculate-home-amid-an-idyllic-english-landscape",
+            "sourceId": "countrylife-property",
+            "title": "A classic country house dream for sale: An immaculate home in an idyllic English landscape",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
+            "sourceId": "countrylife-property",
+            "title": "A classic Georgian mansion for sale, with orchard, billiard room and an outstanding cantilevered staircase",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
+            "sourceId": "robb-property",
+            "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/home-design/lists/bauhaus-style-furnishings-1238871679",
+            "sourceId": "robb-property",
+            "title": "5 Bauhaus Furnishings That Bring Crisp Modernist Lines Into Your Home",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909",
+            "sourceId": "robb-property",
+            "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/focker-in-law-house-new-york-westchester-county-1238891061",
+            "sourceId": "robb-property",
+            "title": "A New York House Featured in \u2018Focker In-Law\u2019 Lists for $10 Million",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/buccaneers-co-owner-joel-glazer-buys-palm-beach-house-1238896639",
+            "sourceId": "robb-property",
+            "title": "Tampa Bay Buccaneers Co-Owner Joel Glazer Paid $68 Million for an Oceanfront Home in Palm Beach",
+            "collection": "waterfront",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/381-warren-street-brookline-ma-lists-1238881871",
+            "sourceId": "robb-property",
+            "title": "A Boston-Area Estate With Two Pools and a Tennis Court Lists for $23 Million",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/abbe-lane-house-bel-air-1238899429",
+            "sourceId": "robb-property",
+            "title": "Midcentury Siren Abbe Lane\u2019s Longtime Bel Air Home Lists for $26 Million",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 5,
+            "checks": 5,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/706-summit-cove-palm-desert-ca-1238899224",
+            "sourceId": "robb-property",
+            "title": "Inside a $62 Million Palm Desert Mansion With a Shark-Filled Aquarium at the Center",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/warren-buffett-property-portfolio-1238898083",
+            "sourceId": "robb-property",
+            "title": "Inside Warren Buffett\u2019s Surprisingly Modest Real Estate Portfolio",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/architect-cloud-house-london-home-1238904690",
+            "sourceId": "robb-property",
+            "title": "An Architect\u2019s Playful Pink London Home Lists for $3.2 Million",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/mark-wahlberg-villa-skyfall-james-bond-1238904773",
+            "sourceId": "robb-property",
+            "title": "Mark Wahlberg Linked to the Record-Breaking $59.5 Million Sale of a James Bond\u2013Inspired Florida Estate",
+            "collection": "mansions",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/thierry-henry-penthouse-new-york-manhattan-1238904386",
+            "sourceId": "robb-property",
+            "title": "Soccer Star Thierry Henry\u2019s Triplex Penthouse in N.Y.C. Fetched $23.5 Million",
+            "collection": "penthouses",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 4,
+            "checks": 4,
+            "nextAttemptAt": null,
+            "reason": "Writer API unavailable. Only validated prewritten features can proceed.",
+            "duplicateOfArticleSlug": null
+          }
+        ]
+      },
+      "operationalStatus": "no-eligible-content",
+      "fresh": true,
+      "expiresAt": "2026-12-17T06:51:45.156794+00:00",
       "green": false
     },
     "visual": {
-      "schemaVersion": 1,
-      "site": "loveourlistings.com",
       "role": "visual",
-      "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-13T15:00:27.148Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124832197",
-      "trigger": "workflow_dispatch",
-      "runtimeVerified": true,
-      "unattendedExecution": true,
-      "automaticOriginProof": {
-        "verified": true,
-        "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124751043"
-      },
-      "sotLoad": {
-        "version": 13,
-        "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "d0048f4b5c071d3a1d016bb1d4f86d6f53be2462",
-        "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
-      },
-      "checks": [
-        {
-          "page": "home",
-          "url": "https://www.loveourlistings.com/",
-          "viewport": "desktop",
-          "width": 1440,
-          "height": 1000,
-          "findings": [],
-          "http": 200,
-          "topScreenshot": "desktop-home-top.jpg",
-          "metrics": {
-            "title": "Love Our Listings | Luxury Homes, People & Places",
-            "h1": "The latest",
-            "canonical": "https://www.loveourlistings.com/",
-            "description": "Explore extraordinary homes, waterfront living, country estates, interesting people and thoughtful design in the Love Our Listings luxury property magazine.",
-            "ogTitle": "Love Our Listings | Luxury Homes, People & Places",
-            "ogDescription": "Explore extraordinary homes, waterfront living, country estates, interesting people and thoughtful design in the Love Our Listings luxury property magazine.",
-            "ogImage": "https://www.loveourlistings.com/images/love-listings-share-v4.jpg",
-            "twitterTitle": "Love Our Listings | Luxury Homes, People & Places",
-            "twitterDescription": "Explore extraordinary homes, waterfront living, country estates, interesting people and thoughtful design in the Love Our Listings luxury property magazine.",
-            "twitterImage": "https://www.loveourlistings.com/images/love-listings-share-v4.jpg",
-            "favicon": "https://www.loveourlistings.com/favicon.png",
-            "overflow": false,
-            "visibleImages": [
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/45bb6ea32830bb7330a6.jpg",
-                "alt": "Wooden terrace with planted pots and a Mediterranean view",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  775,
-                  436
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  14,
-                  19
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/669efbb41f1b5a408a42.jpg",
-                "alt": "Log lodge and stone chimney framed by lawn and trees at Green Valley Ranch",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  170,
-                  96
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  14,
-                  19
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/ef128996f116025bcff4.jpg",
-                "alt": "Mature trees frame a stone house and sheltered entrance above a broad drive in Napa",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  170,
-                  96
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  14,
-                  19
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/0d0a3dcf37c2ed8f82ff.jpg",
-                "alt": "Hydrangeas and lawn border the long porch of a shingled house with a railed rooftop lookout",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  170,
-                  96
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  14,
-                  19
-                ],
-                "fit": "contain"
-              }
-            ],
-            "captionFontSizes": [
-              12,
-              12,
-              12,
-              12
-            ],
-            "bodyFontSizes": [
-              16
-            ]
-          },
-          "screenshot": "desktop-home.jpg",
-          "screenshotSha256": "17c7a43828ea7383a913d537921d688cff23b52673828ca889b98c5b1907b3f5"
-        },
-        {
-          "page": "journal",
-          "url": "https://www.loveourlistings.com/journal/",
-          "viewport": "desktop",
-          "width": 1440,
-          "height": 1000,
-          "findings": [],
-          "http": 200,
-          "metrics": {
-            "title": "The Journal | Love Our Listings",
-            "h1": "The journal.",
-            "canonical": "https://www.loveourlistings.com/journal/",
-            "description": "Original Love Our Listings features on distinctive homes, design and places, with publication dates and source links.",
-            "ogTitle": "The Journal | Love Our Listings",
-            "ogDescription": "Original Love Our Listings features on distinctive homes, design and places, with publication dates and source links.",
-            "ogImage": "https://www.loveourlistings.com/images/journal/the-journal-share.png",
-            "twitterTitle": "The Journal | Love Our Listings",
-            "twitterDescription": "Original Love Our Listings features on distinctive homes, design and places, with publication dates and source links.",
-            "twitterImage": "https://www.loveourlistings.com/images/journal/the-journal-share.png",
-            "favicon": "https://www.loveourlistings.com/favicon.png",
-            "overflow": false,
-            "visibleImages": [
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/45bb6ea32830bb7330a6.jpg",
-                "alt": "Wooden terrace with planted pots and a Mediterranean view",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  1090,
-                  613
-                ],
-                "fit": "cover"
-              }
-            ],
-            "captionFontSizes": [],
-            "bodyFontSizes": []
-          },
-          "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "276bf43809fd2aeab227573baa585193b8169f0b655da549e324ab2eef5581a6"
-        },
-        {
-          "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-12-8fb030362f/",
-          "viewport": "desktop",
-          "width": 1440,
-          "height": 1000,
-          "findings": [],
-          "http": 200,
-          "metrics": {
-            "title": "We Love This Listing: Monaco\u2019s L\u2019Exotique penthouse has more terrace than interior space | Love Our Listings",
-            "h1": "We Love This Listing: Monaco\u2019s L\u2019Exotique penthouse has more terrace than interior space",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-12-8fb030362f/",
-            "description": "Izadora Realty asks \u20ac36 million for the four-bedroom Jardin Exotique penthouse, where 426 square metres of terraces surround 267 square metres of living space.",
-            "ogTitle": "We Love This Listing: Monaco\u2019s L\u2019Exotique penthouse has more terrace than interior space | Love Our Listings",
-            "ogDescription": "Izadora Realty asks \u20ac36 million for the four-bedroom Jardin Exotique penthouse, where 426 square metres of terraces surround 267 square metres of living space.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/45bb6ea32830bb7330a6.jpg",
-            "twitterTitle": "We Love This Listing: Monaco\u2019s L\u2019Exotique penthouse has more terrace than interior space | Love Our Listings",
-            "twitterDescription": "Izadora Realty asks \u20ac36 million for the four-bedroom Jardin Exotique penthouse, where 426 square metres of terraces surround 267 square metres of living space.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/45bb6ea32830bb7330a6.jpg",
-            "favicon": "https://www.loveourlistings.com/favicon.png",
-            "overflow": false,
-            "visibleImages": [
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "Love Our Listings",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  42,
-                  54
-                ],
-                "fit": "fill"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/210252feed5f93c8915c.jpg",
-                "alt": "Unfurnished living area opening onto the seaward terrace",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  537,
-                  302
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/6938a685b71ae8b18053.jpg",
-                "alt": "Full-width glazed doors looking out to the terrace",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  537,
-                  302
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/e44ee9645ab2c7588f00.jpg",
-                "alt": "Wood-fronted cabinets and counter in the penthouse kitchen",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  537,
-                  302
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/d1c836c3a12f240d2145.jpg",
-                "alt": "Private rooftop pool beside a pergola with the hillside behind it",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  537,
-                  302
-                ],
-                "fit": "contain"
-              }
-            ],
-            "captionFontSizes": [],
-            "bodyFontSizes": []
-          },
-          "articleHero": {
-            "src": "/images/source-properties/45bb6ea32830bb7330a6.jpg",
-            "width": 1600,
-            "height": 900,
-            "alt": "Wooden terrace with planted pots and a Mediterranean view"
-          },
-          "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "b4ca45d869a31d9c254e80eab36801b7994711b2670a3bb5e6dbf62195aec8b7",
-          "bodyTextMetrics": [
-            {
-              "fontSize": 16,
-              "lineHeight": "normal",
-              "textLength": 368
-            }
-          ],
-          "bodyScreenshot": "desktop-article-body.jpg"
-        },
-        {
-          "page": "home",
-          "url": "https://www.loveourlistings.com/",
-          "viewport": "phone",
-          "width": 390,
-          "height": 844,
-          "findings": [],
-          "http": 200,
-          "topScreenshot": "phone-home-top.jpg",
-          "metrics": {
-            "title": "Love Our Listings | Luxury Homes, People & Places",
-            "h1": "The latest",
-            "canonical": "https://www.loveourlistings.com/",
-            "description": "Explore extraordinary homes, waterfront living, country estates, interesting people and thoughtful design in the Love Our Listings luxury property magazine.",
-            "ogTitle": "Love Our Listings | Luxury Homes, People & Places",
-            "ogDescription": "Explore extraordinary homes, waterfront living, country estates, interesting people and thoughtful design in the Love Our Listings luxury property magazine.",
-            "ogImage": "https://www.loveourlistings.com/images/love-listings-share-v4.jpg",
-            "twitterTitle": "Love Our Listings | Luxury Homes, People & Places",
-            "twitterDescription": "Explore extraordinary homes, waterfront living, country estates, interesting people and thoughtful design in the Love Our Listings luxury property magazine.",
-            "twitterImage": "https://www.loveourlistings.com/images/love-listings-share-v4.jpg",
-            "favicon": "https://www.loveourlistings.com/favicon.png",
-            "overflow": false,
-            "visibleImages": [
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/45bb6ea32830bb7330a6.jpg",
-                "alt": "Wooden terrace with planted pots and a Mediterranean view",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  350,
-                  197
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  14,
-                  19
-                ],
-                "fit": "contain"
-              }
-            ],
-            "captionFontSizes": [
-              12
-            ],
-            "bodyFontSizes": [
-              16
-            ]
-          },
-          "screenshot": "phone-home.jpg",
-          "screenshotSha256": "11c8c4d0a6625d61d5e5f923e503e5c99ee94cdeabde8b1252b63be82a6f89f2"
-        },
-        {
-          "page": "journal",
-          "url": "https://www.loveourlistings.com/journal/",
-          "viewport": "phone",
-          "width": 390,
-          "height": 844,
-          "findings": [],
-          "http": 200,
-          "metrics": {
-            "title": "The Journal | Love Our Listings",
-            "h1": "The journal.",
-            "canonical": "https://www.loveourlistings.com/journal/",
-            "description": "Original Love Our Listings features on distinctive homes, design and places, with publication dates and source links.",
-            "ogTitle": "The Journal | Love Our Listings",
-            "ogDescription": "Original Love Our Listings features on distinctive homes, design and places, with publication dates and source links.",
-            "ogImage": "https://www.loveourlistings.com/images/journal/the-journal-share.png",
-            "twitterTitle": "The Journal | Love Our Listings",
-            "twitterDescription": "Original Love Our Listings features on distinctive homes, design and places, with publication dates and source links.",
-            "twitterImage": "https://www.loveourlistings.com/images/journal/the-journal-share.png",
-            "favicon": "https://www.loveourlistings.com/favicon.png",
-            "overflow": false,
-            "visibleImages": [
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  42,
-                  54
-                ],
-                "fit": "fill"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/45bb6ea32830bb7330a6.jpg",
-                "alt": "Wooden terrace with planted pots and a Mediterranean view",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  342,
-                  192
-                ],
-                "fit": "cover"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/669efbb41f1b5a408a42.jpg",
-                "alt": "Log lodge and stone chimney framed by lawn and trees at Green Valley Ranch",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  342,
-                  192
-                ],
-                "fit": "cover"
-              }
-            ],
-            "captionFontSizes": [],
-            "bodyFontSizes": []
-          },
-          "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "395e5157c1cbcc091f580e29abe23f038e5d4c9b2f09e4ca111293971c7b4657"
-        },
-        {
-          "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-12-8fb030362f/",
-          "viewport": "phone",
-          "width": 390,
-          "height": 844,
-          "findings": [],
-          "http": 200,
-          "metrics": {
-            "title": "We Love This Listing: Monaco\u2019s L\u2019Exotique penthouse has more terrace than interior space | Love Our Listings",
-            "h1": "We Love This Listing: Monaco\u2019s L\u2019Exotique penthouse has more terrace than interior space",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-12-8fb030362f/",
-            "description": "Izadora Realty asks \u20ac36 million for the four-bedroom Jardin Exotique penthouse, where 426 square metres of terraces surround 267 square metres of living space.",
-            "ogTitle": "We Love This Listing: Monaco\u2019s L\u2019Exotique penthouse has more terrace than interior space | Love Our Listings",
-            "ogDescription": "Izadora Realty asks \u20ac36 million for the four-bedroom Jardin Exotique penthouse, where 426 square metres of terraces surround 267 square metres of living space.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/45bb6ea32830bb7330a6.jpg",
-            "twitterTitle": "We Love This Listing: Monaco\u2019s L\u2019Exotique penthouse has more terrace than interior space | Love Our Listings",
-            "twitterDescription": "Izadora Realty asks \u20ac36 million for the four-bedroom Jardin Exotique penthouse, where 426 square metres of terraces surround 267 square metres of living space.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/45bb6ea32830bb7330a6.jpg",
-            "favicon": "https://www.loveourlistings.com/favicon.png",
-            "overflow": false,
-            "visibleImages": [
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "Love Our Listings",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  42,
-                  54
-                ],
-                "fit": "fill"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/210252feed5f93c8915c.jpg",
-                "alt": "Unfurnished living area opening onto the seaward terrace",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  342,
-                  192
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/6938a685b71ae8b18053.jpg",
-                "alt": "Full-width glazed doors looking out to the terrace",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  342,
-                  192
-                ],
-                "fit": "contain"
-              }
-            ],
-            "captionFontSizes": [],
-            "bodyFontSizes": []
-          },
-          "articleHero": {
-            "src": "/images/source-properties/45bb6ea32830bb7330a6.jpg",
-            "width": 1600,
-            "height": 900,
-            "alt": "Wooden terrace with planted pots and a Mediterranean view"
-          },
-          "screenshot": "phone-article.jpg",
-          "screenshotSha256": "0c27f19975297bbddac8c65b7ef58e4537364c1554cfa4c81dacbe4e6ff39985",
-          "bodyTextMetrics": [
-            {
-              "fontSize": 16,
-              "lineHeight": "normal",
-              "textLength": 368
-            }
-          ],
-          "bodyScreenshot": "phone-article-body.jpg"
-        }
-      ],
-      "findings": [
-        "published-archive/we-love-beach-properties-2026-11-24-fa9163f778: native-below1600x900",
-        "published-archive/we-love-penthouses-2026-11-18-4317cc04a6: nonstandard1600x900-output"
-      ],
+      "status": "missing",
       "verified": false,
-      "status": "failed",
-      "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
-      "article": {
-        "slug": "we-love-penthouses-2026-12-12-8fb030362f",
-        "publishedAt": "2026-12-12T12:41:38-07:00",
-        "image": "/images/source-properties/45bb6ea32830bb7330a6.jpg"
-      },
-      "archiveImageChecks": [
-        {
-          "slug": "we-love-penthouses-2026-12-12-8fb030362f",
-          "image": "/images/source-properties/45bb6ea32830bb7330a6.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-ranches-2026-08-25-3edaf60df8",
-          "image": "/images/source-properties/669efbb41f1b5a408a42.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-08-a943633440",
-          "image": "/images/source-properties/0d0a3dcf37c2ed8f82ff.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-01-8ef888582e",
-          "image": "/images/source-properties/ef128996f116025bcff4.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-01-5fecba7129",
-          "image": "/images/source-properties/8c37bcf7947a29642936.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-07-9ccaabb1bd",
-          "image": "/images/source-properties/f87bf76e7c2cfdfd4a1f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-11-d6645b93c3",
-          "image": "/images/source-properties/ae50b53a5609daf8e8bf.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-04-958bc2a47a",
-          "image": "/images/source-properties/2a4e1c35ac98d1da16ad.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-09-0053a6228e",
-          "image": "/images/source-properties/de5038ca3d6985194a76.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-09-e4dc6bc308",
-          "image": "/images/source-properties/ffe43cc92476c01cb065.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-03-85ecf0be21",
-          "image": "/images/source-properties/729844db2782ee493af1.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-10-5cd68aad3b",
-          "image": "/images/source-properties/c4ca1e2b5c08686c92e4.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-09-0dcc339e62",
-          "image": "/images/source-properties/197bbb0e48248b40c53f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-10-e533a1a7f9",
-          "image": "/images/source-properties/8df9fac341a7fb58acc9.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-03-1390dfc0b6",
-          "image": "/images/source-properties/dfe9778dda4b677290ae.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-08-bbc62bdd19",
-          "image": "/images/source-properties/618681d64040ae86823a.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-01-40e3816fbd",
-          "image": "/images/source-properties/91152bc7566bd6ea11db.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-04-adaa680da1",
-          "image": "/images/source-properties/4e6bcdcdd62029040217.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-11-96b4f617e8",
-          "image": "/images/source-properties/6d8a9e4eefd8e7657b89.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-09-ab3fe5b141",
-          "image": "/images/source-properties/f96de2e2e90edcf75688.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-08-62773a687a",
-          "image": "/images/source-properties/dc31c2117c33b45919de.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-09-c141c27fc9",
-          "image": "/images/source-properties/6f8fbedcbe1f83207496.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-10-7883ceaf8d",
-          "image": "/images/source-properties/19cb1652dfd7212d56a8.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-12-09-ea8d3e66d2",
-          "image": "/images/source-properties/3188c4fd778e044aec65.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-ranches-2026-12-09-d0fdc9b7b5",
-          "image": "/images/source-properties/34c8bc2e3bddc85a0c7c.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-03-23769f4549",
-          "image": "/images/source-properties/7842728e05839a4d387d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-08-226e9988d2",
-          "image": "/images/source-properties/20a8216eba22a6b54089.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-08-8fd217ed2c",
-          "image": "/images/source-properties/a8c9382f50dcc761e98a.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-12-08-1e4b0585b7",
-          "image": "/images/source-properties/f38c20177201a1ebeefb.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-02-3a697bb407",
-          "image": "/images/source-properties/233e9fc7a415c26b47a8.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-08-da648faf48",
-          "image": "/images/source-properties/320077af2acf228750a4.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-04-af587b17ec",
-          "image": "/images/source-properties/ab376e21e3354a50dd94.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-09-4af9817723",
-          "image": "/images/source-properties/0d8197d71115b46f803a.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-03-3a09bb5426",
-          "image": "/images/source-properties/7d8ff474a2a12154a0e3.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-04-53679392c1",
-          "image": "/images/source-properties/88a44b444c0af461457d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-03-931f94e587",
-          "image": "/images/source-properties/c0e7e181aa32ebf503c1.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-ranches-2026-12-06-d89cd675c7",
-          "image": "/images/source-properties/ff91a59baee833a2cb80.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-03-8282947212",
-          "image": "/images/source-properties/f9770f329edb70706f93.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-07-8183b404bd",
-          "image": "/images/source-properties/e1223f62a381833f0b11.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-06-218d8a8f66",
-          "image": "/images/source-properties/9cf7f93dc10dff3a676b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-07-3c59381d35",
-          "image": "/images/source-properties/086d80d706e807a22c2a.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-04-c683df35ec",
-          "image": "/images/source-properties/ea9e76e7f43e050cbddd.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-04-7264513bb0",
-          "image": "/images/source-properties/82c19b2d58e69e052fd2.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-01-9e886fad96",
-          "image": "/images/source-properties/f611c8fa2e575a4da27b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-12-07-44dad8313b",
-          "image": "/images/editorial-illustrations/owner-44dad8313b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-ranches-2026-12-07-de4dbe78ff",
-          "image": "/images/editorial-illustrations/owner-de4dbe78ff.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-07-f047dd6a58",
-          "image": "/images/editorial-illustrations/owner-f047dd6a58.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-05-01-06d52ddd38",
-          "image": "/images/editorial-illustrations/owner-06d52ddd38.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-09-21-b0ea25b8b5",
-          "image": "/images/editorial-illustrations/owner-b0ea25b8b5.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-09-21-daf8ada763",
-          "image": "/images/editorial-illustrations/owner-daf8ada763.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-23-83b287e2cf",
-          "image": "/images/source-properties/10c9df8b6ec50c94ab79.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-ranches-2026-11-30-16b44e8d30",
-          "image": "/images/source-properties/7599456c11891f48cfdb.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-02-64b7a51629",
-          "image": "/images/source-properties/1549ad15c7a6ffe5988d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-03-bbbfeb9786",
-          "image": "/images/source-properties/727a2910d22e90feb711.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-04-1ca7b00ba0",
-          "image": "/images/source-properties/fb490713aec502ad3fb2.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-05-ec042d7517",
-          "image": "/images/source-properties/4e0ff65da4f7b3993e3d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-11-30-8b89c2abae",
-          "image": "/images/source-properties/cc719a04fbb23e3f9479.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-12-03-21c1357007",
-          "image": "/images/source-properties/0a752a43d6159824f155.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-06-29ddd0875e",
-          "image": "/images/source-properties/01c0db5a4531bc97ffca.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-12-04-05a31b5754",
-          "image": "/images/source-properties/f559ed3533abd307d809.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-04-55dba51ced",
-          "image": "/images/source-properties/b16dc51d49102a7ce845.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-12-04-6dc18aede7",
-          "image": "/images/source-properties/5dc4e75b0eb38700ca03.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-01-42f57c509a",
-          "image": "/images/source-properties/6be2f89e600deb6d1a7d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-12-04-eb9814d4d2",
-          "image": "/images/source-properties/a2bdecaafe13c112b3ae.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-01-7a12006eaa",
-          "image": "/images/source-properties/0f197c7692ac8cf014d6.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-03-912ead0682",
-          "image": "/images/source-properties/fc5e4c296d5b308a65c9.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-03-d3f92f701a",
-          "image": "/images/source-properties/11ee0dbff2ab69f3e792.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-12-04-98c5f8382a",
-          "image": "/images/source-properties/e50dc226b2bb48d451ab.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-01-5f2f782afa",
-          "image": "/images/source-properties/7cedd4b614a0d10fe035.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-03-9de01823d6",
-          "image": "/images/source-properties/70784cc54ea64e6464d0.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-29-10d5aa3091",
-          "image": "/images/source-properties/64100700b274eceef6e0.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-12-02-f98806325a",
-          "image": "/images/source-properties/6d85676b972b3a0e425b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-12-03-f0e0b2d229",
-          "image": "/images/source-properties/f41186dfe4e6495ed207.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-23-63dd464821",
-          "image": "/images/source-properties/c4365777a484cba9223b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-26-f7f00738fe",
-          "image": "/images/source-properties/ede8bbde831fa0aac4fa.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-26-517ccc2c8c",
-          "image": "/images/source-properties/32b0fc2c47c2cc5359dd.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-12-01-8f271b13ac",
-          "image": "/images/source-properties/2d182978061ec263e98e.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-26-05e8ec7f4b",
-          "image": "/images/source-properties/65ec308164dd14cd0f0b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-01-4b9d30f213",
-          "image": "/images/source-properties/e7653d62469210fda576.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-02-8798e1e4f8",
-          "image": "/images/source-properties/f682f2e7866b240673da.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-01-682c2a0ba9",
-          "image": "/images/source-properties/b82088d5bef449d4d421.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-30-4c4aa2bb0a",
-          "image": "/images/source-properties/337eb6274692562e2cc9.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-19-b214dcec49",
-          "image": "/images/source-properties/98fcfb3b23d7ab91ef9a.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-26-a67a7dae47",
-          "image": "/images/source-properties/f3cbbef98d0494e61533.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-30-129fa857a2",
-          "image": "/images/source-properties/cfafc79fe79f7f4fe942.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-29-a0972b677f",
-          "image": "/images/source-properties/f3f01aa91c9850a23b85.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-02-5ab0bdf285",
-          "image": "/images/source-properties/d7776147c95978b0b5a9.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-30-e2f011bcda",
-          "image": "/images/source-properties/32f559628236fcc4217f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-23-0cf7c4376b",
-          "image": "/images/source-properties/07b5b4571890337bea26.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-30-aee45f5007",
-          "image": "/images/source-properties/0c60d1f40179f6a300b2.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-01-488599b32c",
-          "image": "/images/source-properties/5dc4e75b0eb38700ca03.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-30-4dc288d713",
-          "image": "/images/source-properties/d5e2f39560939e636631.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-23-c4519b048c",
-          "image": "/images/source-properties/4aab39163dc5ab848a09.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-ranches-2026-11-30-cfc42f4d0b",
-          "image": "/images/source-properties/06787ce3da0870c4453d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-12-01-7f65089c2e",
-          "image": "/images/source-properties/32336717a24ff8f6fc2c.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-19-970ec155ac",
-          "image": "/images/source-properties/e850b94c16a58456125f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-30-01d5762463",
-          "image": "/images/source-properties/6ea46c4ff27254cc65da.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-23-de8d2d8efb",
-          "image": "/images/source-properties/15ff5413a9de2f39bdb1.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-25-210f2df099",
-          "image": "/images/source-properties/f101612c0baf2403a41a.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-29-e88964c099",
-          "image": "/images/source-properties/83b7dd7fa2c611a12ed6.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-11-23-6af9432ec4",
-          "image": "/images/source-properties/4f3135725613aebab2b7.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-30-1c062dd78d",
-          "image": "/images/source-properties/baecfacca8a733b8b273.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-25-a083e187bb",
-          "image": "/images/source-properties/4ff12edaa15a94e34ff6.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-27-7e6cc4dada",
-          "image": "/images/source-properties/08817015f90f6413929e.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-16-3eb0e3820c",
-          "image": "/images/source-properties/8dcc3490b287b71b00d6.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-16-ea127d367b",
-          "image": "/images/source-properties/c39399d9df48dbbd8878.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-16-cfa5734c60",
-          "image": "/images/source-properties/d6e982a8449f7e405ae2.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-26-d2f05d7f6a",
-          "image": "/images/source-properties/9d66372438eb91dfacaf.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-28-4e506f7557",
-          "image": "/images/source-properties/b1b0e711741f0b01102a.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-25-bc406acfe0",
-          "image": "/images/source-properties/2ca3aedc89d3453f0f2d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-23-9c0b10a9c3",
-          "image": "/images/source-properties/884c3d3d9ba8234a734b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-20-c9d5b16143",
-          "image": "/images/source-properties/95343082c54084bf94cb.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-23-379e7bd90f",
-          "image": "/images/source-properties/cc9da793bd8119afc45b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-22-c8175e7de0",
-          "image": "/images/source-properties/36798d0aa82390a9144d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-11-16-6a7322bc78",
-          "image": "/images/source-properties/68858d839ada0ff5ff82.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-23-85e97e0c06",
-          "image": "/images/source-properties/efc911f74e6236842fcd.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-28-c95d7b57a3",
-          "image": "/images/source-properties/72681bdd658da85175d6.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-18-0395b3c45b",
-          "image": "/images/source-properties/ea740453950dd297eddc.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-16-bf4ffcf151",
-          "image": "/images/source-properties/1ecda33892e30b58484e.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-11-25-a78790d186",
-          "image": "/images/source-properties/ee707ee7d346e71e2dfe.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-17-8e6c77272f",
-          "image": "/images/source-properties/5b0627026fcabbcb1d23.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-17-8d720899b5",
-          "image": "/images/source-properties/8d0e1347f7e4fae2b956.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-23-4542779a87",
-          "image": "/images/source-properties/d5bb56181855387d367f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-17-7db01dbd00",
-          "image": "/images/source-properties/ad616c79ca5db15c4388.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-18-5d216fdaa7",
-          "image": "/images/source-properties/77a060dfc7868547952c.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-13-e011cfa830",
-          "image": "/images/source-properties/906c7deb210d0531aafe.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-26-b318e3e3bd",
-          "image": "/images/source-properties/131c5077f84beba87ad0.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-16-92207a255d",
-          "image": "/images/source-properties/63d5e14956aa39022064.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-25-f9770bd68c",
-          "image": "/images/source-properties/a35d5895e7835be448fa.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-17-5c5cfcab88",
-          "image": "/images/source-properties/aca750224132f223380f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-26-764933a948",
-          "image": "/images/source-properties/2946863bef8059e1011a.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-12-9c5e7adf7c",
-          "image": "/images/source-properties/c0305cdd7dbf70194ec8.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-20-f069586c6c",
-          "image": "/images/source-properties/5d2fa3cad853fbfe8acf.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-20-26f842e71a",
-          "image": "/images/source-properties/666a58822e4b8a47d5f3.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-20-fb202c9cd6",
-          "image": "/images/source-properties/7ea13e2e5b62a88295ac.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-23-7d26285c6b",
-          "image": "/images/source-properties/8d9c53b62618ee4800d9.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-23-f0e7fa67c6",
-          "image": "/images/source-properties/7f0aa6abf59efd0f7ebb.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-25-6c2ce8e04d",
-          "image": "/images/source-properties/44a8b0b875cbbe3a3dac.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-11-24-fa9163f778",
-          "image": "/images/source-properties/gallery-3a024f048efb841fa9e8.jpg",
-          "width": 1333,
-          "height": 2000,
-          "status": "native-below1600x900"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-15-cd97299284",
-          "image": "/images/source-properties/5267b25651205cf23aaf.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-15-9e2501a917",
-          "image": "/images/source-properties/23950f51631eeec82f2c.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-15-6c46f9fae5",
-          "image": "/images/source-properties/46f5bea99b2f57be8864.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-24-6acd3a4911",
-          "image": "/images/source-properties/81c224b91ee6c98fd6fb.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-11-bd6a15fcba",
-          "image": "/images/source-properties/2bd93d0c488b6d68045e.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-11-6c4dc5905b",
-          "image": "/images/source-properties/e20baea9757159c56d49.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-11-11-88d4142bf4",
-          "image": "/images/source-properties/57490eda162d9b9e1404.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-11-18-4317cc04a6",
-          "image": "/images/source-properties/gallery-81e842f99f748fd903ef.jpg",
-          "width": 2000,
-          "height": 1250,
-          "status": "nonstandard1600x900-output"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-19-583b735553",
-          "image": "/images/source-properties/7919a404a4a861b1550f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-19-fde0102aef",
-          "image": "/images/source-properties/0eecc04f4e0d139a1373.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-19-970be6e912",
-          "image": "/images/source-properties/426a52618a0903873fca.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-ranches-2026-11-19-a0c3223869",
-          "image": "/images/source-properties/82d0ab2706daa05b0f71.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-22-af8aaf75b2",
-          "image": "/images/source-properties/fa09c2ff99b73f04cf8b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-22-3ac6d8b0be",
-          "image": "/images/source-properties/d6260acd071e45b8c59f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-23-2203e06a65",
-          "image": "/images/source-properties/290b0ad62466f2511fc0.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-23-4338c46f5d",
-          "image": "/images/source-properties/f23285b920d48a48cd49.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-09-159f15cf66",
-          "image": "/images/source-properties/42f5f62229db3e48678b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-11-10-1806eae120",
-          "image": "/images/source-properties/0722aa6da995240b4273.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-11-13-5f13fe7638",
-          "image": "/images/source-properties/37a2bd37b9663668720e.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-22-897f4f07f6",
-          "image": "/images/source-properties/a28b61fba83ba68c8a0f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-22-5c6838e128",
-          "image": "/images/source-properties/bb22aa222242040d158d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-22-881afb76ae",
-          "image": "/images/source-properties/ec599750622e25f5d922.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-22-13595f9cd1",
-          "image": "/images/source-properties/407efdd4cdc64cf4fa72.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-17-553eaac949",
-          "image": "/images/source-properties/2fff1c7accaf3f2182a5.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-19-23926db8ce",
-          "image": "/images/source-properties/486cd11e0bdcc4f70182.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-11-8e28ce4fb1",
-          "image": "/images/source-properties/d15edcfe5a665a49b707.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-16-a6ee280ca4",
-          "image": "/images/source-properties/78e767e8dcf83006aff3.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-20-ada6ac957b",
-          "image": "/images/source-properties/d71ae1a5737d4caab12b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-11-12-fa9163f778",
-          "image": "/images/source-properties/20a63e4207f62c4e792f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-13-0b57b9d505",
-          "image": "/images/source-properties/9ad31c02305a2aebbce0.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-13-54390c78a4",
-          "image": "/images/source-properties/d25ac05dc422a363c5d8.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-15-1955c17e27",
-          "image": "/images/source-properties/f6f1c9f82c3226ab6f01.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-11-20-7c9564df05",
-          "image": "/images/source-properties/8f5d8480ad6059548071.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-21-478bbcdd42",
-          "image": "/images/source-properties/6c7ef0a573985ea8de88.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-19-5c3069b40c",
-          "image": "/images/source-properties/57879b27ab73590233c3.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-12-c01394732c",
-          "image": "/images/source-properties/af3d58a7fd7f1a3d0130.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-penthouses-2026-11-19-9d290edaa5",
-          "image": "/images/source-properties/5cc6750930fbce908613.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-18-ca7a1d2747",
-          "image": "/images/source-properties/277aa7c409c8ddcf91d3.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-ranches-2026-11-11-0fcb4f734c",
-          "image": "/images/source-properties/c4461ec8440c731d4a3d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-20-28a81bc628",
-          "image": "/images/source-properties/5ee7a4d0a0c1493d4e9f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-13-04c032fb3d",
-          "image": "/images/source-properties/c962d6ac269eddf9ecd6.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-beach-properties-2026-11-16-14a06b730d",
-          "image": "/images/source-properties/951b87355a3db3055628.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-08-9ab7957e25",
-          "image": "/images/source-properties/befb1915bb0be7765272.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-08-59f8456f52",
-          "image": "/images/source-properties/cd6c3bf30913459aa85d.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-08-7748b54d93",
-          "image": "/images/source-properties/f1b4cf741e5456cb18e5.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-08-909971b582",
-          "image": "/images/source-properties/01cc84132d7651368789.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-13-4a485f0379",
-          "image": "/images/source-properties/46aa6c3473aa72548f55.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-15-0dff8ab901",
-          "image": "/images/source-properties/d8bd8f55c6185ce92e0e.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-13-127895cafc",
-          "image": "/images/source-properties/ebd9c1483bc016bb3562.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-19-ec8d86580f",
-          "image": "/images/source-properties/41f7111c3a11ec1cfa1f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-15-7ac28f3ffe",
-          "image": "/images/source-properties/12baa537122f5e825584.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-17-13c5661a85",
-          "image": "/images/source-properties/b9bd40c75140ea17771f.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-16-fbccdb4f6f",
-          "image": "/images/source-properties/a022052e7c57d8583fae.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-18-e5ae1563ae",
-          "image": "/images/source-properties/ed4b6100cd0cbf01550b.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-18-319e5cb129",
-          "image": "/images/source-properties/a4269d28f4157d8098f0.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-18-7fa885f1e5",
-          "image": "/images/source-properties/e0d3a4f31946a6117fdc.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-05-3d809cf682",
-          "image": "/images/source-properties/79692f51d06530c6a1aa.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-waterfront-2026-11-07-2cea22a9c6",
-          "image": "/images/source-properties/f5d39603307f7bcb7a15.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-17-b495434620",
-          "image": "/images/source-properties/8b7e6e665d71dc1487a0.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-16-0cdc22e539",
-          "image": "/images/source-properties/468298618fa9e7751ca9.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-12-7a94903e2a",
-          "image": "/images/editorial-illustrations/repair-tarkenton-v1.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        }
-      ],
-      "artifactId": 16680945841,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124832197/artifacts/16681050516",
-      "fresh": true,
-      "expiresAt": "2026-12-13T15:30:27.148000+00:00",
+      "cause": "No actual role receipt",
+      "fresh": false,
+      "expiresAt": null,
       "green": false
     },
     "supervisor": {
-      "schemaVersion": 1,
-      "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-13T15:00:08.271030+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124836041",
-      "trigger": "workflow_dispatch",
-      "sotLoad": {
-        "version": 13,
-        "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "bb1dbafefb4ae07e54eac9640529ee09f90aa00a",
-        "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
-      },
-      "runtimeVerified": true,
-      "unattendedExecution": true,
-      "automaticOriginProof": {
-        "verified": true,
-        "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124751043"
-      },
+      "status": "missing",
       "verified": false,
-      "status": "failed",
-      "findings": [
-        "publisher-unattended-proof-missing",
-        "publisher-runtime-or-publication-fault",
-        "required-API-access-failed-or-unmatched",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
-        "publisher-source-collection-never-executed",
-        "visual-check-failed-stale-or-missing"
-      ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124751043",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124751043",
-      "publisherOutcome": "publication-failed",
-      "publisherReceiptAgeSeconds": 33.735058,
-      "publisherOperationalStatus": "publication-failed",
-      "queueProgress": null,
-      "apiAccessReceipt": {
-        "runId": "49124751043",
-        "status": "blocked",
-        "checkedAt": "2026-12-13T14:59:34.961944+00:00"
-      },
-      "publicationFreshness": {
-        "inspectionThresholdSeconds": 7200,
-        "lastVerifiedPublication": {
-          "id": "loveourlistings.com:we-love-penthouses-2026-12-12-8fb030362f",
-          "site": "loveourlistings.com",
-          "title": "We Love This Listing: Monaco\u2019s L\u2019Exotique penthouse has more terrace than interior space",
-          "publishedAt": "2026-12-12T12:41:38-07:00",
-          "verifiedAt": "2026-12-12T19:43:31.145479+00:00",
-          "url": "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-12-8fb030362f/",
-          "status": "done",
-          "checkedAt": "2026-12-12T19:44:11.834546+00:00"
-        },
-        "ageSeconds": 69510.904648,
-        "inspectionRequired": true,
-        "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
-      },
-      "deployedSotLoad": {
-        "version": 13,
-        "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "7bae1c80d0254c568bfef443449078b409101071",
-        "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
-      },
-      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-12-8fb030362f/",
-      "matchedPublishedPage": true,
-      "actualSourceApiDeploymentPublicationChecks": false,
-      "sourceCount": 0,
-      "sourceFailures": [],
-      "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49117712202",
-        "checkedAt": "2026-12-13T13:51:20.869Z",
-        "status": "failed",
-        "artifactId": 16677612816
-      },
-      "checksExecuted": [
-        "actual publisher run and durable receipt pairing",
-        "heartbeat age",
-        "loaded approved SOT hash",
-        "unattended trigger origin",
-        "source and publication failures",
-        "independent visual role artifact"
-      ],
-      "artifactId": 16680916065,
-      "fresh": true,
-      "expiresAt": "2026-12-13T15:30:08.271030+00:00",
+      "cause": "No actual role receipt",
+      "fresh": false,
+      "expiresAt": null,
       "green": false
     },
     "watchdog": {
-      "schemaVersion": 1,
-      "site": "loveourlistings.com",
       "role": "watchdog",
-      "checkedAt": "2026-12-13T15:00:37.329Z",
-      "runId": "d6eeb7e9-664c-49a3-9ea1-20de9c1459c5",
-      "runUrl": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "runRef": "vercel:dpl_HpQezXhbewn4isdU15oQTN5D3z7r:d6eeb7e9-664c-49a3-9ea1-20de9c1459c5",
-      "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "trigger": "managed-scheduler",
-      "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
-      "executionProvider": "Vercel Functions / Cron",
-      "actorId": "loveourlistings-independent-vercel-watchdog",
-      "runtimeVerified": true,
-      "unattendedExecution": true,
-      "synthetic": false,
-      "sotLoad": {
-        "version": 13,
-        "sha256": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-        "sourceCommit": "6adfb056b57300db3a5e91bf613bb58896381c7b",
-        "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
-      },
-      "status": "failed",
+      "status": "missing",
       "verified": false,
-      "findings": [
-        "supervisor-silent-stale-or-missing",
-        "supervisor-reports-unresolved-failures",
-        "actual-owner-alert-delivery-unverified"
-      ],
-      "issues": [
-        "supervisor-silent-stale-or-missing",
-        "supervisor-reports-unresolved-failures"
-      ],
-      "workerAndSupervisorSilentDetection": true,
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124751043",
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49122223680",
-      "ownerAlertDelivery": {
-        "verified": false,
-        "receiptUrl": null,
-        "expectedEventId": "loveourlistings.com:four-roles:cdfb8a550568167a1b64972c",
-        "deliveredAt": null,
-        "pullDelivery": null,
-        "ownerReadVerified": false
-      },
-      "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "probeRunId": "d6eeb7e9-664c-49a3-9ea1-20de9c1459c5",
-      "probeScope": "Private labeled controlled heartbeat test, not a production outage or publication recovery",
-      "alerts": [
-        {
-          "id": "loveourlistings.com:four-roles:cdfb8a550568167a1b64972c",
-          "fingerprint": "7f778c97b8a176f2abb91472",
-          "blockedSince": "2026-12-13T15:00:37.329Z",
-          "site": "loveourlistings.com",
-          "type": "task_blocked",
-          "cause": [
-            "supervisor-silent-stale-or-missing",
-            "supervisor-reports-unresolved-failures",
-            "actual-owner-alert-delivery-unverified"
-          ],
-          "impact": "Four Roles incomplete; independent external detector has observed unresolved runtime/delivery conditions",
-          "owner": "Existing Command Center / owner alert receiver",
-          "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
-          "deliveryStatus": "pending-unverified",
-          "checkedAt": "2026-12-13T15:00:37.329Z"
-        }
-      ],
-      "actualSilenceObserved": false,
-      "fresh": true,
-      "expiresAt": "2026-12-13T15:30:37.329000+00:00",
+      "cause": "No authenticated external Vercel Cron receipt yet",
+      "fresh": false,
+      "expiresAt": null,
       "green": false
     }
   },
   "allFourFreshVerified": false,
   "status": "red",
   "scope": "Actual site-specific runtime/artifact receipts; no config-only or manual-publication green",
-  "ownerAlerts": [
-    {
-      "id": "loveourlistings.com:four-roles:cdfb8a550568167a1b64972c",
-      "fingerprint": "7f778c97b8a176f2abb91472",
-      "blockedSince": "2026-12-13T15:00:37.329Z",
-      "site": "loveourlistings.com",
-      "type": "task_blocked",
-      "cause": [
-        "supervisor-silent-stale-or-missing",
-        "supervisor-reports-unresolved-failures",
-        "actual-owner-alert-delivery-unverified"
-      ],
-      "impact": "Four Roles incomplete; independent external detector has observed unresolved runtime/delivery conditions",
-      "owner": "Existing Command Center / owner alert receiver",
-      "nextAction": "Resolve actual failed dependencies and deliver this exact event through existing authorized route",
-      "deliveryStatus": "pending-unverified",
-      "checkedAt": "2026-12-13T15:00:37.329Z"
-    }
-  ],
+  "ownerAlerts": [],
   "receipts": [
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "6e0d2ce164fd6372211bd112a19139b84f1b7547",
+      "sourceCommit": "a2e1baa2872379944d3af7b19c97098b0500c280",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-13T15:07:13.669498+00:00",
+      "observedAt": "2026-12-17T06:21:45.156794+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49125606419",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49125606419",
-      "loadedRevision": 13,
-      "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "push",
-      "trigger": "push",
-      "runtimeVerified": false,
-      "fresh": false,
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49991015729",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49991015729",
+      "loadedRevision": 14,
+      "loadedHash": "e311399f91870fd54527953703ec765c30837f5abe1ebbd4dd4817ffc6446b23",
+      "rawTrigger": "workflow_dispatch",
+      "trigger": "workflow_dispatch",
+      "runtimeVerified": true,
+      "fresh": true,
       "findings": [
-        "HTTP Error 401: Unauthorized"
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback",
+        "Reviewed property source outside current lookback"
       ],
       "pageQualityVersion": 1,
       "durableQueueRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/publisher-state.json",
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49125606419"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49991015729"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "d0048f4b5c071d3a1d016bb1d4f86d6f53be2462",
+      "sourceCommit": null,
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-13T15:00:27.148Z",
+      "observedAt": null,
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124832197",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124832197/artifacts/16680945841",
-      "loadedRevision": 13,
-      "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "workflow_dispatch",
-      "trigger": "managed-scheduler",
-      "runtimeVerified": true,
-      "fresh": true,
-      "findings": [
-        "published-archive/we-love-beach-properties-2026-11-24-fa9163f778: native-below1600x900",
-        "published-archive/we-love-penthouses-2026-11-18-4317cc04a6: nonstandard1600x900-output"
-      ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124832197/artifacts/16681050516",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124832197/artifacts/16681050516",
-      "pageUrls": [
-        "https://www.loveourlistings.com/",
-        "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-12-8fb030362f/",
-        "https://www.loveourlistings.com/journal/"
-      ]
+      "runRef": null,
+      "proofRef": null,
+      "loadedRevision": null,
+      "loadedHash": null,
+      "rawTrigger": null,
+      "trigger": null,
+      "runtimeVerified": false,
+      "fresh": false,
+      "findings": [],
+      "desktopRenderRef": null,
+      "phoneRenderRef": null,
+      "pageUrls": []
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "bb1dbafefb4ae07e54eac9640529ee09f90aa00a",
+      "sourceCommit": null,
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-13T15:00:08.271030+00:00",
+      "observedAt": null,
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124836041",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124836041/artifacts/16680916065",
-      "loadedRevision": 13,
-      "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "workflow_dispatch",
-      "trigger": "managed-scheduler",
-      "runtimeVerified": true,
-      "fresh": true,
-      "findings": [
-        "publisher-unattended-proof-missing",
-        "publisher-runtime-or-publication-fault",
-        "required-API-access-failed-or-unmatched",
-        "verified-publication-older-than-two-hours-inspect-intake-and-queue",
-        "publisher-source-collection-never-executed",
-        "visual-check-failed-stale-or-missing"
-      ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49124751043",
+      "runRef": null,
+      "proofRef": null,
+      "loadedRevision": null,
+      "loadedHash": null,
+      "rawTrigger": null,
+      "trigger": null,
+      "runtimeVerified": false,
+      "fresh": false,
+      "findings": [],
+      "checkedWorkerRunRef": null,
       "actualSourceApiDeploymentPublicationChecks": false
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "6adfb056b57300db3a5e91bf613bb58896381c7b",
+      "sourceCommit": null,
       "check": "role:independent-watchdog",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-13T15:00:37.329Z",
-      "actorId": "loveourlistings-independent-vercel-watchdog",
-      "executionProvider": "Vercel Functions / Cron",
-      "schedulerIdentity": "Vercel Cron Jobs: /api/role-watchdog",
-      "runRef": "vercel:dpl_HpQezXhbewn4isdU15oQTN5D3z7r:d6eeb7e9-664c-49a3-9ea1-20de9c1459c5",
-      "proofRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "loadedRevision": 13,
-      "loadedHash": "4f5379b26246c5e267d7d1228fcf7ca8a0e678a97405c3e2a8e8d892a2f2fb3b",
-      "rawTrigger": "managed-scheduler",
-      "trigger": "managed-scheduler",
-      "runtimeVerified": true,
-      "fresh": true,
-      "findings": [
-        "supervisor-silent-stale-or-missing",
-        "supervisor-reports-unresolved-failures",
-        "actual-owner-alert-delivery-unverified"
-      ],
-      "checkedSupervisorRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/49122223680",
-      "failureInjectionRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
+      "observedAt": null,
+      "actorId": "loveourlistings-watchdog-workflow",
+      "executionProvider": "GitHub Actions",
+      "schedulerIdentity": ".github/workflows/role-watchdog.yml",
+      "runRef": null,
+      "proofRef": null,
+      "loadedRevision": null,
+      "loadedHash": null,
+      "rawTrigger": null,
+      "trigger": null,
+      "runtimeVerified": false,
+      "fresh": false,
+      "findings": [],
+      "checkedSupervisorRunRef": null,
+      "failureInjectionRef": null,
       "ownerDeliveryRef": null,
-      "recoveryRef": "https://vercel.com/colins-projects-208e3ca1/loveourlistings-com/logs",
-      "workerAndSupervisorSilentDetection": true
+      "recoveryRef": null,
+      "workerAndSupervisorSilentDetection": false
     }
   ],
   "repository": "SHTFTV/loveourlistings.com",
