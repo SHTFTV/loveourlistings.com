@@ -117,6 +117,13 @@ def main(root=ROOT,fetch=get,now=None):
   urls.update(canonical(a['sourceUrl']) for a in json.loads(curated_path.read_text()))
  hashes={a['source']['summaryHash'] for a in state['articles']};report={'startedAt':now.isoformat(),'sopVersion':cfg['version'],'sotLoad':{'canonicalSource':'https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json','version':cfg['version'],'sha256':hashlib.sha256((root/'operations/site-sop.json').read_bytes()).hexdigest(),'sourceCommit':os.environ.get('LOADED_SOURCE_COMMIT'),'trigger':os.environ.get('GITHUB_EVENT_NAME','local-test')},'runUrl':os.environ.get('GITHUB_SERVER_URL','https://github.com')+'/'+os.environ.get('GITHUB_REPOSITORY','SHTFTV/loveourlistings.com')+'/actions/runs/'+os.environ.get('GITHUB_RUN_ID','local-test'),'sources':[],'articles':[],'duplicates':0,'quarantined':0,'discovered':0,'productionVerified':False};candidates=[]
  report['automaticTriggerProof']=verify_automatic_trigger(now=now)
+ # Enforce the slot on recovery and manual runs too.
+ if cfg.get('minimumReleaseDays') and state['articles']:
+  from zoneinfo import ZoneInfo
+  zone=ZoneInfo(cfg['timezone'])
+  last=max(datetime.fromisoformat(a['publishedAt'].replace('Z','+00:00')).astimezone(zone).date() for a in state['articles'])
+  if (now.astimezone(zone).date()-last).days<cfg['minimumReleaseDays']:
+   cfg['maxArticlesPerRun']=cfg['maxReviewedArticlesPerRun']=0
  # Repair reviewed archive imagery inside the existing sole writer, independently of new-story eligibility.
  archive_records=load_reviewed(root);archive_queue=state.setdefault('archiveMediaRepairQueue',{});archive_policy=cfg.get('retryPolicy',{});archive_attempted=0
  for a in state['articles']:

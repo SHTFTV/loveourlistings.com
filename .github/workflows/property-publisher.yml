@@ -1,12 +1,8 @@
 name: Love Our Listings RSS to verified publication
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'operations/reviewed-properties.json'
   schedule:
-    # Hourly check on the default branch. A missed hour is not replayed.
-    - cron: '43 * * * *'
+    # Weekly Pacific Wednesday release.
+    - cron: '43 17 * * 3'
   workflow_dispatch:
     inputs:
       automatic_recovery:

@@ -1,13 +1,8 @@
 name: Love Our Listings same-publisher recovery
 on:
   schedule:
-    - cron: '47 * * * *'
+    - cron: '47 19 * * 3'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/property-health.yml'
-      - 'scripts/recover-publisher.py'
 permissions:
   contents: read
   actions: write
