@@ -38,15 +38,24 @@ jobs:
           from listing_photos import paired_urls
           import hashlib,io
           from PIL import Image
-          urls=["https://search.savills.com/property-detail/gblhrdlad261032","https://www.elliman.com/listing/10203-collins-ave-uph01-bal-harbour-fl-33154/36895433","https://www.baileykempsnelson.com/listings/720-hampel-road-palmer-21456780","https://www.haydenoutdoors.com/land-for-sale/pine-ridge-ranch/"]
+          urls=["https://sothebysrealty.ca/en/property/british-columbia/region-greater-vancouver/burnaby-real-estate/3662917/4720-lougheed-highway-4402/","https://sothebysrealty.ca/en/property/ontario/region-greater-toronto-area/burlington-real-estate/3648126/6399-chelsea-rd/","https://www.baileykempsnelson.com/listings/720-hampel-road-palmer-21456780","https://www.baileykempsnelson.com/sitemap.xml"]
           def check(url):
            try:
-            page=get(url).decode("utf8","replace")
+            page=get(url).decode('utf8','replace')
+            if 'sitemap.xml' in url:
+             print('LIST',re.findall(r'<loc>([^<]+listing[^<]+)</loc>',page)[:20]);return
+            dates=re.findall(r'.{0,18}(?:20\d\d-\d\d-\d\d|Dec(?:ember)? [0-9]+, 2026).{0,32}',page)
+            print('DATES',url,dates[:4])
             text=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',page,flags=re.S))).split())
-            tags=re.findall(r'<(?:meta [^>]*og:image[^>]*|img [^>]*|a [^>]*[.]jpe?g[^>]*)>',page,re.I)
-            photos=[x for x in tags if not re.search('logo|icon|agent|social|footer|avatar|headshot',x,re.I)]
-            print("GALLERY",url,text[:200],json.dumps([x[:210] for x in photos[:8]]))
-            if 'hayden' in url:print('PHOTOURL', re.findall('.{0,35}(?:virtual-tour|gallery-images|image-gallery|photoswipe|swiper-slide|data-gallery|property-gallery|photo-slider).{0,100}',page,re.I)[:8])
-           except Exception as e:print('ISSUE',url,str(e)[:65])
+            print("DESC",url,text[240:1570])
+            imgs=re.findall(r'<img src="(https://cdn.rechat.com/[\w]+.jpg)" alt="720 Hampel Road photo \d+"',page) or [html.unescape(x) for x in re.findall(r'data-large="([^"]+)"',page)]
+            items=[]
+            for u in imgs[:5]:
+             try:
+              b=get(u)
+              with Image.open(io.BytesIO(b)) as im:items.append([u,*im.size,hashlib.sha256(b).hexdigest()])
+             except Exception:continue
+            print('FRAMES',json.dumps([url,items]))
+           except Exception as e:print('ISSUE',url,str(e)[:70])
           with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           PY
