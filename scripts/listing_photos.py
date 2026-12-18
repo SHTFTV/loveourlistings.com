@@ -132,6 +132,34 @@ def paired_urls(page, source, hero):
             return list(dict.fromkeys(urljoin(source,u) for u in frames if not GENERIC.search(u)))
     return []
 
+def verified_frames(page, source, media):
+    """Match editorial picks to this listing's own gallery before downloading."""
+    from urllib.parse import unquote
+    hosts = {
+        "www.ranchflip.com": "cdn.landflip.com",
+        "movewithmomentum.com": ("cdn.photos.sparkplatform.com" if "/idx-beaches/" in source else "cdn.movewithmomentum.com"),
+    }
+    domain = urlsplit(source).hostname
+    listing = unquote(html.unescape(page)).replace("\\/", "/")
+    frames = []
+    for url in media["reviewedFrames"][:8]:
+        parsed = urlsplit(url)
+        if (domain not in hosts or parsed.scheme != "https" or parsed.netloc != hosts[domain]
+                or parsed.query or parsed.fragment or ".." in parsed.path or GENERIC.search(url)):
+            raise MediaUnavailable("Unrecognized listing photo origin")
+        if domain == "www.ranchflip.com":
+            number = source.split("/ranch/")[-1].split("/")[0]
+            if not parsed.path.startswith("/listings/" + number + "/"):
+                raise MediaUnavailable("Ranch photo listing ID mismatch")
+        if domain == "movewithmomentum.com" and parsed.path.rsplit("/",1)[0] != urlsplit(media["reviewedFrames"][0]).path.rsplit("/",1)[0]:
+            raise MediaUnavailable("MLS gallery mismatch")
+        if url in listing:
+            frames.append(url)
+    frames = list(dict.fromkeys(frames))
+    if len(frames) < 2:
+        raise MediaUnavailable("Missing exact listing frames on current source")
+    return frames
+
 def listing_gallery(media,root,fetch=get,reviewed=None):
     require_photo(media)
     source=media.get("sourceUrl")
@@ -160,7 +188,13 @@ def listing_gallery(media,root,fetch=get,reviewed=None):
             difference = ImageStat.Stat(ImageChops.difference(*images)).mean
             if max(difference) > 4:
                 raise MediaUnavailable("Press-kit photograph differs from the source gallery")
-    urls = paired_urls(page,source,reference or hero)
+    if press.get("reviewedFrames"):
+        frames = verified_frames(page,source,press)
+        if hero not in frames:
+            raise MediaUnavailable("Listing hero changed")
+        urls = [frame for frame in frames if frame != hero]
+    else:
+        urls = paired_urls(page,source,reference or hero)
     selected = {photo["imageUrl"]: photo for photo in (reviewed or {}).get("additionalReviewedPhotos", [])}
     # Independently licensed views of the same building on separate Commons file pages.
     if (source == 'https://commons.wikimedia.org/wiki/File%3ANo_1_Hyde_Park%2C_London.jpg'
