@@ -38,24 +38,16 @@ jobs:
           from listing_photos import paired_urls
           import hashlib,io
           from PIL import Image
-          urls=["https://sothebysrealty.ca/en/property/british-columbia/region-greater-vancouver/burnaby-real-estate/3662917/4720-lougheed-highway-4402/","https://sothebysrealty.ca/en/property/ontario/region-greater-toronto-area/burlington-real-estate/3648126/6399-chelsea-rd/","https://www.baileykempsnelson.com/listings/720-hampel-road-palmer-21456780","https://www.baileykempsnelson.com/sitemap.xml"]
+          urls=["https://www.luisgarciagroup.com/property-search/detail/134/A12128676/10203-collins-ave-bal-harbour-fl-33154/","https://global.bhhs.com/homes-for-sale/10203-Collins-Ave-Unit-UPH01-Bal-Harbour-FL-33154-442908107","https://www.thineagency.com/property/10203-collins-ave-bal-harbour-fl-33154-a12128676","https://palmandparcel.com/homes/bal-harbour/10203-collins-ave-uph01/","https://www.langrealty.com/property/43-A12128676-10203-Collins-Ave-Uph01-Bal-Harbour-FL-33154/","https://sunnyrealty.com/Condo-mls-A12031253.htm","https://www.nvrealtygroup.com/property/b26108906-18555-collins-avenue-4405-sunny-isles-beach-fl-33160/","https://www.zilbert.com/fl/sunny-isles-beach/building/porsche-design-tower/4405-B26108906","https://realvista.com/listing/18555-collins-avenue-4405-sunny-isles-beach-fl-b26108906/","https://www.rightmove.co.uk/properties/93658149","https://www.rightmove.co.uk/properties/95413107","https://www.onthemarket.com/details/20427443/","https://www.primelocation.com/new-homes/details/74355473/"]
           def check(url):
            try:
-            page=get(url).decode('utf8','replace')
-            if 'sitemap.xml' in url:
-             print('LIST',re.findall(r'<loc>([^<]+listing[^<]+)</loc>',page)[:20]);return
-            dates=re.findall(r'.{0,18}(?:20\d\d-\d\d-\d\d|Dec(?:ember)? [0-9]+, 2026).{0,32}',page)
-            print('DATES',url,dates[:4])
-            text=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',page,flags=re.S))).split())
-            print("DESC",url,text[240:1570])
-            imgs=re.findall(r'<img src="(https://cdn.rechat.com/[\w]+.jpg)" alt="720 Hampel Road photo \d+"',page) or [html.unescape(x) for x in re.findall(r'data-large="([^"]+)"',page)]
-            items=[]
-            for u in imgs[:5]:
-             try:
-              b=get(u)
-              with Image.open(io.BytesIO(b)) as im:items.append([u,*im.size,hashlib.sha256(b).hexdigest()])
-             except Exception:continue
-            print('FRAMES',json.dumps([url,items]))
-           except Exception as e:print('ISSUE',url,str(e)[:70])
+            page=get(url).decode("utf8","replace")
+            if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',page),re.I):print('RESTRICTED',url);return
+            h=re.findall(r'<meta [^>]*og:image["\x27][^>]*>',page)
+            tags=re.findall(r'<img\b[^>]+>',page)
+            imgs=[x for x in tags if re.search('collins|westminster|whitehall|bal harbour|18555|4405|10203|gblhrdlad261032|photo [0-9]',x,re.I)][:2]
+            title=re.findall(r'<title>(.*?)</title>',page,re.S)
+            print("UNIT",json.dumps([url,str(title)[:140],h[:1],len(tags),[x[:300] for x in imgs]]))
+           except Exception as e:print('ISSUE',url,str(e)[:65])
           with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           PY
