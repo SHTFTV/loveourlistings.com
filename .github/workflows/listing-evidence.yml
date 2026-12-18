@@ -38,21 +38,6 @@ jobs:
           from listing_photos import paired_urls
           import hashlib,io
           from PIL import Image
-          urls=["https://texasranchsalesllc.com/property/supers-diamond-100-acre-hunting-edwards-county-texas/","https://texasranchsalesllc.com/property/stonewall-oaks-ranch-85-acre-hunting-gillespie-county-texas/","https://texasranchsalesllc.com/property/bonita-canyon-15-acre-event-venue-robertson-county-texas/","https://texasranchsalesllc.com/property/el-rancho-del-toro-157-acre-recreational-duval-county-texas/","https://texasranchsalesllc.com/property/twisted-3-ranch-169-acre-hunting-edwards-county-texas/","https://texasranchsalesllc.com/property/indian-valley-ranch-744-acre-hunting-kerr-county-texas/"]
-          def check(url):
-           try:
-            page=get(url).decode("utf8","replace")
-            if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',page),re.I):return
-            hero=re.search(r'<meta property="og:image" content="([^"]+)"',page)[1]
-            folder=hero.rsplit('/',1)[0]+'/'
-            photos=list(dict.fromkeys([hero]+re.findall(re.escape(folder)+r'[\w-]+(?<!x[0-9]{3})(?<!x[0-9]{4})\.jpg',page)))
-            items=[]
-            for u in photos[:5]:
-             b=get(u)
-             with Image.open(io.BytesIO(b)) as im:items.append([u,*im.size,hashlib.sha256(b).hexdigest()])
-            print("FRAMES",json.dumps([url,items]))
-           except Exception as e:print(str(e)[:70])
-          with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           def check(url):
            try:
             page=get(url).decode('utf8','replace')
@@ -63,6 +48,6 @@ jobs:
              if children:print("MAP",url,children[:14])
              else:print("UPDATES",url,[a for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',page) if b[:10]>="2026-12-04"][:8])
            except Exception as e:print("ISSUE",url,str(e)[:80])
-          urls=['https://'+host+'/sitemap_index.xml' for host in ['www.luxuryvillasmarbella.com','www.miamirealestate.com','www.miamiluxuryhomes.com','www.miamirealestatefl.com','www.theagencyre.com/blog','www.luxuryportfolio.com','www.thepinnaclelist.com','www.luxuryproperty.com','www.sandbergestates.com','www.marbellaforsale.com','www.jamesedition.com/stories','www.mansionglobal.com']]
+          urls=['https://www.luxuryvillasmarbella.com/property-sitemap.xml','https://miamirealestate.com/blog-sitemap.xml','https://www.miamiluxuryhomes.com/post-sitemap2.xml','https://sothebysrealty.ca/sitemap.xml']+['https://'+host+'/sitemap_index.xml' for host in ['www.presello.com','www.luxuryestate.com','www.sunshineluxuryvillas.com','www.marbella-ev.com','theluxuryadress.com','www.luxuryvillasturkey.com','www.algarveproperty.com','www.homesoftherich.net','homesoftherich.net','www.luxuryhouses.eu','luxury-houses.net','www.miamicondoinvestments.com','www.oceanindependence.com','www.ranchmarketers.com','www.ranchinvestments.com','swanlandco.com','www.mirrranchgroup.com','www.svnsaunders.com','www.haydenoutdoors.com']]
           with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           PY
