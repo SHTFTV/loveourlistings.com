@@ -38,13 +38,15 @@ jobs:
           from listing_photos import paired_urls
           import hashlib,io
           from PIL import Image
-          urls=["https://luxury-houses.net/808-oak-park-blvd-calvert-city-english-estate/","https://luxury-houses.net/811-hawks-nest-ct-ball-ground-recording-studio-estate/","https://luxury-houses.net/720-hampel-rd-palmer-indoor-court-estate/","https://luxury-houses.net/219-waterview-garden-ln-roland-french-estate/","https://luxury-houses.net/248-w-arrowleaf-ln-elgin-sanctuary-estate/","https://luxury-houses.net/2100-cavalier-way-flower-mound-chateau-du-lac/","https://luxury-houses.net/2777-interstate-highway-30-w-villa-maria-ranch/"]
+          urls=["https://search.savills.com/property-detail/gblhrdlad261032","https://www.elliman.com/listing/10203-collins-ave-uph01-bal-harbour-fl-33154/36895433","https://www.baileykempsnelson.com/listings/720-hampel-road-palmer-21456780","https://www.haydenoutdoors.com/land-for-sale/pine-ridge-ranch/"]
           def check(url):
            try:
-            page=get(url).decode('utf8','replace')
-            links=list(dict.fromkeys(u for u in re.findall(r'<a [^>]*href="(https?://[^"]+)"',page) if not re.search(r'luxury-houses.net|facebook|linkedin|instagram|pinterest|twitter|google|youtube|tumblr|x.com/',u)))
-            print('LINKS',url,links[:10])
-            print('PIC',url,re.findall(r'<img\b[^>]+>',page)[4][:200])
-           except Exception as e:print('ISSUE',str(e)[:45])
+            page=get(url).decode("utf8","replace")
+            text=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',page,flags=re.S))).split())
+            tags=re.findall(r'<(?:meta [^>]*og:image[^>]*|img [^>]*|a [^>]*[.]jpe?g[^>]*)>',page,re.I)
+            photos=[x for x in tags if not re.search('logo|icon|agent|social|footer|avatar|headshot',x,re.I)]
+            print("GALLERY",url,text[:200],json.dumps([x[:210] for x in photos[:8]]))
+            if 'hayden' in url:print('PHOTOURL', re.findall('.{0,35}(?:virtual-tour|gallery-images|image-gallery|photoswipe|swiper-slide|data-gallery|property-gallery|photo-slider).{0,100}',page,re.I)[:8])
+           except Exception as e:print('ISSUE',url,str(e)[:65])
           with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           PY
