@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T20:15:18.640123+00:00",
+  "updatedAt": "2026-12-18T20:19:06.952173+00:00",
   "runtime": "GitHub Actions cloud workflow",
-  "scheduleUTC": "43 17 * * 3",
-  "sopVersion": 15,
+  "scheduleUTC": "43 * * * *",
+  "sopVersion": 16,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-    "version": 15,
-    "sha256": "945672abd7fa801c750201e90415b5eab6969343b004bb34c12fc454a48cf3bc",
-    "sourceCommit": "de52f952cd2335d67731142c1c98d2e6ad8fea66",
+    "version": 16,
+    "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
+    "sourceCommit": "c588d74b5a057442b35bf5aa41657023b0de5edf",
     "trigger": "push"
   },
   "automaticTriggerProof": {
@@ -1073,6 +1073,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://alohastatedaily.com/2026/12/11/hawaii-land-trust-gifted-122-acres-in-hanalei-to/",
+      "propertyId": null,
+      "collection": "acreage",
+      "title": "We Love This Listing: Eleven parcels link ridge and shore at Hanalei Iki",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
       "sourceUrl": "https://www.rightmove.co.uk/properties/155205782",
       "propertyId": "landmark-pinnacle-floor-34-666-square-feet",
       "collection": "waterfront",
@@ -1199,6 +1206,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://www.charlesmccarthy.com/property/ballyisland-house-ballyisland-skibbereen-p81-a263/",
+      "propertyId": "ballyisland-house-skibbereen",
+      "collection": "beach-properties",
+      "title": "We Love This Listing: A checkerboard floor on the way to the garden at Ballyisland House",
+      "reason": "HTTP Error 521: <none>"
+    },
+    {
       "sourceUrl": "https://www.hawaiilife.com/blog/surf-and-sunset-views-at-hanalei-pier",
       "propertyId": "4903-a-weke-road-hanalei",
       "collection": "beach-properties",
@@ -1221,12 +1235,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-18T20:14:02.880444+00:00",
+    "checkedAt": "2026-12-18T20:19:06.815467+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 110,
+    "feedItemsParsed": 109,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -1280,10 +1294,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 30,
-        "parseRejected": 0,
+        "itemsParsed": 29,
+        "parseRejected": 1,
         "dispositions": {
-          "discovery-original-link-required": 30
+          "discovery-original-link-required": 29
         }
       },
       {
@@ -1298,18 +1312,18 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 7,
-    "candidatesConsidered": 32,
-    "inScopeQueueCandidates": 2,
-    "attemptedThisRun": 2,
+    "newCandidatesDiscovered": 3,
+    "candidatesConsidered": 33,
+    "inScopeQueueCandidates": 3,
+    "attemptedThisRun": 3,
     "skippedThisRun": 30,
     "outcomes": {
       "not-individual-property": 1,
       "deferred-writer-access": 29,
-      "stored-awaiting-verification": 2
+      "stored-awaiting-verification": 3
     },
-    "newFeaturesStored": 2,
-    "verifiedPublicationsThisRun": 2,
+    "newFeaturesStored": 3,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -1673,10 +1687,10 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.hawaiilife.com/blog/oceanfront-home-at-pipeline-north-shore",
+        "sourceUrl": "https://www.hawaiilife.com/blog/renovated-coastline-view-condo-in-princeville",
         "sourceId": "reviewed-hawaii-life",
-        "title": "A kitchen with a view of Pipeline",
-        "collection": "beach-properties",
+        "title": "Renovated Coastline View Condo in Princeville",
+        "collection": "waterfront",
         "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
         "checks": 1,
@@ -1685,9 +1699,21 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.hawaiilife.com/blog/49-black-sand-beach-estate-at-mauna-lani",
+        "sourceUrl": "https://www.hawaiilife.com/blog/a-west-maui-builders-six-acre-sanctuary",
         "sourceId": "reviewed-hawaii-life",
-        "title": "An upstairs retreat at Mauna Lani",
+        "title": "A West Maui Builder\u2019s Six-Acre Sanctuary",
+        "collection": "acreage",
+        "outcome": "stored-awaiting-verification",
+        "failedAttempts": 0,
+        "checks": 1,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.hawaiilife.com/blog/off-grid-simplicity-on-one-puna-acre",
+        "sourceId": "reviewed-hawaii-life",
+        "title": "Off-Grid Simplicity on One Puna Acre",
         "collection": "acreage",
         "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
@@ -1698,58 +1724,58 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-18T20:13:15.329110+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-18T20:18:24.309295+00:00",
+  "status": "built-for-publication",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:13:15.329110+00:00",
+      "fetchedAt": "2026-12-18T20:18:24.309295+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:13:15.329110+00:00",
+      "fetchedAt": "2026-12-18T20:18:24.309295+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-18T20:13:15.329110+00:00",
+      "fetchedAt": "2026-12-18T20:18:24.309295+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-18T20:13:15.329110+00:00",
+      "fetchedAt": "2026-12-18T20:18:24.309295+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:13:15.329110+00:00",
+      "fetchedAt": "2026-12-18T20:18:24.309295+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:13:15.329110+00:00",
-      "items": 30
+      "fetchedAt": "2026-12-18T20:18:24.309295+00:00",
+      "items": 29
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:13:15.329110+00:00",
+      "fetchedAt": "2026-12-18T20:18:24.309295+00:00",
       "items": 30
     }
   ],
   "collections": [
     {
       "name": "waterfront",
-      "eligible": 0,
-      "newFeatures": 0,
-      "status": "blocked-eligible-property"
+      "eligible": 1,
+      "newFeatures": 1,
+      "status": "built-for-publication"
     },
     {
       "name": "mansions",
@@ -1771,20 +1797,20 @@
     },
     {
       "name": "acreage",
-      "eligible": 1,
-      "newFeatures": 1,
+      "eligible": 2,
+      "newFeatures": 2,
       "status": "built-for-publication"
     },
     {
       "name": "beach-properties",
-      "eligible": 1,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 0,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     }
   ],
-  "googleDiscoveryItems": 24,
-  "duplicatesFiltered": 87,
-  "quarantinedItems": 0,
+  "googleDiscoveryItems": 5,
+  "duplicatesFiltered": 105,
+  "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-beach-properties-2026-12-09-45732240c6",
