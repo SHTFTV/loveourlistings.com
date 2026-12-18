@@ -46,16 +46,17 @@ jobs:
            try:
             page=get(url).decode("utf8","replace")
             if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',page),re.I):raise ValueError("rights hold")
-            raw=page
-            if i["sourceId"]=="hawaiilife":
-             hero=re.search(r'<figure class="ar-hero [^"]*">.*?<img src="([^"]+)"',page,re.S)
-             if hero:raw='<meta property="og:image" content="'+urljoin(url,hero[1])+'">'
-            m=resolve(url,None,raw=raw,publisher=i["publisher"])
-            with tempfile.TemporaryDirectory() as tmp:
-             photos=listing_gallery(m,Path(tmp))
-            if not photos:raise ValueError("no confirmed gallery")
-            print("PAIR",json.dumps([i["title"],url,i["sourceDate"],m["originalImageUrl"],m["originalWidth"],m["originalHeight"],m["originalImageSha256"],len(photos)]))
-           except Exception as e:print("HELD",i["title"][:85],str(e)[:80])
+            if i['sourceId']=='hawaiilife':
+             body=re.search(r'<article class="ar-prose post-prose">(.*?)</article>',page,re.S)
+             if not body:return
+             frames=re.findall(r'<img [^>]*?src="(/optimized/v1/[^"]+)"',body[1])
+             if not frames:return
+             print("FACT",json.dumps([url,i['feedPublishedAt'],i['title'],html.unescape(re.sub('<[^>]+>',' ',body[1])).strip()[:780],len(frames),frames[0]]))
+            elif i['sourceId'] in ('countrylife-property','robb-property'):
+             if any(x in i['title'].lower() for x in ['portfolio','figurine','mural has','auctions','chef','six delightful','best houses']):return
+             frames=re.findall(r'<figure\b[^>]*>(.*?)</figure>',page,re.S)
+             print("FEATURE",json.dumps([url,i["feedPublishedAt"],i['title'],i["summary"][:370],len(frames),[re.findall(r'<img [^>]*?src="([^"]+)"',x)[:1] for x in frames[:3]]]))
+           except Exception as e:print("HELD",i['title'],str(e)[:60])
           with ThreadPoolExecutor(4) as pool:
            items=[i for group in pool.map(feeds,sources) for i in group]
            list(pool.map(check,items))
