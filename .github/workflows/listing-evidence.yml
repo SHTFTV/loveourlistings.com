@@ -41,29 +41,26 @@ jobs:
           def check(url):
            try:
             page=get(url).decode("utf8","replace")
-            if 'sitemap' in url:
-             print('STRUCT',url,re.findall(r'<loc>([^<]+)</loc>\s*(?:<lastmod>([^<]+)</lastmod>)?',page)[:2])
-             return
-            if '/feed/' in url:
-             print('NEW',url,[(y,z[:16]) for y,z in re.findall(r'<item>.*?<link>([^<]+)</link>.*?<pubDate>([^<]+)',page,re.S)[:12]])
-             return
             dates=re.findall(r'(?:published_time["\x27] content=["\x27]|datePublished["\x27]\s*:\s*["\x27]|datetime=")([0-9T+:\-Z]+)',page)
             if not dates or not "2026-12-04"<=dates[0][:10]<=now.date().isoformat():return
+            if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',page),re.I):print('RESTRICTED',url);return
             text=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',page,flags=re.S))).split())
             hero=re.search(r'<meta property="og:image" content="([^"]+)"',page)[1]
-            print('LD',json.dumps([url,dates[0],hero,text[:2850]]))
-            imgs=list(dict.fromkeys(re.findall(r'https://www.haydenoutdoors.com/wp-content/uploads/2026/12/[\w-]+\.jpg',page)))
-            print("IMGS",url,imgs[:4],len(imgs))
+            folder=hero.rsplit('/',1)[0]+'/'
+            pics=list(dict.fromkeys(re.findall(re.escape(folder)+r'[^ "?\x27<>]+\.(?:jpg|webp|jpeg|png)',page)))
+            pics=[p for p in pics if not re.search(r'-\d{2,4}x\d{2,4}[.]',p)]
+            print('META',url,hero,pics[:3],len(pics))
+            print('HOME',json.dumps([url,dates[0],text[2600:4800] if 'hayden' in url else text[:1930]]))
             items=[]
-            for u in list(dict.fromkeys([hero]+[i for i in imgs if i.endswith('scaled.jpg')]))[:5]:
-             b=get(u)
-             with Image.open(io.BytesIO(b)) as im:items.append([u,*im.size,hashlib.sha256(b).hexdigest()])
-            print('RPHOTOS',json.dumps([url,items]))
-           except Exception as e:print('ERR',url,str(e)[:55])
-          urls=['https://www.haydenoutdoors.com/land-for-sale/pine-ridge-ranch/','https://luxury-houses.net/feed/','https://www.sunshineluxuryvillas.com/sitemap_property.xml','https://www.marbella-ev.com/exclusivelistings-sitemap1.xml','https://luxury-houses.net/post-sitemap1.xml','https://luxury-houses.net/post-sitemap31.xml','https://homesoftherich.net/feed/','https://www.thepinnaclelist.com/feed/']
-          for feed in ['https://www.haydenoutdoors.com/property-sitemap8.xml','https://www.haydenoutdoors.com/property-sitemap7.xml']:
-           x=get(feed).decode()
-           r=[(b,a) for a,b in re.findall(r'<loc>(https://[^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if b[:10]>="2026-12-04" and 'ranch' in a.lower()]
-           urls+=[a for b,a in sorted(r,reverse=True)[8:19]]
-          with ThreadPoolExecutor(4) as pool:list(pool.map(check,urls))
+            for u in list(dict.fromkeys([hero]+pics))[:6]:
+             try:
+              b=get(u)
+              with Image.open(io.BytesIO(b)) as im:items.append([u,*im.size,hashlib.sha256(b).hexdigest()])
+             except Exception:continue
+            print('SIZES',json.dumps([url,items]))
+           except Exception as e:print("ISSUE",url,str(e)[:70])
+          x=get('https://luxury-houses.net/post-sitemap1.xml').decode()
+          urls=[u for u,dt in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if dt[:10]>='2026-12-04']
+          print("SLUGS",len(urls),[u for u in urls if re.search('ranch|penthouse|condo|apartment',u)])
+          with ThreadPoolExecutor(3) as pool:list(pool.map(check,['https://www.haydenoutdoors.com/land-for-sale/pine-ridge-ranch/']+urls[:6]+[u for u in urls[6:] if re.search('ranch|penthouse',u)][:6]))
           PY
