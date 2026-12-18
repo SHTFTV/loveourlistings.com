@@ -47,6 +47,10 @@ def paired_urls(page, source, hero):
         gallery = ["https://www.thineagency.com/retsmedias/2/572198620/0.jpg","https://www.thineagency.com/retsmedias/2/572198620/1.jpg","https://www.thineagency.com/retsmedias/2/572198620/2.jpg","https://www.thineagency.com/retsmedias/2/572198620/3.jpg","https://www.thineagency.com/retsmedias/2/572198620/4.jpg"]
         if all(frame in page for frame in gallery):
             return gallery[1:]
+    if source == "https://www.ranchflip.com/ranch/1002543/pine-ridge-ranch-bayfield-la-plata-county-colorado" and "2500 CR 505" in page and "Hayden Outdoors" in page:
+        frames = re.findall(r'https://cdn\.landflip\.com/listings/1002543/pine-ridge-ranch-bayfield-la-plata-county-colorado-[a-z0-9]+_hero\.webp',page)
+        if hero in frames:
+            return list(dict.fromkeys(frame for frame in frames if frame != hero))
     for block in re.findall(r'<script\b[^>]*type=["\x27]application/ld\+json["\x27][^>]*>(.*?)</script>',page,re.I|re.S):
         try:
             obj=json.loads(block)
