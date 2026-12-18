@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-18T21:02:12.945490+00:00",
+  "checkedAt": "2026-12-18T23:55:02.691808+00:00",
   "sotLoad": {
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "427c9aec1ac84f3b98ab2ca62373408c10734c72",
+    "sourceCommit": "d25fdcc506331b60c61992a0f427c8437859d942",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,20 +13,21 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-18T21:00:09.593133+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387061115",
-      "trigger": "push",
+      "checkedAt": "2026-12-18T23:54:50.197131+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50413818463",
+      "trigger": "schedule",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "31fce12be165a525f428a6cbe6a7cbca37052570",
-        "trigger": "push"
+        "sourceCommit": "d42061c4dbd3ef2abd2e2dfd22bd0e9d0798ed91",
+        "trigger": "schedule"
       },
       "runtimeVerified": true,
-      "unattendedExecution": false,
+      "unattendedExecution": true,
       "automaticOriginProof": {
-        "verified": false
+        "verified": true,
+        "kind": "schedule"
       },
       "verified": false,
       "status": "failed",
@@ -40,12 +41,12 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "published-and-verified-with-blockers",
+      "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-18T21:00:09.593133+00:00",
+        "checkedAt": "2026-12-18T23:54:50.197131+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
         "feedItemsParsed": 109,
@@ -65,10 +66,10 @@
             "itemsParsed": 10,
             "parseRejected": 0,
             "dispositions": {
-              "not-individual-property": 4,
+              "not-individual-property": 5,
               "candidate-admitted": 1,
               "already-published": 1,
-              "outside-lookback": 4
+              "outside-lookback": 3
             }
           },
           {
@@ -121,18 +122,17 @@
           }
         ],
         "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 34,
-        "inScopeQueueCandidates": 4,
-        "attemptedThisRun": 3,
-        "skippedThisRun": 31,
+        "candidatesConsidered": 32,
+        "inScopeQueueCandidates": 1,
+        "attemptedThisRun": 0,
+        "skippedThisRun": 32,
         "outcomes": {
           "not-individual-property": 1,
-          "deferred-writer-access": 29,
-          "stored-awaiting-verification": 3,
+          "deferred-writer-access": 30,
           "deferred-article-limit": 1
         },
-        "newFeaturesStored": 3,
-        "verifiedPublicationsThisRun": 3,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -155,6 +155,18 @@
             "outcome": "deferred-writer-access",
             "failedAttempts": 2,
             "checks": 2,
+            "nextAttemptAt": null,
+            "reason": "Only prepared features are enabled. Writer API disabled.",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/347-acre-coastal-california-compound-santa-cruz-1238915921",
+            "sourceId": "robb-property",
+            "title": "This $28.5 Million Coastal California Compound Spans Nearly 350 Acres Near Santa Cruz",
+            "collection": "acreage",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 0,
+            "checks": 0,
             "nextAttemptAt": null,
             "reason": "Only prepared features are enabled. Writer API disabled.",
             "duplicateOfArticleSlug": null
@@ -203,18 +215,6 @@
             "outcome": "deferred-writer-access",
             "failedAttempts": 0,
             "checks": 0,
-            "nextAttemptAt": null,
-            "reason": "Only prepared features are enabled. Writer API disabled.",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/billionaire-sam-arnaout-australian-estate-lists-1238912871",
-            "sourceId": "robb-property",
-            "title": "A Billionaire Lists His 119-Acre Australian Wine Country Estate for $16.3 Million",
-            "collection": "acreage",
-            "outcome": "deferred-writer-access",
-            "failedAttempts": 1,
-            "checks": 1,
             "nextAttemptAt": null,
             "reason": "Only prepared features are enabled. Writer API disabled.",
             "duplicateOfArticleSlug": null
@@ -496,39 +496,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://movewithmomentum.com/listings/idx-stellar/2136-bayou-road-punta-gorda",
-            "sourceId": "reviewed-momentum-realty",
-            "title": "2136 Bayou Road, Punta Gorda, FL 33950 | MLS #C7530101",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/billionaire-sam-arnaout-australian-estate-lists-1238912871",
+            "sourceId": "robb-property",
+            "title": "A Billionaire Lists His 119-Acre Australian Wine Country Estate for $16.3 Million",
+            "collection": "acreage",
+            "outcome": "deferred-writer-access",
+            "failedAttempts": 1,
             "checks": 1,
             "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://movewithmomentum.com/listings/idx-miami/1445-16th-st-ph-4-miami-beach",
-            "sourceId": "reviewed-momentum-realty",
-            "title": "1445 16th St Ph-4, Miami Beach, FL 33139 | MLS #A12137871",
-            "collection": "penthouses",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://www.ranchflip.com/ranch/1002102/kilima-ranch-at-saint-beulah-chapel-montgomery-montgomery-county-texas",
-            "sourceId": "reviewed-ranchflip",
-            "title": "Kilima Ranch at Saint Beulah Chapel - For Sale - Montgomery County, TX | RANCHFLIP",
-            "collection": "ranches",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
+            "reason": "Only prepared features are enabled. Writer API disabled.",
             "duplicateOfArticleSlug": null
           },
           {
@@ -545,9 +521,9 @@
           }
         ]
       },
-      "operationalStatus": "published-and-verified-with-blockers",
+      "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-18T21:30:09.593133+00:00",
+      "expiresAt": "2026-12-19T00:24:50.197131+00:00",
       "green": false
     },
     "visual": {
@@ -555,19 +531,19 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-18T21:00:10.406Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387052921",
-      "trigger": "workflow_run",
+      "checkedAt": "2026-12-18T21:58:17.426Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396711274",
+      "trigger": "schedule",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "workflow_run"
+        "kind": "schedule"
       },
       "sotLoad": {
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "31fce12be165a525f428a6cbe6a7cbca37052570",
+        "sourceCommit": "d42061c4dbd3ef2abd2e2dfd22bd0e9d0798ed91",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -595,8 +571,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/6f79adf997bda1e5bd05.jpg",
-                "alt": "2856 Hurlingham Drive, Wellington, FL 33414 \u2014 property photograph",
+                "src": "https://www.loveourlistings.com/images/source-properties/16a00f85082b4ba02a2a.jpg",
+                "alt": "2136 Bayou Road in Punta Gorda Isles, Florida",
                 "native": [
                   1600,
                   900
@@ -623,8 +599,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/31356243287fc9389f73.jpg",
-                "alt": "690 SW 1st Ct Phii09, Miami, FL 33130 \u2014 property photograph",
+                "src": "https://www.loveourlistings.com/images/source-properties/f1f9a4a0287654fe1a45.jpg",
+                "alt": "1445 16th St Ph-4, Miami Beach, FL 33139 \u2014 property photograph",
                 "native": [
                   1600,
                   900
@@ -651,8 +627,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/959c8775193aaa9921d4.jpg",
-                "alt": "Soma Ranch \u2014 property photograph",
+                "src": "https://www.loveourlistings.com/images/source-properties/8a1a7e4a6f53f648a627.jpg",
+                "alt": "Kilima Ranch at Saint Beulah Chapel \u2014 property photograph",
                 "native": [
                   1600,
                   900
@@ -679,8 +655,8 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/533db00a7f8494454315.jpg",
-                "alt": "Pine Ridge Ranch in Bayfield, Colorado",
+                "src": "https://www.loveourlistings.com/images/source-properties/6f79adf997bda1e5bd05.jpg",
+                "alt": "2856 Hurlingham Drive, Wellington, FL 33414 \u2014 property photograph",
                 "native": [
                   1600,
                   900
@@ -718,7 +694,7 @@
             ]
           },
           "screenshot": "desktop-home.jpg",
-          "screenshotSha256": "8a328651d7f958c17bd9898d0f17113cacf38309684c4b148d9dcb5077b85752"
+          "screenshotSha256": "bd112120308e8818cf4ec5d869b0ec01e8869286b2297c00f32a1c0b9678dd84"
         },
         {
           "page": "journal",
@@ -743,8 +719,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/959c8775193aaa9921d4.jpg",
-                "alt": "Soma Ranch \u2014 property photograph",
+                "src": "https://www.loveourlistings.com/images/source-properties/8a1a7e4a6f53f648a627.jpg",
+                "alt": "Kilima Ranch at Saint Beulah Chapel \u2014 property photograph",
                 "native": [
                   1600,
                   900
@@ -761,27 +737,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "5c281f220c45846410ad4b094283d5efcf4edff2c3c6ad85c820740e9203e326"
+          "screenshotSha256": "8c827d07d105d8b79b37956f5f292f40d8c8f8e3e22fe1a5d29cd3519232d014"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-15-67abeb7fd8/",
+          "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-05-384debae05/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Soma Ranch turns a barn into a place to dance | Love Our Listings",
-            "h1": "We Love This Listing: Soma Ranch turns a barn into a place to dance",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-15-67abeb7fd8/",
-            "description": "In Montgomery, Texas, a mirrored studio shares a 15.29-acre ranch with a four-bedroom house and a pond.",
-            "ogTitle": "We Love This Listing: Soma Ranch turns a barn into a place to dance | Love Our Listings",
-            "ogDescription": "In Montgomery, Texas, a mirrored studio shares a 15.29-acre ranch with a four-bedroom house and a pond.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/959c8775193aaa9921d4.jpg",
-            "twitterTitle": "We Love This Listing: Soma Ranch turns a barn into a place to dance | Love Our Listings",
-            "twitterDescription": "In Montgomery, Texas, a mirrored studio shares a 15.29-acre ranch with a four-bedroom house and a pond.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/959c8775193aaa9921d4.jpg",
+            "title": "We Love This Listing: Following the creek at Kilima Ranch | Love Our Listings",
+            "h1": "We Love This Listing: Following the creek at Kilima Ranch",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-05-384debae05/",
+            "description": "A 90-acre tract near Montgomery, Texas, brings pasture, mature trees and creek frontage together at the end of a road.",
+            "ogTitle": "We Love This Listing: Following the creek at Kilima Ranch | Love Our Listings",
+            "ogDescription": "A 90-acre tract near Montgomery, Texas, brings pasture, mature trees and creek frontage together at the end of a road.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/8a1a7e4a6f53f648a627.jpg",
+            "twitterTitle": "We Love This Listing: Following the creek at Kilima Ranch | Love Our Listings",
+            "twitterDescription": "A 90-acre tract near Montgomery, Texas, brings pasture, mature trees and creek frontage together at the end of a road.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/8a1a7e4a6f53f648a627.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -800,58 +776,58 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/9a3ed3741b39ef31197b9b33ea21960a1378710f812fc636c6ad76c632b75ab6.webp",
+                "src": "https://www.loveourlistings.com/images/source-properties/750abe250657aac6e29f47ec4c04fe3a6b572a7771cc26ff98db6548eac32f22.webp",
                 "alt": "Listing photograph 2",
                 "native": [
-                  1800,
-                  1080
+                  1920,
+                  1012
                 ],
                 "loaded": true,
                 "rendered": [
                   537,
-                  322
+                  283
                 ],
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/ce4a88ff7805d1bd8405dd19926bbf9ef83eda802d8c92fe13084ca18a279397.webp",
+                "src": "https://www.loveourlistings.com/images/source-properties/38c9b5b5bf8488b4f4e69c54c3abe527a2e68b20b5a2ea322d4cedc105d1263a.webp",
                 "alt": "Listing photograph 3",
                 "native": [
-                  1800,
+                  1620,
                   1080
                 ],
                 "loaded": true,
                 "rendered": [
                   537,
-                  322
+                  358
                 ],
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/0d09fad133b34403ab8f4b9ed45549caf23f588fb056b8c5c004a8c436ac9683.webp",
+                "src": "https://www.loveourlistings.com/images/source-properties/37296babe474018b14b9a49aee636e0888913f4817541d6ed474ac9d7e7882da.webp",
                 "alt": "Listing photograph 4",
                 "native": [
-                  1800,
-                  1080
+                  1920,
+                  1012
                 ],
                 "loaded": true,
                 "rendered": [
                   537,
-                  322
+                  283
                 ],
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/83e1de369db8ee4daa07796bf295cab87590901191b0bfcc3c9167eca83dc28a.webp",
+                "src": "https://www.loveourlistings.com/images/source-properties/51b1929c232549db5c096064315f6afd9962c64c0e25eec84562de1c9e521d1c.webp",
                 "alt": "Listing photograph 5",
                 "native": [
-                  1800,
-                  1080
+                  1673,
+                  940
                 ],
                 "loaded": true,
                 "rendered": [
                   537,
-                  322
+                  302
                 ],
                 "fit": "contain"
               }
@@ -860,18 +836,18 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/959c8775193aaa9921d4.jpg",
+            "src": "/images/source-properties/8a1a7e4a6f53f648a627.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Soma Ranch \u2014 property photograph"
+            "alt": "Kilima Ranch at Saint Beulah Chapel \u2014 property photograph"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "5fca91f33c2fe55e9edc25cd2689afe261440d91809ff048bf334c71dc95f8a0",
+          "screenshotSha256": "43f53f3c09b450aa805d15ca7c6dafc38a9a80fba738b3ef63f27fb6f3a3960e",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 320
+              "textLength": 258
             }
           ],
           "bodyScreenshot": "desktop-article-body.jpg"
@@ -900,8 +876,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/6f79adf997bda1e5bd05.jpg",
-                "alt": "2856 Hurlingham Drive, Wellington, FL 33414 \u2014 property photograph",
+                "src": "https://www.loveourlistings.com/images/source-properties/16a00f85082b4ba02a2a.jpg",
+                "alt": "2136 Bayou Road in Punta Gorda Isles, Florida",
                 "native": [
                   1600,
                   900
@@ -936,7 +912,7 @@
             ]
           },
           "screenshot": "phone-home.jpg",
-          "screenshotSha256": "c01a45bdbcf3019c70d09a0d2f770b8611216ca48491d39fcbc7f2a1a566a89f"
+          "screenshotSha256": "507063a28ea22cccf9403687dee4f8fa6b7c65596b244a05706769654daf8942"
         },
         {
           "page": "journal",
@@ -975,8 +951,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/959c8775193aaa9921d4.jpg",
-                "alt": "Soma Ranch \u2014 property photograph",
+                "src": "https://www.loveourlistings.com/images/source-properties/8a1a7e4a6f53f648a627.jpg",
+                "alt": "Kilima Ranch at Saint Beulah Chapel \u2014 property photograph",
                 "native": [
                   1600,
                   900
@@ -989,8 +965,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/31356243287fc9389f73.jpg",
-                "alt": "690 SW 1st Ct Phii09, Miami, FL 33130 \u2014 property photograph",
+                "src": "https://www.loveourlistings.com/images/source-properties/f1f9a4a0287654fe1a45.jpg",
+                "alt": "1445 16th St Ph-4, Miami Beach, FL 33139 \u2014 property photograph",
                 "native": [
                   1600,
                   900
@@ -1007,27 +983,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "879185c4b4c3c66c324ef61d30da147b936d70b123144a5e958caa39005973f2"
+          "screenshotSha256": "483245be351218d7e2d5faceaa186672e48e01b67ab44d004f6235099c317722"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-15-67abeb7fd8/",
+          "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-05-384debae05/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: Soma Ranch turns a barn into a place to dance | Love Our Listings",
-            "h1": "We Love This Listing: Soma Ranch turns a barn into a place to dance",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-15-67abeb7fd8/",
-            "description": "In Montgomery, Texas, a mirrored studio shares a 15.29-acre ranch with a four-bedroom house and a pond.",
-            "ogTitle": "We Love This Listing: Soma Ranch turns a barn into a place to dance | Love Our Listings",
-            "ogDescription": "In Montgomery, Texas, a mirrored studio shares a 15.29-acre ranch with a four-bedroom house and a pond.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/959c8775193aaa9921d4.jpg",
-            "twitterTitle": "We Love This Listing: Soma Ranch turns a barn into a place to dance | Love Our Listings",
-            "twitterDescription": "In Montgomery, Texas, a mirrored studio shares a 15.29-acre ranch with a four-bedroom house and a pond.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/959c8775193aaa9921d4.jpg",
+            "title": "We Love This Listing: Following the creek at Kilima Ranch | Love Our Listings",
+            "h1": "We Love This Listing: Following the creek at Kilima Ranch",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-05-384debae05/",
+            "description": "A 90-acre tract near Montgomery, Texas, brings pasture, mature trees and creek frontage together at the end of a road.",
+            "ogTitle": "We Love This Listing: Following the creek at Kilima Ranch | Love Our Listings",
+            "ogDescription": "A 90-acre tract near Montgomery, Texas, brings pasture, mature trees and creek frontage together at the end of a road.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/8a1a7e4a6f53f648a627.jpg",
+            "twitterTitle": "We Love This Listing: Following the creek at Kilima Ranch | Love Our Listings",
+            "twitterDescription": "A 90-acre tract near Montgomery, Texas, brings pasture, mature trees and creek frontage together at the end of a road.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/8a1a7e4a6f53f648a627.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -1046,30 +1022,30 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/9a3ed3741b39ef31197b9b33ea21960a1378710f812fc636c6ad76c632b75ab6.webp",
+                "src": "https://www.loveourlistings.com/images/source-properties/750abe250657aac6e29f47ec4c04fe3a6b572a7771cc26ff98db6548eac32f22.webp",
                 "alt": "Listing photograph 2",
                 "native": [
-                  1800,
-                  1080
+                  1920,
+                  1012
                 ],
                 "loaded": true,
                 "rendered": [
                   342,
-                  205
+                  180
                 ],
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/ce4a88ff7805d1bd8405dd19926bbf9ef83eda802d8c92fe13084ca18a279397.webp",
+                "src": "https://www.loveourlistings.com/images/source-properties/38c9b5b5bf8488b4f4e69c54c3abe527a2e68b20b5a2ea322d4cedc105d1263a.webp",
                 "alt": "Listing photograph 3",
                 "native": [
-                  1800,
+                  1620,
                   1080
                 ],
                 "loaded": true,
                 "rendered": [
                   342,
-                  205
+                  228
                 ],
                 "fit": "contain"
               }
@@ -1078,23 +1054,23 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/959c8775193aaa9921d4.jpg",
+            "src": "/images/source-properties/8a1a7e4a6f53f648a627.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Soma Ranch \u2014 property photograph"
+            "alt": "Kilima Ranch at Saint Beulah Chapel \u2014 property photograph"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "f85cacc36048ca745b38b76c1aa7cd2b661691e93a1f61cf8b68af1685a0aee1",
+          "screenshotSha256": "b5b02e51e86613c66062d3b93f83bc69e7009218aab92108acd092867e26ba0b",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 320
+              "textLength": 258
             },
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 219
+              "textLength": 249
             }
           ],
           "bodyScreenshot": "phone-article-body.jpg"
@@ -1117,11 +1093,32 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-ranches-2026-12-15-67abeb7fd8",
-        "publishedAt": "2026-12-18T13:55:44-07:00",
-        "image": "/images/source-properties/959c8775193aaa9921d4.jpg"
+        "slug": "we-love-ranches-2026-12-05-384debae05",
+        "publishedAt": "2026-12-18T13:59:34-07:00",
+        "image": "/images/source-properties/8a1a7e4a6f53f648a627.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-ranches-2026-12-05-384debae05",
+          "image": "/images/source-properties/8a1a7e4a6f53f648a627.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-penthouses-2026-12-15-ce8a02dbe7",
+          "image": "/images/source-properties/f1f9a4a0287654fe1a45.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
+        {
+          "slug": "we-love-mansions-2026-12-10-38c20ba401",
+          "image": "/images/source-properties/16a00f85082b4ba02a2a.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-ranches-2026-12-15-67abeb7fd8",
           "image": "/images/source-properties/959c8775193aaa9921d4.jpg",
@@ -2470,71 +2467,49 @@
           "width": 1600,
           "height": 900,
           "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-15-9e2501a917",
-          "image": "/images/source-properties/23950f51631eeec82f2c.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-15-6c46f9fae5",
-          "image": "/images/source-properties/46f5bea99b2f57be8864.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
-        },
-        {
-          "slug": "we-love-acreage-2026-11-24-6acd3a4911",
-          "image": "/images/source-properties/81c224b91ee6c98fd6fb.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
         }
       ],
-      "artifactId": 17267400365,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387052921/artifacts/17267071888",
-      "fresh": true,
-      "expiresAt": "2026-12-18T21:30:10.406000+00:00",
+      "artifactId": 17271600108,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396711274/artifacts/17269254448",
+      "fresh": false,
+      "expiresAt": "2026-12-18T22:28:17.426000+00:00",
       "green": false
     },
     "supervisor": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-18T20:55:35.897157+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50386467514",
-      "trigger": "workflow_dispatch",
+      "checkedAt": "2026-12-18T21:58:55.387756+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396943549",
+      "trigger": "schedule",
       "sotLoad": {
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "0e5dc9cd10299800ac89c0393de788e5ebecf551",
+        "sourceCommit": "d42061c4dbd3ef2abd2e2dfd22bd0e9d0798ed91",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50386173445"
+        "kind": "schedule"
       },
       "verified": false,
       "status": "failed",
       "findings": [
-        "publisher-run-receipt-mismatch",
+        "publisher-heartbeat-stale-or-missing",
         "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50386173445",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50384514477",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387061115",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387061115",
       "publisherOutcome": "published-and-verified-with-blockers",
-      "publisherReceiptAgeSeconds": 646.497588,
+      "publisherReceiptAgeSeconds": 3526.185923,
       "publisherOperationalStatus": "published-and-verified-with-blockers",
       "queueProgress": {
-        "checkedAt": "2026-12-18T20:44:49.952970+00:00",
+        "checkedAt": "2026-12-18T21:00:09.593133+00:00",
         "runtimeState": "running",
         "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
@@ -2612,17 +2587,18 @@
           }
         ],
         "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 31,
-        "inScopeQueueCandidates": 1,
-        "attemptedThisRun": 1,
-        "skippedThisRun": 30,
+        "candidatesConsidered": 34,
+        "inScopeQueueCandidates": 4,
+        "attemptedThisRun": 3,
+        "skippedThisRun": 31,
         "outcomes": {
           "not-individual-property": 1,
           "deferred-writer-access": 29,
-          "stored-awaiting-verification": 1
+          "stored-awaiting-verification": 3,
+          "deferred-article-limit": 1
         },
-        "newFeaturesStored": 1,
-        "verifiedPublicationsThisRun": 1,
+        "newFeaturesStored": 3,
+        "verifiedPublicationsThisRun": 3,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -2986,9 +2962,33 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.haydenoutdoors.com/land-for-sale/pine-ridge-ranch/",
-            "sourceId": "reviewed-hayden-outdoors",
-            "title": "Pine Ridge Ranch",
+            "sourceUrl": "https://movewithmomentum.com/listings/idx-stellar/2136-bayou-road-punta-gorda",
+            "sourceId": "reviewed-momentum-realty",
+            "title": "2136 Bayou Road, Punta Gorda, FL 33950 | MLS #C7530101",
+            "collection": "mansions",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://movewithmomentum.com/listings/idx-miami/1445-16th-st-ph-4-miami-beach",
+            "sourceId": "reviewed-momentum-realty",
+            "title": "1445 16th St Ph-4, Miami Beach, FL 33139 | MLS #A12137871",
+            "collection": "penthouses",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.ranchflip.com/ranch/1002102/kilima-ranch-at-saint-beulah-chapel-montgomery-montgomery-county-texas",
+            "sourceId": "reviewed-ranchflip",
+            "title": "Kilima Ranch at Saint Beulah Chapel - For Sale - Montgomery County, TX | RANCHFLIP",
             "collection": "ranches",
             "outcome": "stored-awaiting-verification",
             "failedAttempts": 0,
@@ -2996,27 +2996,39 @@
             "nextAttemptAt": null,
             "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
+            "sourceId": "reviewed-momentum-realty",
+            "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
+            "collection": "mansions",
+            "outcome": "deferred-article-limit",
+            "failedAttempts": 1,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "Section has filled its daily slots",
+            "duplicateOfArticleSlug": null
           }
         ]
       },
       "apiAccessReceipt": {
-        "runId": "50384514477",
+        "runId": "50387061115",
         "status": "reviewed-only",
-        "checkedAt": "2026-12-18T20:44:10.904394+00:00"
+        "checkedAt": "2026-12-18T20:59:34.341978+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
         "lastVerifiedPublication": {
-          "id": "loveourlistings.com:we-love-ranches-2026-12-13-85ff00114a",
+          "id": "loveourlistings.com:we-love-mansions-2026-12-10-38c20ba401",
           "site": "loveourlistings.com",
-          "title": "We Love This Listing: A choice of rides at Pine Ridge Ranch",
-          "publishedAt": "2026-12-18T13:44:10-07:00",
-          "verifiedAt": "2026-12-18T20:46:04.896342+00:00",
-          "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-13-85ff00114a/",
+          "title": "We Love This Listing: A Punta Gorda house with a second act upstairs",
+          "publishedAt": "2026-12-18T13:59:34-07:00",
+          "verifiedAt": "2026-12-18T21:01:18.846549+00:00",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-10-38c20ba401/",
           "status": "done",
-          "checkedAt": "2026-12-18T20:46:05.080845+00:00"
+          "checkedAt": "2026-12-18T21:01:18.961144+00:00"
         },
-        "ageSeconds": 686.812029,
+        "ageSeconds": 3561.939155,
         "inspectionRequired": false,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
@@ -3024,10 +3036,10 @@
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "f299e9c70c891cca4cff2b38ad12a8776a0870c2",
+        "sourceCommit": "31fce12be165a525f428a6cbe6a7cbca37052570",
         "trigger": "push"
       },
-      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-13-85ff00114a/",
+      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-05-384debae05/",
       "matchedPublishedPage": true,
       "actualSourceApiDeploymentPublicationChecks": true,
       "sourceCount": 7,
@@ -3036,10 +3048,10 @@
         "christies-property"
       ],
       "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50384424941",
-        "checkedAt": "2026-12-18T20:43:57.083Z",
+        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396711274",
+        "checkedAt": "2026-12-18T21:58:17.426Z",
         "status": "failed",
-        "artifactId": 17264753498
+        "artifactId": 17271600108
       },
       "checksExecuted": [
         "actual publisher run and durable receipt pairing",
@@ -3049,9 +3061,9 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 17267170618,
-      "fresh": true,
-      "expiresAt": "2026-12-18T21:25:35.897157+00:00",
+      "artifactId": 17271720215,
+      "fresh": false,
+      "expiresAt": "2026-12-18T22:28:55.387756+00:00",
       "green": false
     },
     "watchdog": {
@@ -3072,21 +3084,21 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "31fce12be165a525f428a6cbe6a7cbca37052570",
+      "sourceCommit": "d42061c4dbd3ef2abd2e2dfd22bd0e9d0798ed91",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-18T21:00:09.593133+00:00",
+      "observedAt": "2026-12-18T23:54:50.197131+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387061115",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387061115",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50413818463",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50413818463",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-      "rawTrigger": "push",
-      "trigger": "push",
+      "rawTrigger": "schedule",
+      "trigger": "managed-scheduler",
       "runtimeVerified": true,
       "fresh": true,
       "findings": [
@@ -3104,28 +3116,28 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387061115"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50413818463"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "31fce12be165a525f428a6cbe6a7cbca37052570",
+      "sourceCommit": "d42061c4dbd3ef2abd2e2dfd22bd0e9d0798ed91",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-18T21:00:10.406Z",
+      "observedAt": "2026-12-18T21:58:17.426Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387052921",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387052921/artifacts/17267400365",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396711274",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396711274/artifacts/17271600108",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-      "rawTrigger": "workflow_run",
+      "rawTrigger": "schedule",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": true,
+      "fresh": false,
       "findings": [
         "published-archive/one-at-palm-jumeirah-three-views: invalid-local-image-reference",
         "published-archive/little-normans-cay-exumas: invalid-local-image-reference",
@@ -3139,42 +3151,42 @@
         "published-archive/301-trousdale-place-beverly-hills: invalid-local-image-reference",
         "published-archive/we-love-beach-properties-2026-11-24-fa9163f778: native-below1600x900"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387052921/artifacts/17267071888",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387052921/artifacts/17267071888",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396711274/artifacts/17269254448",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396711274/artifacts/17269254448",
       "pageUrls": [
-        "https://www.loveourlistings.com/",
-        "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-15-67abeb7fd8/",
-        "https://www.loveourlistings.com/journal/"
+        "https://www.loveourlistings.com/journal/",
+        "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-05-384debae05/",
+        "https://www.loveourlistings.com/"
       ]
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "0e5dc9cd10299800ac89c0393de788e5ebecf551",
+      "sourceCommit": "d42061c4dbd3ef2abd2e2dfd22bd0e9d0798ed91",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-18T20:55:35.897157+00:00",
+      "observedAt": "2026-12-18T21:58:55.387756+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50386467514",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50386467514/artifacts/17267170618",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396943549",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50396943549/artifacts/17271720215",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-      "rawTrigger": "workflow_dispatch",
+      "rawTrigger": "schedule",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": true,
+      "fresh": false,
       "findings": [
-        "publisher-run-receipt-mismatch",
+        "publisher-heartbeat-stale-or-missing",
         "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50386173445",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50387061115",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
