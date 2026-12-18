@@ -32,6 +32,7 @@ jobs:
           from urllib.parse import urljoin
           now=datetime.now(timezone.utc)
           sources=[s for s in json.load(open("operations/site-sop.json"))["sources"] if "google" not in s["id"]]
+          sources=[]
           sources.append(dict(id="hawaiilife",name="Hawaiʻi Life",url="https://www.hawaiilife.com/blog/feed/",articleHosts=["www.hawaiilife.com"]))
           seen={r["item"]["url"] for r in json.load(open("operations/reviewed-properties.json"))["items"].values() if "item" in r}
           def feeds(s):
@@ -46,27 +47,18 @@ jobs:
            try:
             page=get(url).decode("utf8","replace")
             if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',page),re.I):raise ValueError("rights hold")
-            if i['sourceId'] not in ('countrylife-property','robb-property'):return
-            if any(x in i['title'].lower() for x in ['portfolio','figurine','mural has','auctions','chef','six delightful','best houses']):return
-            frames=re.findall(r'<figure\b[^>]*>(.*?)</figure>',page,re.S)
-            body=[html.unescape(re.sub(r'<[^>]+>','',x)).strip() for x in re.findall(r'<p\b[^>]*>(.*?)</p>',page,re.S)]
-            body=[x for x in body if len(x)>70 and not re.search('subscribe|privacy policy|newsletter|sign up|affiliate|copyright|Terms of|advertising|all rights|cookies|our site',x,re.I)]
-            pics=[]
-            for f in frames[:6]:
-             links=re.findall(r'https://(?:cdn.mos.cms.futurecdn.net/|robbreport.com/wp-content/uploads/)[\w./%+-]+[.](?:jpg|jpeg|png|webp)',f,re.I)
-             if not links:continue
-             link=links[0]
-             cap=html.unescape(re.sub('<[^>]+>',' ',f))
-             try:
-              import io,hashlib
-              from PIL import Image
-              data=get(link)
-              with Image.open(io.BytesIO(data)) as img:
-               pics.append([link,*img.size,hashlib.sha256(data).hexdigest(),' '.join(cap.split())[:130]])
-             except Exception as e:continue
-            print("PHOTO",json.dumps([url,pics,body[:6]]))
+            body=re.search(r'<article class="ar-prose post-prose">(.*?)</article>',page,re.S)
+            if not body or not re.search('shore|coast|ocean|beach|Maui Kamaole|kaneohe|puako|Princeville|Hapuna|penthouse',i['title'],re.I):return
+            frames=re.findall(r'<img\b[^>]*>',body[1])
+            hero=re.search(r'<figure class="ar-hero [^"]*">.*?<img src="([^"]+)"',page,re.S)
+            print("ISLAND",json.dumps([url,i["feedPublishedAt"],i["title"],html.unescape(re.sub('<[^>]+>',' ',body[1])).strip()[:470],hero[1] if hero else None,len(frames),frames[0][:370] if frames else None,re.findall('<a [^>]*href="(https://www.hawaiilife.com/(?:listings|mls)/[^"]+)"',body[1])[:2]]))
            except Exception as e:print("HELD",i['title'],str(e)[:60])
           with ThreadPoolExecutor(4) as pool:
            items=[i for group in pool.map(feeds,sources) for i in group]
            list(pool.map(check,items))
+          for site in ["www.charlesmccarthy.com","platinumluxuryauctions.com","www.toptenrealestatedeals.com"]:
+           try:
+            x=get("https://"+site+"/sitemap_index.xml").decode()
+            print("BROKER",site,re.findall(r'<loc>([^<]+)</loc>',x)[:12])
+           except Exception as e:print("BROKER",site,str(e)[:60])
           PY
