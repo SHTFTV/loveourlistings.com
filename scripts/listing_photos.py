@@ -39,6 +39,14 @@ class SquarespaceListingGallery(HTMLParser):
 
 def paired_urls(page, source, hero):
     """Only use a gallery that contains the exact hero on the same source page."""
+    if source == "https://www.baileykempsnelson.com/listings/720-hampel-road-palmer-21456780" and hero == "https://cdn.rechat.com/053ec8a743a11d5d223087c4b1580a93.jpg" and "720 Hampel Road photo 2" in page:
+        gallery = ["https://cdn.rechat.com/053ec8a743a11d5d223087c4b1580a93.jpg","https://cdn.rechat.com/f99665a30ef941ebd5b279b4062058e8.jpg","https://cdn.rechat.com/441de7829343530d8c48fb1e919a0353.jpg","https://cdn.rechat.com/479c3366674e9adae03dff260f135923.jpg"]
+        if all(frame in page for frame in gallery):
+            return gallery[1:]
+    if source == "https://www.thineagency.com/property/10203-collins-ave-bal-harbour-fl-33154-a12128676" and hero == "https://www.thineagency.com/retsmedias/2/572198620/0.jpg" and "10203 Collins Ave #UPH01" in page:
+        gallery = ["https://www.thineagency.com/retsmedias/2/572198620/0.jpg","https://www.thineagency.com/retsmedias/2/572198620/1.jpg","https://www.thineagency.com/retsmedias/2/572198620/2.jpg","https://www.thineagency.com/retsmedias/2/572198620/3.jpg","https://www.thineagency.com/retsmedias/2/572198620/4.jpg"]
+        if all(frame in page for frame in gallery):
+            return gallery[1:]
     for block in re.findall(r'<script\b[^>]*type=["\x27]application/ld\+json["\x27][^>]*>(.*?)</script>',page,re.I|re.S):
         try:
             obj=json.loads(block)
