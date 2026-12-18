@@ -110,6 +110,16 @@ def prepared_copy(item,records,validated):
  return bool(record and not record.get('reviewRequired') and not record.get('mediaOnly')
              and all(record.get(k) for k in ('title','deck','paragraphs','media','requiredSourceEvidence','reviewedAt','reviewBasis')))
 
+def daily_sections(cfg,state,curated,now):
+ cadence=cfg.get('publicationCadence',{})
+ limit=cadence.get('perCollectionDaily')
+ if not limit:return {}
+ zone=ZoneInfo(cadence['dayZone'])
+ day=now.astimezone(zone).date()
+ # Pending articles reserve slots until their existing verification finishes.
+ rows={a['slug']:a for a in [*curated,*state['articles']]}
+ return {c:sum(1 for a in rows.values() if a.get('collection')==c and datetime.fromisoformat(a['publishedAt'].replace('Z','+00:00')).astimezone(zone).date()==day) for c in cfg['collections']}
+
 def main(root=ROOT,fetch=get,now=None):
  now=now or datetime.now(UTC);cfg=json.loads((root/'operations/site-sop.json').read_text());prior=json.loads((root/'operations/prior-posts.json').read_text());sp=root/'operations/publisher-state.json';state=json.loads(sp.read_text()) if sp.exists() else {'schemaVersion':1,'runs':[],'articles':[],'quarantine':[],'discovery':[]}
  urls={canonical(u) for p in prior for u in p['sourceUrls'] if u.startswith('https://')};urls.update(source_key(a['source']) for a in state['articles'])
@@ -118,6 +128,8 @@ def main(root=ROOT,fetch=get,now=None):
   urls.update(canonical(a['sourceUrl']) for a in json.loads(curated_path.read_text()))
  hashes={a['source']['summaryHash'] for a in state['articles']};report={'startedAt':now.isoformat(),'sopVersion':cfg['version'],'sotLoad':{'canonicalSource':'https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json','version':cfg['version'],'sha256':hashlib.sha256((root/'operations/site-sop.json').read_bytes()).hexdigest(),'sourceCommit':os.environ.get('LOADED_SOURCE_COMMIT'),'trigger':os.environ.get('GITHUB_EVENT_NAME','local-test')},'runUrl':os.environ.get('GITHUB_SERVER_URL','https://github.com')+'/'+os.environ.get('GITHUB_REPOSITORY','SHTFTV/loveourlistings.com')+'/actions/runs/'+os.environ.get('GITHUB_RUN_ID','local-test'),'sources':[],'articles':[],'duplicates':0,'quarantined':0,'discovered':0,'productionVerified':False};candidates=[]
  report['automaticTriggerProof']=verify_automatic_trigger(now=now)
+ counts=daily_sections(cfg,state,json.loads(curated_path.read_text()) if curated_path.exists() else [],now)
+ if counts:report['reservedBySectionAtStart']=counts.copy()
  # Enforce the slot on recovery and manual runs too.
  if cfg.get('minimumReleaseDays') and state['articles']:
   from zoneinfo import ZoneInfo
@@ -229,6 +241,8 @@ def main(root=ROOT,fetch=get,now=None):
   candidates=ready
  for collection,item in fair_candidates(candidates,queue,state,cfg['collectionPriority'],source_key):
   row=queue[source_key(item)]
+  if counts and counts[collection]>=cfg['publicationCadence']['perCollectionDaily']:
+   row['status']='queued-next-cycle';decision(report,item,row,'deferred-article-limit','Section has filled its daily slots');continue
   record=records.get(item['url'],{})
   if record.get('summaryHash')==item['summaryHash'] and record.get('reviewRequired'):
    reason=record['holdReason'];row.update(status='review-required',lastError=reason);decision(report,item,row,'review-required',reason)
@@ -273,6 +287,7 @@ def main(root=ROOT,fetch=get,now=None):
    a=feature(item,collection,now,cfg,sourceImage,reviewed)
    a['gallery']=photos
    validate(a)
+   if counts:counts[collection]+=1
    state['articles'].append(a);urls.add(source_key(item));hashes.add(item['summaryHash']);report['articles'].append({'slug':a['slug'],'title':a['title'],'collection':collection,'url':cfg['origin']+'/journal/'+a['slug']+'/','publishedAt':a['publishedAt'],'sourceUrl':item['url'],'propertyId':item.get('propertyId')});queue[source_key(item)].update(status='stored-awaiting-verification',lastAttemptAt=now.isoformat(),lastError=None);decision(report,item,row,'stored-awaiting-verification','New feature awaits actual deployment and live verification');sp.write_text(json.dumps(state,indent=2)+'\n')
   except Exception as e:
    queue[source_key(item)].update(status='retry',lastAttemptAt=now.isoformat(),attempts=queue[source_key(item)].get('attempts',0)+1,lastError=str(e));sp.write_text(json.dumps(state,indent=2)+'\n')

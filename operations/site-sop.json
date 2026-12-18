@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 14,
+  "version": 15,
   "origin": "https://www.loveourlistings.com",
   "timezone": "America/Vancouver",
   "brand": "Love Our Listings",
@@ -8,9 +8,9 @@
   "featureCTA": "Want to see your property here?",
   "publicationMode": "automatic-validation-and-quarantine",
   "scheduleUTC": "43 17 * * 3",
-  "minimumReleaseDays": 7,
+  "minimumReleaseDays": 0,
   "lookbackDays": 14,
-  "maxArticlesPerRun": 1,
+  "maxArticlesPerRun": 6,
   "collections": [
     "waterfront",
     "mansions",
@@ -30,7 +30,7 @@
   "sources": [
     {
       "id": "sothebys-property",
-      "name": "Sotheby\u2019s International Realty",
+      "name": "Sotheby’s International Realty",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "articleHosts": [
         "www.sothebysrealty.com"
@@ -60,7 +60,7 @@
     },
     {
       "id": "christies-property",
-      "name": "Christie\u2019s International Real Estate",
+      "name": "Christie’s International Real Estate",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "articleHosts": [
         "www.christiesrealestate.com"
@@ -70,7 +70,7 @@
     },
     {
       "id": "google-luxury",
-      "name": "Google News RSS \u00b7 luxury property discovery",
+      "name": "Google News RSS · luxury property discovery",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "articleHosts": [
         "news.google.com"
@@ -81,7 +81,7 @@
     },
     {
       "id": "google-waterfront",
-      "name": "Google News RSS \u00b7 waterfront property discovery",
+      "name": "Google News RSS · waterfront property discovery",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "articleHosts": [
         "news.google.com"
@@ -254,7 +254,7 @@
             "https://futureplc.com/terms-and-conditions-uk/"
           ],
           "status": "hold-explicit-source-restriction",
-          "reason": "Future\u2019s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
+          "reason": "Future’s official terms restrict modification and separate reuse of its published photographs and require a licence for commercial use. No asset-specific clearance is documented for this Country Life image.",
           "affectedExamples": [
             "Attenborough Cambridge cottage"
           ],
@@ -276,7 +276,7 @@
     },
     "gallery": "Show multiple distinct photos from the exact listing, including interiors and exteriors when available. Use original linked photos at their native size without enlargement. Maintain the 1600x900 standard for magazine feature placement. Verify gallery image responses, captions, article, cards and social metadata."
   },
-  "maxReviewedArticlesPerRun": 1,
+  "maxReviewedArticlesPerRun": 6,
   "retryPolicy": {
     "maxAttempts": 5,
     "cooldownHours": 6,
@@ -367,8 +367,10 @@
   "publicationCadence": {
     "mode": "publish-on-eligibility",
     "hours": "24/7",
-    "dailyTargetMinimum": 7,
+    "dailyTargetMinimum": 18,
     "holdForScheduledBatch": false,
-    "stopAtDailyTarget": false
+    "stopAtDailyTarget": true,
+    "perCollectionDaily": 3,
+    "dayZone": "America/Dawson_Creek"
   }
 }

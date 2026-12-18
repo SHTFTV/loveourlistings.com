@@ -3,6 +3,9 @@ on:
   schedule:
     # Weekly Pacific Wednesday release.
     - cron: '43 17 * * 3'
+  push:
+    branches: [main]
+    paths: ['operations/site-sop.json', 'operations/reviewed-properties.json']
   workflow_dispatch:
     inputs:
       automatic_recovery:
@@ -24,6 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
+      - run: git config --global http.version HTTP/1.1
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main

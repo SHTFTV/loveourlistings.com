@@ -58,10 +58,14 @@ for article in sorted(verified.values(), key=lambda a: datetime.fromisoformat(a[
     distinct[article['slug']] = article
 today = sorted((a for a in distinct.values() if datetime.fromisoformat(a['publishedAt']).astimezone(zone).date().isoformat() == day), key=lambda a: datetime.fromisoformat(a['publishedAt']), reverse=True)
 target = sop['publicationCadence']['dailyTargetMinimum']
+section_target = sop['publicationCadence']['perCollectionDaily']
+sections = {c: sum(a.get('collection') == c for a in today) for c in sop['collections']}
+missing = {c: max(0,section_target-n) for c,n in sections.items()}
 latest = max(distinct.values(), key=lambda a: datetime.fromisoformat(a['publishedAt'])) if distinct else None
 proof = {'schemaVersion': 1, 'site': 'loveourlistings.com', 'date': day, 'timezone': zone.key,
          'dailyTargetMinimum': target, 'distinctNewLiveVerifiedPosts': len(today),
-         'shortfall': max(0, target - len(today)), 'targetMet': len(today) >= target,
+         'shortfall': sum(missing.values()), 'targetMet': not any(missing.values()),
+         'bySection': sections, 'remainingBySection': missing, 'targetPerSection': section_target,
          'latestVerifiedAt': max((a['verifiedAt'] for a in distinct.values()), default=None),
          'latestPublishedAt': latest['publishedAt'] if latest else None,
          'articles': today, 'verificationScope': 'Actual public article text/date/source plus journal manifest, index, feed and sitemap; source dates remain separate from new publication dates.',
@@ -74,7 +78,7 @@ if not cloud:
     status['runtime'] = 'Operator-assisted recovery; unattended execution status is separate'
 status['verifiedAt'] = proof['latestVerifiedAt']
 status['lastVerifiedFeatures'] = today or ([latest] if latest else [])
-status['dailyPublicationProgress'] = {k: proof[k] for k in ['date', 'timezone', 'dailyTargetMinimum', 'distinctNewLiveVerifiedPosts', 'shortfall', 'targetMet', 'latestVerifiedAt', 'latestPublishedAt']}
+status['dailyPublicationProgress'] = {k: proof[k] for k in ['date', 'timezone', 'bySection', 'remainingBySection', 'targetPerSection', 'dailyTargetMinimum', 'distinctNewLiveVerifiedPosts', 'shortfall', 'targetMet', 'latestVerifiedAt', 'latestPublishedAt']}
 path.write_text(json.dumps(status, indent=2) + '\n')
 events_path = ROOT / 'public/publication-results.json'
 events = json.loads(events_path.read_text())
