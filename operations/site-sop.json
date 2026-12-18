@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": 15,
+  "version": 16,
   "origin": "https://www.loveourlistings.com",
   "timezone": "America/Vancouver",
   "brand": "Love Our Listings",
   "featureBrand": "We Love This Listing",
   "featureCTA": "Want to see your property here?",
   "publicationMode": "automatic-validation-and-quarantine",
-  "scheduleUTC": "43 17 * * 3",
+  "scheduleUTC": "43 * * * *",
   "minimumReleaseDays": 0,
   "lookbackDays": 14,
   "maxArticlesPerRun": 6,
@@ -304,12 +304,12 @@
   "automaticRecovery": {
     "publisher": ".github/workflows/property-publisher.yml",
     "health": ".github/workflows/property-health.yml",
-    "pollMinutes": 5,
+    "pollMinutes": 60,
     "minimumBetweenPublisherStartsSeconds": 300,
-    "method": "Publisher always hands off to same-repository health workflow; health waits five minutes and dispatches only existing inactive publisher. Native hourly cron remains independent backup.",
+    "method": "Hourly publisher with a four-hour recovery check for the existing inactive publisher.",
     "credential": "GitHub-managed ephemeral same-repository GITHUB_TOKEN; Actions write only as needed; no personal token",
     "evidence": "Report workflow_dispatch plus independently verified health origin; never label recovery as native schedule",
-    "safeguards": "Existing sole-writer concurrency; max2 ordinary articles; max4 candidate attempts;6h failed-item cooldown;5 attempts; preserve history/deduplication; per-item source/media failures remain visible and cannot stop recovery handoff"
+    "safeguards": "Existing sole-writer concurrency; max6 articles per run, three per collection daily; max4 candidate attempts;6h failed-item cooldown;5 attempts; preserve history/deduplication; per-item source/media failures remain visible and cannot stop recovery handoff"
   },
   "fourRoles": {
     "priority": 2,

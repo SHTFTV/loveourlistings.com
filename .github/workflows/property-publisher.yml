@@ -1,8 +1,8 @@
 name: Love Our Listings RSS to verified publication
 on:
   schedule:
-    # Weekly Pacific Wednesday release.
-    - cron: '43 17 * * 3'
+    # Check prepared features hourly. The publisher enforces daily slots per collection.
+    - cron: '43 * * * *'
   push:
     branches: [main]
     paths: ['operations/site-sop.json', 'operations/reviewed-properties.json']
