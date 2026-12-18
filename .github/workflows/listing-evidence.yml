@@ -41,13 +41,19 @@ jobs:
           def check(url):
            try:
             page=get(url).decode('utf8','replace')
-            if '/feed/' in url:
-             print("FEED",url,[(html.unescape(re.sub('<[^>]+>',' ',x))[:65],y,z[:16]) for x,y,z in re.findall(r'<item>.*?<title>(.*?)</title>.*?<link>([^<]+)</link>.*?<pubDate>([^<]+)',page,re.S)[:10]])
-            else:
-             children=re.findall(r'<loc>(https://[^<]+[.]xml)</loc>',page)
-             if children:print("MAP",url,children[:14])
-             else:print("UPDATES",url,[a for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',page) if b[:10]>="2026-12-04"][:8])
+            dates=re.findall(r'(?:published_time["\x27] content=["\x27]|datePublished["\x27]\s*:\s*["\x27]|datetime=")([0-9T+:\-Z]+)',page)
+            print("DATE",url,dates[:1])
+            if not dates or not "2026-12-04"<=dates[0][:10]<=now.date().isoformat():return
+            pics=list(dict.fromkeys(re.findall(r'https://republicranches.com/wp-content/uploads/[^" ?\x27<>]+?\.(?:jpe?g|png|webp)',page,re.I)))
+            print("TAGS",url,pics[:3],len(pics))
+            txt=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',page,flags=re.S))).split())
+            print("RANCH",json.dumps([url,dates[0],txt[:1500]]))
            except Exception as e:print("ISSUE",url,str(e)[:80])
-          urls=['https://republicranches.com/sitemap_index.xml','https://fayranches.com/sitemap_index.xml','https://www.landbrokermls.com/sitemap.xml','https://rolandandeddy.com/feed/','https://www.sothebysrealty.com/extraordinary-living-blog/feed/','https://www.mansionglobal.com/rss/luxury-real-estate-news','https://www.luxuryportfolio.com/blog/feed/','https://www.ranchland.com/sitemap.xml','https://www.horseproperties.net/blog/feed/','https://www.sothebysrealty.com/extraordinary-living-blog/category/luxury-real-estate/feed/','https://www.landreport.com/feed/','https://palmandparcel.com/sitemap.xml']
-          with ThreadPoolExecutor(4) as pool:list(pool.map(check,urls))
+          urls=[]
+          for feed in ['https://republicranches.com/properties-sitemap.xml','https://republicranches.com/properties-sitemap2.xml']:
+           x=get(feed).decode()
+           r=[(b,a) for a,b in re.findall(r'<loc>(https://republicranches.com/properties/[^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if b[:10]>="2026-12-04"]
+           urls+=sorted(r,reverse=True)[:14]
+          print("CANDIDATES",len(urls))
+          with ThreadPoolExecutor(3) as pool:list(pool.map(check,[a for b,a in urls]))
           PY
