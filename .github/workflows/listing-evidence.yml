@@ -41,13 +41,26 @@ jobs:
           def check(url):
            try:
             page=get(url).decode('utf8','replace')
-            if '/feed/' in url:
-             print("FEED",url,[(html.unescape(re.sub('<[^>]+>',' ',x))[:65],y,z[:16]) for x,y,z in re.findall(r'<item>.*?<title>(.*?)</title>.*?<link>([^<]+)</link>.*?<pubDate>([^<]+)',page,re.S)[:10]])
-            else:
-             children=re.findall(r'<loc>(https://[^<]+[.]xml)</loc>',page)
-             if children:print("MAP",url,children[:14])
-             else:print("UPDATES",url,[a for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',page) if b[:10]>="2026-12-04"][:8])
+            dates=re.findall(r'(?:published_time["\x27] content=["\x27]|datePublished["\x27]\s*:\s*["\x27]|datetime=")([0-9T+:\-Z]+)',page)
+            if not dates or not "2026-12-04"<=dates[0][:10]<=now.date().isoformat():return
+            pics=re.findall(r'<meta [^>]*(?:og:image"|twitter:image")[^>]*>',page)
+            print("OG",url,dates[0],pics[:1])
+            body=re.findall(r'<p\b[^>]*>(.*?)</p>',page,re.S)
+            body=[' '.join(html.unescape(re.sub('<[^>]+>',' ',x)).split()) for x in body if len(x)>90]
+            meta=re.findall(r'<meta [^>]*name="description" content="([^"]+)"',page)
+            print("DATA",json.dumps([url,dates[0],meta[:1]," ".join(x for x in body if len(x)>80)[:1050]]))
            except Exception as e:print("ISSUE",url,str(e)[:80])
-          urls=['https://www.luxuryvillasmarbella.com/property-sitemap.xml','https://miamirealestate.com/blog-sitemap.xml','https://www.miamiluxuryhomes.com/post-sitemap2.xml','https://sothebysrealty.ca/sitemap.xml']+['https://'+host+'/sitemap_index.xml' for host in ['www.presello.com','www.luxuryestate.com','www.sunshineluxuryvillas.com','www.marbella-ev.com','theluxuryadress.com','www.luxuryvillasturkey.com','www.algarveproperty.com','www.homesoftherich.net','homesoftherich.net','www.luxuryhouses.eu','luxury-houses.net','www.miamicondoinvestments.com','www.oceanindependence.com','www.ranchmarketers.com','www.ranchinvestments.com','swanlandco.com','www.mirrranchgroup.com','www.svnsaunders.com','www.haydenoutdoors.com']]
-          with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
+          feeds=['https://www.haydenoutdoors.com/property-sitemap8.xml','https://www.haydenoutdoors.com/property-sitemap7.xml','https://www.swanlandco.com/properties-sitemap.xml','https://www.mirrranchgroup.com/mrg_ranch-sitemap2.xml','https://www.sunshineluxuryvillas.com/sitemap_property.xml']+['https://www.marbella-ev.com/exclusivelistings-sitemap%d.xml'%i for i in (1,2,3)]
+          try:feeds+=re.findall(r'<loc>(https://luxury-houses.net/post-sitemap\d+.xml)</loc>',get('https://luxury-houses.net/sitemap_index.xml').decode())[-2:]
+          except Exception:pass
+          def dates(feed):
+           try:
+            x=get(feed).decode()
+            r=[(b,a) for a,b in re.findall(r'<loc>(https://[^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if b[:10]>="2026-12-04" and re.search('ranch|penthouse|villa|estate|mansion|hills|luxury-houses',a,re.I)]
+            print("FEED",feed,len(r))
+            return [a for b,a in sorted(r,key=lambda x:("penthouse" in x[1],"ranch" in x[1],x[0]),reverse=True)[:8]]
+           except Exception as e:print("ERROR",feed,str(e)[:50]);return []
+          with ThreadPoolExecutor(4) as pool:
+           urls=[u for g in pool.map(dates,feeds) for u in g]
+           list(pool.map(check,urls))
           PY
