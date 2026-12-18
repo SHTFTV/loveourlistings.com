@@ -46,16 +46,25 @@ jobs:
            try:
             page=get(url).decode("utf8","replace")
             if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',page),re.I):raise ValueError("rights hold")
-            if i['sourceId']=='hawaiilife':
-             body=re.search(r'<article class="ar-prose post-prose">(.*?)</article>',page,re.S)
-             if not body:return
-             frames=re.findall(r'<img [^>]*?src="(/optimized/v1/[^"]+)"',body[1])
-             if not frames:return
-             print("FACT",json.dumps([url,i['feedPublishedAt'],i['title'],html.unescape(re.sub('<[^>]+>',' ',body[1])).strip()[:780],len(frames),frames[0]]))
-            elif i['sourceId'] in ('countrylife-property','robb-property'):
-             if any(x in i['title'].lower() for x in ['portfolio','figurine','mural has','auctions','chef','six delightful','best houses']):return
-             frames=re.findall(r'<figure\b[^>]*>(.*?)</figure>',page,re.S)
-             print("FEATURE",json.dumps([url,i["feedPublishedAt"],i['title'],i["summary"][:370],len(frames),[re.findall(r'<img [^>]*?src="([^"]+)"',x)[:1] for x in frames[:3]]]))
+            if i['sourceId'] not in ('countrylife-property','robb-property'):return
+            if any(x in i['title'].lower() for x in ['portfolio','figurine','mural has','auctions','chef','six delightful','best houses']):return
+            frames=re.findall(r'<figure\b[^>]*>(.*?)</figure>',page,re.S)
+            body=[html.unescape(re.sub(r'<[^>]+>','',x)).strip() for x in re.findall(r'<p\b[^>]*>(.*?)</p>',page,re.S)]
+            body=[x for x in body if len(x)>70 and not re.search('subscribe|privacy policy|newsletter|sign up|affiliate|copyright|Terms of|advertising|all rights|cookies|our site',x,re.I)]
+            pics=[]
+            for f in frames[:6]:
+             links=re.findall(r'https://(?:cdn.mos.cms.futurecdn.net/|robbreport.com/wp-content/uploads/)[\w./%+-]+[.](?:jpg|jpeg|png|webp)',f,re.I)
+             if not links:continue
+             link=links[0]
+             cap=html.unescape(re.sub('<[^>]+>',' ',f))
+             try:
+              import io,hashlib
+              from PIL import Image
+              data=get(link)
+              with Image.open(io.BytesIO(data)) as img:
+               pics.append([link,*img.size,hashlib.sha256(data).hexdigest(),' '.join(cap.split())[:130]])
+             except Exception as e:continue
+            print("PHOTO",json.dumps([url,pics,body[:6]]))
            except Exception as e:print("HELD",i['title'],str(e)[:60])
           with ThreadPoolExecutor(4) as pool:
            items=[i for group in pool.map(feeds,sources) for i in group]
