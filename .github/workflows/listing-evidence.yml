@@ -38,16 +38,20 @@ jobs:
           from listing_photos import paired_urls
           import hashlib,io
           from PIL import Image
-          urls=["https://www.luisgarciagroup.com/property-search/detail/134/A12128676/10203-collins-ave-bal-harbour-fl-33154/","https://global.bhhs.com/homes-for-sale/10203-Collins-Ave-Unit-UPH01-Bal-Harbour-FL-33154-442908107","https://www.thineagency.com/property/10203-collins-ave-bal-harbour-fl-33154-a12128676","https://palmandparcel.com/homes/bal-harbour/10203-collins-ave-uph01/","https://www.langrealty.com/property/43-A12128676-10203-Collins-Ave-Uph01-Bal-Harbour-FL-33154/","https://sunnyrealty.com/Condo-mls-A12031253.htm","https://www.nvrealtygroup.com/property/b26108906-18555-collins-avenue-4405-sunny-isles-beach-fl-33160/","https://www.zilbert.com/fl/sunny-isles-beach/building/porsche-design-tower/4405-B26108906","https://realvista.com/listing/18555-collins-avenue-4405-sunny-isles-beach-fl-b26108906/","https://www.rightmove.co.uk/properties/93658149","https://www.rightmove.co.uk/properties/95413107","https://www.onthemarket.com/details/20427443/","https://www.primelocation.com/new-homes/details/74355473/"]
+          urls=["https://www.baileykempsnelson.com/listings/720-hampel-road-palmer-21456780","https://www.thineagency.com/property/10203-collins-ave-bal-harbour-fl-33154-a12128676","https://www.luisgarciagroup.com/property-search/detail/134/A12128676/10203-collins-ave-bal-harbour-fl-33154/","https://www.zilbert.com/fl/sunny-isles-beach/building/porsche-design-tower/4405-B26108906","https://www.rightmove.co.uk/properties/93658149"]
           def check(url):
            try:
-            page=get(url).decode("utf8","replace")
-            if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',page),re.I):print('RESTRICTED',url);return
-            h=re.findall(r'<meta [^>]*og:image["\x27][^>]*>',page)
-            tags=re.findall(r'<img\b[^>]+>',page)
-            imgs=[x for x in tags if re.search('collins|westminster|whitehall|bal harbour|18555|4405|10203|gblhrdlad261032|photo [0-9]',x,re.I)][:2]
-            title=re.findall(r'<title>(.*?)</title>',page,re.S)
-            print("UNIT",json.dumps([url,str(title)[:140],h[:1],len(tags),[x[:300] for x in imgs]]))
-           except Exception as e:print('ISSUE',url,str(e)[:65])
+            page=get(url).decode('utf8','replace')
+            plain=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<script.*?</script>',' ',page,flags=re.S))).split())
+            limits=re.findall(r'.{0,80}(?:reproduc|redistribut|non.?commercial|personal use|republish|copyright|SERHANT).{0,140}',plain,re.I)
+            print('TERMS',json.dumps([url,limits[-5:],plain[:240]]))
+            if re.search('reproduc|redistribut|non.?commercial|personal use|republish',plain,re.I):return
+            pics=list(dict.fromkeys(re.findall(r'https://(?:www.thineagency.com/retsmedias/2/572198620/\d+.jpg|cdn.listingphotos.sierrastatic.com/pics3x/v\d+/134/134_A12128676_\d+.jpg|photos.zilbert.com/listing/3198127/\w+.jpg.w(?:1600|1920|2048).webp|media.rightmove.co.uk/dir/[^" ]{1,130}?(?:1600|2048)_?\w*.jpeg)',page)))
+            frames=[]
+            for img in pics[:5]:
+             raw=get(img);w,h=Image.open(io.BytesIO(raw)).size
+             frames.append([img,w,h,hashlib.sha256(raw).hexdigest()])
+            print('MATCH',json.dumps([url,frames]))
+           except Exception as e:print('ISSUE',url,str(e)[:80])
           with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           PY
