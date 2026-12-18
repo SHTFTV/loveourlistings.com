@@ -38,24 +38,31 @@ jobs:
           from listing_photos import paired_urls
           import hashlib,io
           from PIL import Image
+          urls=["https://texasranchsalesllc.com/property/supers-diamond-100-acre-hunting-edwards-county-texas/","https://texasranchsalesllc.com/property/stonewall-oaks-ranch-85-acre-hunting-gillespie-county-texas/","https://texasranchsalesllc.com/property/bonita-canyon-15-acre-event-venue-robertson-county-texas/","https://texasranchsalesllc.com/property/el-rancho-del-toro-157-acre-recreational-duval-county-texas/","https://texasranchsalesllc.com/property/twisted-3-ranch-169-acre-hunting-edwards-county-texas/","https://texasranchsalesllc.com/property/indian-valley-ranch-744-acre-hunting-kerr-county-texas/"]
+          def check(url):
+           try:
+            page=get(url).decode("utf8","replace")
+            if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',page),re.I):return
+            hero=re.search(r'<meta property="og:image" content="([^"]+)"',page)[1]
+            folder=hero.rsplit('/',1)[0]+'/'
+            photos=list(dict.fromkeys([hero]+re.findall(re.escape(folder)+r'[\w-]+(?<!x[0-9]{3})(?<!x[0-9]{4})\.jpg',page)))
+            items=[]
+            for u in photos[:5]:
+             b=get(u)
+             with Image.open(io.BytesIO(b)) as im:items.append([u,*im.size,hashlib.sha256(b).hexdigest()])
+            print("FRAMES",json.dumps([url,items]))
+           except Exception as e:print(str(e)[:70])
+          with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           def check(url):
            try:
             page=get(url).decode('utf8','replace')
-            dates=re.findall(r'(?:published_time["\x27] content=["\x27]|datePublished["\x27]\s*:\s*["\x27]|datetime=")([0-9T+:\-Z]+)',page)
-            print("DATE",url,dates[:1])
-            if not dates or not "2026-12-04"<=dates[0][:10]<=now.date().isoformat():return
-            pics=re.findall(r'<meta [^>]*(?:og:image"|twitter:image")[^>]*>',page)
-            print('OG',url,pics[:1])
-            txt=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',page,flags=re.S))).split())
-            print("RANCH",json.dumps([url,dates[0],txt[:2600]]))
+            if '/feed/' in url:
+             print("FEED",url,[(html.unescape(re.sub('<[^>]+>',' ',x))[:65],y,z[:16]) for x,y,z in re.findall(r'<item>.*?<title>(.*?)</title>.*?<link>([^<]+)</link>.*?<pubDate>([^<]+)',page,re.S)[:10]])
+            else:
+             children=re.findall(r'<loc>(https://[^<]+[.]xml)</loc>',page)
+             if children:print("MAP",url,children[:14])
+             else:print("UPDATES",url,[a for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',page) if b[:10]>="2026-12-04"][:8])
            except Exception as e:print("ISSUE",url,str(e)[:80])
-          urls=[]
-          for feed in ['https://www.livewaterproperties.com/aios-listings-sitemap.xml','https://www.harriganland.com/property-sitemap.xml','https://www.ranchlandrealestate.com/property-sitemap.xml','https://texasranchsalesllc.com/property-sitemap.xml','https://www.miamiluxuryhomes.com/post-sitemap2.xml']:
-           try:
-            x=get(feed).decode()
-            r=[(b,a) for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if b[:10]>="2026-12-04" and 'ranch' in a.lower()]
-            urls+=sorted(r,reverse=True)[:7]
-           except Exception as e:print("ISSUE",feed,str(e)[:50])
-          print("CANDIDATES",len(urls))
-          with ThreadPoolExecutor(3) as pool:list(pool.map(check,[a for b,a in urls]))
+          urls=['https://'+host+'/sitemap_index.xml' for host in ['www.luxuryvillasmarbella.com','www.miamirealestate.com','www.miamiluxuryhomes.com','www.miamirealestatefl.com','www.theagencyre.com/blog','www.luxuryportfolio.com','www.thepinnaclelist.com','www.luxuryproperty.com','www.sandbergestates.com','www.marbellaforsale.com','www.jamesedition.com/stories','www.mansionglobal.com']]
+          with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           PY
