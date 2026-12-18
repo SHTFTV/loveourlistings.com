@@ -35,38 +35,33 @@ jobs:
           sources=[]
           sources.append(dict(id="hawaiilife",name="Hawaiʻi Life",url="https://www.hawaiilife.com/blog/feed/",articleHosts=["www.hawaiilife.com"]))
           seen={r["item"]["url"] for r in json.load(open("operations/reviewed-properties.json"))["items"].values() if "item" in r}
-          def feeds(s):
+          from listing_photos import paired_urls
+          import hashlib,io
+          from PIL import Image
+          def check(url):
            try:
-            items,err=parse_feed(get(s["url"]),s,now)
-            print("Feed",s["id"],len(items),len(err))
-            return items
-           except Exception as e: print("Feed issue",s["id"],str(e)[:100]);return []
-          def check(i):
-           url=i["url"]
-           if url in seen or not 0<=(now.date()-datetime.fromisoformat(i['sourceDate']).date()).days<=14:return
-           try:
-            page=get(url).decode("utf8","replace")
-            if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',page),re.I):raise ValueError("rights hold")
-            body=re.search(r'<article class="ar-prose post-prose">(.*?)</article>',page,re.S)
-            if not body or not re.search('shore|coast|ocean|beach|Maui Kamaole|kaneohe|puako|Princeville|Hapuna|penthouse',i['title'],re.I):return
-            frames=re.findall(r'<img\b[^>]*>',body[1])
-            hero=re.search(r'<figure class="ar-hero [^"]*">.*?<img src="([^"]+)"',page,re.S)
-            import io,hashlib
-            from PIL import Image
-            pics=[]
-            for u in ([urljoin(url,hero[1])] if hero else [])+re.findall(r'<img\b[^>]*src="(https://hawaii-life-next.s3.us-west-2.amazonaws.com/uploads/blog/[^"]+)"',body[1]):
-             try:
-              b=get(u)
-              with Image.open(io.BytesIO(b)) as im:pics.append([u,*im.size,hashlib.sha256(b).hexdigest()])
-             except Exception:pass
-            print('GALLERY',json.dumps([url,pics,html.unescape(re.sub('<[^>]+>',' ',body[1])).strip()[:1400]]))
-           except Exception as e:print("HELD",i['title'],str(e)[:60])
-          with ThreadPoolExecutor(4) as pool:
-           items=[i for group in pool.map(feeds,sources) for i in group]
-           list(pool.map(check,items))
-          for feed in ['https://www.charlesmccarthy.com/sitemap.xml','https://platinumluxuryauctions.com/platinum_listings-sitemap.xml','https://www.toptenrealestatedeals.com/featured-home-sitemap3.xml']:
+            page=get(url).decode('utf8','replace')
+            dates=re.findall(r'(?:published_time["\x27] content=["\x27]|datePublished["\x27]\s*:\s*["\x27]|datetime=")([0-9T+:\-Z]+)',page)
+            if "charlesmccarthy" in url:
+             imgs=re.findall(r'data-flickity-lazyload="(https://www\.brightlogic-estateagents\.co\.uk/CMMC/upload/[0-9]+-[0-9]+\.jpg)"',page)
+             if not imgs: return
+             raw='<meta property="og:image" content="'+imgs[0]+'">'
+            else:raw=page
+            print('DATE',url,dates[:2])
+            if not dates or not "2026-12-04"<=dates[0][:10]<=now.date().isoformat():return
+            m=resolve(url,None,raw=raw)
+            with tempfile.TemporaryDirectory() as tmp: pics=listing_gallery(m,Path(tmp))
+            if not pics:raise ValueError("no gallery")
+            text=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',page,flags=re.S))).split())
+            print("PROOF",json.dumps([url,dates[0],m["originalImageUrl"],m["originalWidth"],m["originalHeight"],m["originalImageSha256"],len(pics),text[:1550]]))
+           except Exception as e:print("ISSUE",url,str(e)[:80])
+          urls=[]
+          for feed in ['https://www.charlesmccarthy.com/wp-sitemap-posts-property-1.xml','https://platinumluxuryauctions.com/platinum_listings-sitemap.xml','https://www.toptenrealestatedeals.com/featured-home-sitemap3.xml']:
            try:
             x=get(feed).decode()
-            print("RECENT",feed,[(a,b) for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if b[:10]>="2026-12-04"][:14],re.findall(r'<loc>([^<]+)</loc>',x)[:2])
+            if 'mccarthy' in feed:
+             urls+=re.findall(r'<loc>(https://www.charlesmccarthy.com/property/[^<]+)</loc>',x)[-12:]
+            else:urls+=[a for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if b[:10]>="2026-12-04" and a not in seen][:6]
            except Exception as e:print("BROKER",str(e)[:65])
+          with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           PY
