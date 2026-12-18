@@ -38,22 +38,15 @@ jobs:
           from listing_photos import paired_urls
           import hashlib,io
           from PIL import Image
+          urls=["https://republicranches.com/properties/texas/rolling-plains/mesquite-wooded-corner-parcels/","https://republicranches.com/properties/oklahoma/oklahoma/the-villa-at-crystal-lake-ranch/","https://republicranches.com/properties/oklahoma/oklahoma/the-castle-estate-at-crystal-lake-ranch/"]
           def check(url):
            try:
-            page=get(url).decode('utf8','replace')
-            dates=re.findall(r'(?:published_time["\x27] content=["\x27]|datePublished["\x27]\s*:\s*["\x27]|datetime=")([0-9T+:\-Z]+)',page)
-            print("DATE",url,dates[:1])
-            if not dates or not "2026-12-04"<=dates[0][:10]<=now.date().isoformat():return
-            pics=list(dict.fromkeys(re.findall(r'https://republicranches.com/wp-content/uploads/[^" ?\x27<>]+?\.(?:jpe?g|png|webp)',page,re.I)))
-            print("TAGS",url,pics[:3],len(pics))
+            page=get(url).decode("utf8","replace")
+            tags=re.findall(r'<(?:meta [^>]*og:image[^>]*|img [^>]*|a [^>]*[.]jpe?g[^>]*)>',page,re.I)
+            photos=[x for x in tags if not re.search('logo|icon|agent|social|footer|avatar|headshot',x,re.I)]
+            print("SAMPLE",url,json.dumps([x[:280] for x in photos[:7]]))
             txt=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',page,flags=re.S))).split())
-            print("RANCH",json.dumps([url,dates[0],txt[:1500]]))
-           except Exception as e:print("ISSUE",url,str(e)[:80])
-          urls=[]
-          for feed in ['https://republicranches.com/properties-sitemap.xml','https://republicranches.com/properties-sitemap2.xml']:
-           x=get(feed).decode()
-           r=[(b,a) for a,b in re.findall(r'<loc>(https://republicranches.com/properties/[^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if b[:10]>="2026-12-04"]
-           urls+=sorted(r,reverse=True)[:14]
-          print("CANDIDATES",len(urls))
-          with ThreadPoolExecutor(3) as pool:list(pool.map(check,[a for b,a in urls]))
+            print('INFO',url,txt[1380:2530])
+           except Exception as e:print(str(e)[:70])
+          with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           PY
