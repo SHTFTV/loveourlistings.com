@@ -104,6 +104,18 @@ def paired_urls(page, source, hero):
     if urlsplit(source).hostname == "www.hawaiilife.com" and urlsplit(source).path.startswith("/blog/"):
         feature = re.search(r'<figure class="ar-hero [^"]*">.*?<img src="([^"]+)".*?</figure>\s*<div class="ar-body"><article class="ar-prose post-prose">(.*?)</article>', page, re.S)
         if feature and urljoin(source,feature[1]) == hero:
+            # The agency's newer editor stores inline photos in its own S3
+            # gallery. Require the same article, hero and exact project title.
+            title=re.search(r'<h1\b[^>]*>(.*?)</h1>',page,re.S)
+            if title:
+                label=html.unescape(re.sub('<[^>]+>','',title[1])).strip()
+                direct=[]
+                for tag in re.findall(r'<img\b[^>]*>',feature[2]):
+                    src=re.search(r'\bsrc="(https://hawaii-life-next\.s3\.us-west-2\.amazonaws\.com/uploads/blog/editor/hero/[a-f0-9]{32}\.(?:jpg|jpeg|png))"',tag)
+                    alt=re.search(r'\balt="([^"]+)"',tag)
+                    if src and alt and label and html.unescape(alt[1]).strip()==label:
+                        direct.append(src[1])
+                if direct:return list(dict.fromkeys(direct))
             frames = re.findall(r'<figure class="wp-block-image [^"]*">\s*<img src="(/optimized/v1/blog/wp/[^"]+)"',feature[2])
             return list(dict.fromkeys(urljoin(source,u) for u in frames if not GENERIC.search(u)))
     return []
