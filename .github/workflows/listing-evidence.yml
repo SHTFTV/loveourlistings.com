@@ -41,27 +41,13 @@ jobs:
           def check(url):
            try:
             page=get(url).decode('utf8','replace')
-            dates=re.findall(r'(?:published_time["\x27] content=["\x27]|datePublished["\x27]\s*:\s*["\x27]|datetime=")([0-9T+:\-Z]+)',page)
-            if "charlesmccarthy" in url:
-             imgs=re.findall(r'data-flickity-lazyload="(https://www\.brightlogic-estateagents\.co\.uk/CMMC/upload/[0-9]+-[0-9]+\.jpg)"',page)
-             if not imgs: return
-             raw='<meta property="og:image" content="'+imgs[0]+'">'
-            else:raw=page
-            print('DATE',url,dates[:2])
-            if not dates or not "2026-12-04"<=dates[0][:10]<=now.date().isoformat():return
-            m=resolve(url,None,raw=raw)
-            with tempfile.TemporaryDirectory() as tmp: pics=listing_gallery(m,Path(tmp))
-            if not pics:raise ValueError("no gallery")
-            text=' '.join(html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',page,flags=re.S))).split())
-            print("PROOF",json.dumps([url,dates[0],m["originalImageUrl"],m["originalWidth"],m["originalHeight"],m["originalImageSha256"],len(pics),text[:1550]]))
+            if '/feed/' in url:
+             print("FEED",url,[(html.unescape(re.sub('<[^>]+>',' ',x))[:65],y,z[:16]) for x,y,z in re.findall(r'<item>.*?<title>(.*?)</title>.*?<link>([^<]+)</link>.*?<pubDate>([^<]+)',page,re.S)[:10]])
+            else:
+             children=re.findall(r'<loc>(https://[^<]+[.]xml)</loc>',page)
+             if children:print("MAP",url,children[:14])
+             else:print("UPDATES",url,[a for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',page) if b[:10]>="2026-12-04"][:8])
            except Exception as e:print("ISSUE",url,str(e)[:80])
-          urls=[]
-          for feed in ['https://www.charlesmccarthy.com/wp-sitemap-posts-property-1.xml','https://platinumluxuryauctions.com/platinum_listings-sitemap.xml','https://www.toptenrealestatedeals.com/featured-home-sitemap3.xml']:
-           try:
-            x=get(feed).decode()
-            if 'mccarthy' in feed:
-             urls+=re.findall(r'<loc>(https://www.charlesmccarthy.com/property/[^<]+)</loc>',x)[-12:]
-            else:urls+=[a for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if b[:10]>="2026-12-04" and a not in seen][:6]
-           except Exception as e:print("BROKER",str(e)[:65])
-          with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
+          urls=['https://republicranches.com/sitemap_index.xml','https://fayranches.com/sitemap_index.xml','https://www.landbrokermls.com/sitemap.xml','https://rolandandeddy.com/feed/','https://www.sothebysrealty.com/extraordinary-living-blog/feed/','https://www.mansionglobal.com/rss/luxury-real-estate-news','https://www.luxuryportfolio.com/blog/feed/','https://www.ranchland.com/sitemap.xml','https://www.horseproperties.net/blog/feed/','https://www.sothebysrealty.com/extraordinary-living-blog/category/luxury-real-estate/feed/','https://www.landreport.com/feed/','https://palmandparcel.com/sitemap.xml']
+          with ThreadPoolExecutor(4) as pool:list(pool.map(check,urls))
           PY
