@@ -38,17 +38,13 @@ jobs:
           from listing_photos import paired_urls
           import hashlib,io
           from PIL import Image
-          urls=["https://robbreport.com/shelter/homes-for-sale/upper-penthouse-oceana-bal-harbour-1238914314","https://robbreport.com/shelter/homes-for-sale/westminster-residence-owo-residences-raffles-london-1238915287","https://robbreport.com/shelter/celebrity-homes/alan-jay-wildstein-penthouse-south-florida-1238911223","https://robbreport.com/shelter/celebrity-homes/thierry-henry-penthouse-new-york-manhattan-1238904386"]
+          urls=["https://luxury-houses.net/808-oak-park-blvd-calvert-city-english-estate/","https://luxury-houses.net/811-hawks-nest-ct-ball-ground-recording-studio-estate/","https://luxury-houses.net/720-hampel-rd-palmer-indoor-court-estate/","https://luxury-houses.net/219-waterview-garden-ln-roland-french-estate/","https://luxury-houses.net/248-w-arrowleaf-ln-elgin-sanctuary-estate/","https://luxury-houses.net/2100-cavalier-way-flower-mound-chateau-du-lac/","https://luxury-houses.net/2777-interstate-highway-30-w-villa-maria-ranch/"]
           def check(url):
            try:
             page=get(url).decode('utf8','replace')
-            if 'hayden' in url:
-             print("HAYDEN",list(dict.fromkeys(re.findall(r'https://[^ <>"\x27]+?\.(?:jpg|jpeg|webp)',page)))[:14])
-             return
-            dates=re.findall(r'(?:published_time["\x27] content=["\x27]|datePublished["\x27]\s*:\s*["\x27]|datetime=")([0-9T+:\-Z]+)',page)
-            p=re.findall(r'<p\b[^>]*>(.*?)</p>',page,re.S)
-            links=[(t,u) for text in p for u,t in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>(.*?)</a>',text,re.S) if len(t)<110 and 'robbreport' not in u]
-            print("LINKS",json.dumps([url,dates[:1],links[:15]]))
-           except Exception as e:print('ISSUE',str(e)[:90])
-          with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls+['https://www.haydenoutdoors.com/land-for-sale/pine-ridge-ranch/']))
+            links=list(dict.fromkeys(u for u in re.findall(r'<a [^>]*href="(https?://[^"]+)"',page) if not re.search(r'luxury-houses.net|facebook|linkedin|instagram|pinterest|twitter|google|youtube|tumblr|x.com/',u)))
+            print('LINKS',url,links[:10])
+            print('PIC',url,re.findall(r'<img\b[^>]+>',page)[4][:200])
+           except Exception as e:print('ISSUE',str(e)[:45])
+          with ThreadPoolExecutor(3) as pool:list(pool.map(check,urls))
           PY
