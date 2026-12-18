@@ -30,6 +30,24 @@ def reviewed_media(item,root,record,fetch=get):
  if re.search(r'no (?:part|portion) .{0,100}(?:reproduc|republish)|reproduction (?:is )?(?:strictly )?prohibited',re.sub('<[^>]+>',' ',text),re.I):raise MediaUnavailable('Source expressly restricts reproduction; review required')
  for evidence in m['requiredPageEvidence']:
   if evidence not in text:raise MediaUnavailable('Reviewed exact-property media evidence changed')
+ if m.get("reviewedFrames"):
+  from listing_photos import verified_frames
+  if m["sourceUrl"] != item["url"] or record.get("additionalReviewedPhotos") or "nativeWidth" in m or "nativeHeight" in m:
+   raise MediaUnavailable("Cannot substitute a different source or replace pinned media")
+  frames=verified_frames(text,item["url"],m)
+  # Probe only page-confirmed originals. The resolver decodes, checks the native
+  # minimum, hashes both files and stores the final dimensions with the article.
+  for frame in frames:
+   metadata='<meta property="og:image" content="'+html.escape(frame,quote=True)+'"><meta property="og:image:alt" content="'+html.escape(m['alt'],quote=True)+'">'
+   try:
+    result=resolve(item["url"],root,fetch=fetch,raw=metadata,publisher=m['credit'])
+   except MediaUnavailable:
+    continue
+   if result["originalImageUrl"] != frame or result["originalWidth"] < 1600 or result["originalHeight"] < 900:
+    raise MediaUnavailable("Original listing photo failed validation")
+   result.update(sourceImageAlt=m['alt'],sourcePageSha256=hashlib.sha256(raw).hexdigest(),selection='reviewed-listing-gallery-native',pairedNewsSource=item['url'],reviewedAt=record['reviewedAt'])
+   return result
+  raise MediaUnavailable("No reviewed original meets 1600x900")
  # This one reviewed URL requests source-declared dimensions with enlarging disabled.
  metadata='<meta property="og:image" content="'+html.escape(m['originalImageUrl'],quote=True)+'"><meta property="og:image:alt" content="'+html.escape(m['alt'],quote=True)+'">'
  result=resolve(m['sourceUrl'],root,fetch=fetch,raw=metadata,publisher=m['credit'],crop_box=m.get('cropBox'))
