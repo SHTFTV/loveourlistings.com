@@ -51,14 +51,22 @@ jobs:
             if not body or not re.search('shore|coast|ocean|beach|Maui Kamaole|kaneohe|puako|Princeville|Hapuna|penthouse',i['title'],re.I):return
             frames=re.findall(r'<img\b[^>]*>',body[1])
             hero=re.search(r'<figure class="ar-hero [^"]*">.*?<img src="([^"]+)"',page,re.S)
-            print("ISLAND",json.dumps([url,i["feedPublishedAt"],i["title"],html.unescape(re.sub('<[^>]+>',' ',body[1])).strip()[:470],hero[1] if hero else None,len(frames),frames[0][:370] if frames else None,re.findall('<a [^>]*href="(https://www.hawaiilife.com/(?:listings|mls)/[^"]+)"',body[1])[:2]]))
+            import io,hashlib
+            from PIL import Image
+            pics=[]
+            for u in ([urljoin(url,hero[1])] if hero else [])+re.findall(r'<img\b[^>]*src="(https://hawaii-life-next.s3.us-west-2.amazonaws.com/uploads/blog/[^"]+)"',body[1]):
+             try:
+              b=get(u)
+              with Image.open(io.BytesIO(b)) as im:pics.append([u,*im.size,hashlib.sha256(b).hexdigest()])
+             except Exception:pass
+            print('GALLERY',json.dumps([url,pics,html.unescape(re.sub('<[^>]+>',' ',body[1])).strip()[:1400]]))
            except Exception as e:print("HELD",i['title'],str(e)[:60])
           with ThreadPoolExecutor(4) as pool:
            items=[i for group in pool.map(feeds,sources) for i in group]
            list(pool.map(check,items))
-          for site in ["www.charlesmccarthy.com","platinumluxuryauctions.com","www.toptenrealestatedeals.com"]:
+          for feed in ['https://www.charlesmccarthy.com/sitemap.xml','https://platinumluxuryauctions.com/platinum_listings-sitemap.xml','https://www.toptenrealestatedeals.com/featured-home-sitemap3.xml']:
            try:
-            x=get("https://"+site+"/sitemap_index.xml").decode()
-            print("BROKER",site,re.findall(r'<loc>([^<]+)</loc>',x)[:12])
-           except Exception as e:print("BROKER",site,str(e)[:60])
+            x=get(feed).decode()
+            print("RECENT",feed,[(a,b) for a,b in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>',x) if b[:10]>="2026-12-04"][:14],re.findall(r'<loc>([^<]+)</loc>',x)[:2])
+           except Exception as e:print("BROKER",str(e)[:65])
           PY
