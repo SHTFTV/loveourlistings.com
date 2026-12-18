@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:46:05.077262+00:00",
+  "updatedAt": "2026-12-18T20:56:24.780254+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 16,
@@ -7,7 +7,7 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "f299e9c70c891cca4cff2b38ad12a8776a0870c2",
+    "sourceCommit": "0e5dc9cd10299800ac89c0393de788e5ebecf551",
     "trigger": "push"
   },
   "automaticTriggerProof": {
@@ -1218,6 +1218,13 @@
       "collection": "penthouses",
       "title": "We Love This Listing: Three apartments make room for one big kitchen on Grand Street",
       "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
+      "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
+      "propertyId": "9819-vitrail-lane-delray-beach",
+      "collection": "mansions",
+      "reason": "No reviewed original meets 1600x900"
     }
   ],
   "health": "degraded",
@@ -1228,9 +1235,9 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-18T20:44:49.952970+00:00",
+    "checkedAt": "2026-12-18T20:56:24.613522+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
     "feedItemsParsed": 109,
@@ -1305,18 +1312,20 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 1,
-    "candidatesConsidered": 31,
-    "inScopeQueueCandidates": 1,
-    "attemptedThisRun": 1,
-    "skippedThisRun": 30,
+    "newCandidatesDiscovered": 6,
+    "candidatesConsidered": 36,
+    "inScopeQueueCandidates": 6,
+    "attemptedThisRun": 4,
+    "skippedThisRun": 32,
     "outcomes": {
       "not-individual-property": 1,
       "deferred-writer-access": 29,
-      "stored-awaiting-verification": 1
+      "stored-awaiting-verification": 3,
+      "attempt-failed": 1,
+      "deferred-attempt-budget": 2
     },
-    "newFeaturesStored": 1,
-    "verifiedPublicationsThisRun": 1,
+    "newFeaturesStored": 3,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -1680,9 +1689,33 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.haydenoutdoors.com/land-for-sale/pine-ridge-ranch/",
-        "sourceId": "reviewed-hayden-outdoors",
-        "title": "Pine Ridge Ranch",
+        "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/2856-hurlingham-drive-wellington",
+        "sourceId": "reviewed-momentum-realty",
+        "title": "2856 Hurlingham Drive, Wellington, FL 33414 | MLS #B26109080",
+        "collection": "mansions",
+        "outcome": "stored-awaiting-verification",
+        "failedAttempts": 0,
+        "checks": 1,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://movewithmomentum.com/listings/idx-miami/690-sw-1st-ct-phii09-miami",
+        "sourceId": "reviewed-momentum-realty",
+        "title": "690 SW 1st Ct Phii09, Miami, FL 33130 | MLS #A12138431",
+        "collection": "penthouses",
+        "outcome": "stored-awaiting-verification",
+        "failedAttempts": 0,
+        "checks": 1,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.ranchflip.com/ranch/1002463/soma-ranch-montgomery-montgomery-county-texas",
+        "sourceId": "reviewed-ranchflip",
+        "title": "Soma Ranch - 15.29 Acres for Sale - Montgomery, Montgomery County, TX | RANCHFLIP",
         "collection": "ranches",
         "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
@@ -1690,52 +1723,88 @@
         "nextAttemptAt": null,
         "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
+        "sourceId": "reviewed-momentum-realty",
+        "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
+        "collection": "mansions",
+        "outcome": "attempt-failed",
+        "failedAttempts": 1,
+        "checks": 1,
+        "nextAttemptAt": "2026-12-19T02:55:44.388545+00:00",
+        "reason": "No reviewed original meets 1600x900",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://movewithmomentum.com/listings/idx-miami/1445-16th-st-ph-4-miami-beach",
+        "sourceId": "reviewed-momentum-realty",
+        "title": "1445 16th St Ph-4, Miami Beach, FL 33139 | MLS #A12137871",
+        "collection": "penthouses",
+        "outcome": "deferred-attempt-budget",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": "2026-12-18T20:55:44.388545+00:00",
+        "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.ranchflip.com/ranch/1002102/kilima-ranch-at-saint-beulah-chapel-montgomery-montgomery-county-texas",
+        "sourceId": "reviewed-ranchflip",
+        "title": "Kilima Ranch at Saint Beulah Chapel - For Sale - Montgomery County, TX | RANCHFLIP",
+        "collection": "ranches",
+        "outcome": "deferred-attempt-budget",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": "2026-12-18T20:55:44.388545+00:00",
+        "reason": "Bounded run budget; durable rotation resumes another item next cycle",
+        "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-18T20:44:10.995832+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-18T20:55:44.388545+00:00",
+  "status": "built-for-publication",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:44:10.995832+00:00",
+      "fetchedAt": "2026-12-18T20:55:44.388545+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:44:10.995832+00:00",
+      "fetchedAt": "2026-12-18T20:55:44.388545+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-18T20:44:10.995832+00:00",
+      "fetchedAt": "2026-12-18T20:55:44.388545+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-18T20:44:10.995832+00:00",
+      "fetchedAt": "2026-12-18T20:55:44.388545+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:44:10.995832+00:00",
+      "fetchedAt": "2026-12-18T20:55:44.388545+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:44:10.995832+00:00",
+      "fetchedAt": "2026-12-18T20:55:44.388545+00:00",
       "items": 29
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-18T20:44:10.995832+00:00",
+      "fetchedAt": "2026-12-18T20:55:44.388545+00:00",
       "items": 30
     }
   ],
@@ -1748,19 +1817,19 @@
     },
     {
       "name": "mansions",
-      "eligible": 0,
-      "newFeatures": 0,
-      "status": "blocked-eligible-property"
+      "eligible": 2,
+      "newFeatures": 1,
+      "status": "built-for-publication"
     },
     {
       "name": "penthouses",
-      "eligible": 0,
-      "newFeatures": 0,
-      "status": "blocked-eligible-property"
+      "eligible": 2,
+      "newFeatures": 1,
+      "status": "built-for-publication"
     },
     {
       "name": "ranches",
-      "eligible": 1,
+      "eligible": 2,
       "newFeatures": 1,
       "status": "built-for-publication"
     },
@@ -1777,9 +1846,9 @@
       "status": "blocked-eligible-property"
     }
   ],
-  "googleDiscoveryItems": 1,
-  "duplicatesFiltered": 119,
-  "quarantinedItems": 1,
+  "googleDiscoveryItems": 0,
+  "duplicatesFiltered": 121,
+  "quarantinedItems": 2,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-ranches-2026-12-13-85ff00114a",
