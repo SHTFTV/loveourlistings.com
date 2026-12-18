@@ -38,7 +38,7 @@ jobs:
           from listing_photos import paired_urls
           import hashlib,io
           from PIL import Image
-          urls=["https://zachmorsedurangorealestate.com/properties/2500-cr-505-bayfield-co-us-81122-832762","https://www.haydenoutdoors.com/land-for-sale/pine-ridge-ranch/","https://www.ranchflip.com/ranch/1002543/pine-ridge-ranch-bayfield-la-plata-county-colorado","https://recoky.com/idx/808-Oak-Park-Boulevard-Calvert-City-KY-42029-mls_26014529/","https://kroupateam.com/properties/811-hawks-nest-court-ball-ground-ga-30107-c15dd8c86eb5af2a03e1a444e0d5e0da","https://www.georgiamls.com/811-hawks-nest-court-ball-ground-ga-30107/10392995","https://www.metrobrokers.com/buy/811-hawks-nest-court-ball-ground-ga-30107-10392995"]
+          urls=["https://www.ranchflip.com/ranch/1002543/pine-ridge-ranch-bayfield-la-plata-county-colorado"]
           def check(url):
            try:
             page=get(url).decode('utf8','replace')
@@ -46,8 +46,12 @@ jobs:
             if re.search('reproduc|redistribut|non.?commercial|personal use|republish|prohibits the scraping',plain,re.I):print('HELD',url);return
             links=list(dict.fromkeys(html.unescape(x) for x in re.findall(r'https://[^"\' <\\\s]{1,220}?\.(?:jpg|jpeg|webp)(?=["\'\s])',page,re.I) if not re.search('logo|avatar|agent|icon|profile|150x|300x|gravatar|banner|team-photo',x,re.I)))
             print('CHECK',json.dumps([url,plain[:115],len(links),links[:2],links[len(links)//2:len(links)//2+1]]))
+            print("FACTS",plain[100:1600])
+            print("CREDIT",re.findall(r'.{0,32}(?:Hayden Outdoors|Listed by|Presented by|Photo [0-9]).{0,55}',plain)[:8])
+            links=list(dict.fromkeys([x for x in links if '/listings/1002543/' in x and (x.endswith('_hero.webp') or x.endswith('_detail.jpg'))]))
+            print('FRAMES',len(links),links[:2])
             pics=[]
-            for x in links[:7]:
+            for x in links[:8]:
              try:
               raw=get(x);w,h=Image.open(io.BytesIO(raw)).size
               if w>=900 and h>=550:pics.append([x,w,h,hashlib.sha256(raw).hexdigest()])
