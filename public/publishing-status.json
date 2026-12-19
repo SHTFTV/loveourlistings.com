@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:59:31.161227+00:00",
+  "updatedAt": "2026-12-19T19:02:15.930316+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 16,
@@ -7,7 +7,7 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "60999a063f1a6fb2a10c44b1f3a472521dd596ec",
+    "sourceCommit": "dab8aa007aec51ab7b97a82bc993c73b3874bf4a",
     "trigger": "push"
   },
   "automaticTriggerProof": {
@@ -1150,6 +1150,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://alohastatedaily.com/2026/12/11/hawaii-land-trust-gifted-122-acres-in-hanalei-to/",
+      "propertyId": null,
+      "collection": "acreage",
+      "title": "We Love This Listing: Eleven parcels link ridge and shore at Hanalei Iki",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
       "sourceUrl": "https://www.rightmove.co.uk/properties/155205782",
       "propertyId": "landmark-pinnacle-floor-34-666-square-feet",
       "collection": "waterfront",
@@ -1295,6 +1302,20 @@
       "collection": "penthouses",
       "title": "We Love This Listing: Three apartments make room for one big kitchen on Grand Street",
       "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://www.realestate.com.au/property-house-qld-sorrento-153193500",
+      "propertyId": "14-kerry-court-sorrento",
+      "collection": "waterfront",
+      "title": "We Love This Listing: A swimming pool that follows the river at Kerry Court",
+      "reason": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "sourceUrl": "https://www.realestate.com.au/property-house-nsw-bar%2Bpoint-153199600",
+      "propertyId": "2164-hawkesbury-river-bar-point",
+      "collection": "waterfront",
+      "title": "We Love This Listing: Two chairs in a Hawkesbury boathouse",
+      "reason": "HTTP Error 429: Too Many Requests"
     }
   ],
   "health": "degraded",
@@ -1305,9 +1326,9 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-19T18:58:18.638192+00:00",
+    "checkedAt": "2026-12-19T19:02:15.779270+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
     "feedItemsParsed": 108,
@@ -1339,7 +1360,8 @@
         "parseRejected": 0,
         "dispositions": {
           "not-individual-property": 5,
-          "candidate-admitted": 5
+          "candidate-admitted": 4,
+          "already-published": 1
         }
       },
       {
@@ -1382,19 +1404,19 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 3,
-    "candidatesConsidered": 35,
-    "inScopeQueueCandidates": 6,
-    "attemptedThisRun": 4,
+    "newCandidatesDiscovered": 2,
+    "candidatesConsidered": 33,
+    "inScopeQueueCandidates": 4,
+    "attemptedThisRun": 2,
     "skippedThisRun": 31,
     "outcomes": {
       "not-individual-property": 1,
       "deferred-writer-access": 28,
-      "stored-awaiting-verification": 4,
-      "deferred-article-limit": 2
+      "deferred-article-limit": 2,
+      "stored-awaiting-verification": 2
     },
-    "newFeaturesStored": 4,
-    "verifiedPublicationsThisRun": 4,
+    "newFeaturesStored": 2,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -1746,30 +1768,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://strathalbyn.eldersrealestate.com.au/rural/sale/208-finniss-clayton-road-finniss-sa-5255-300P206663/",
-        "sourceId": "reviewed-elders-strathalbyn",
-        "title": "208 Finniss-Clayton Road, Finniss, SA 5255",
-        "collection": "waterfront",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/westminster-residence-owo-residences-raffles-london-1238915287",
-        "sourceId": "reviewed-robb-report",
-        "title": "Inside a $50 Million Penthouse at the Top of London\u2019s Revamped Old War Office",
-        "collection": "penthouses",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://www.hawaiilife.com/blog/top-floor-oceanfront-living-at-mana-kai",
         "sourceId": "reviewed-hawaii-life",
         "title": "Top-Floor Oceanfront Living at Mana Kai",
@@ -1779,30 +1777,6 @@
         "checks": 0,
         "nextAttemptAt": null,
         "reason": "Section has filled its daily slots",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://smalltownproperties.com/property/lawrence-103-lawrence-mississippi/125408/",
-        "sourceId": "reviewed-smalltownproperties",
-        "title": "Lawrence 103 | Lawrence County | New Hebron, MS",
-        "collection": "ranches",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://www.hawaiilife.com/listings/330-cook-pine-dr-lahaina-hi-96761",
-        "sourceId": "reviewed-hawaii-life",
-        "title": "330 Cook Pine Dr, Lahaina, HI 96761 | MLS# 411896",
-        "collection": "mansions",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1816,67 +1790,91 @@
         "nextAttemptAt": null,
         "reason": "Section has filled its daily slots",
         "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://theamericandeveloper.com/news/portofino-tower-miami-beach-penthouse-listing",
+        "sourceId": "reviewed-the-american-developer",
+        "title": "Miami Beach penthouse at Portofino Tower lists for $26.95 million",
+        "collection": "penthouses",
+        "outcome": "stored-awaiting-verification",
+        "failedAttempts": 0,
+        "checks": 1,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.mockranches.com/property/spanish-oak-ranch-lavaca-texas/125764/",
+        "sourceId": "reviewed-mockranches",
+        "title": "Spanish Oak Ranch | Lavaca County | Hallettsville, TX",
+        "collection": "ranches",
+        "outcome": "stored-awaiting-verification",
+        "failedAttempts": 0,
+        "checks": 1,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
+        "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-19T18:57:18.810298+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-19T19:01:33.408868+00:00",
+  "status": "built-for-publication",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T18:57:18.810298+00:00",
+      "fetchedAt": "2026-12-19T19:01:33.408868+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T18:57:18.810298+00:00",
+      "fetchedAt": "2026-12-19T19:01:33.408868+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-19T18:57:18.810298+00:00",
+      "fetchedAt": "2026-12-19T19:01:33.408868+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-19T18:57:18.810298+00:00",
+      "fetchedAt": "2026-12-19T19:01:33.408868+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-19T18:57:18.810298+00:00",
+      "fetchedAt": "2026-12-19T19:01:33.408868+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-19T18:57:18.810298+00:00",
+      "fetchedAt": "2026-12-19T19:01:33.408868+00:00",
       "items": 28
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T18:57:18.810298+00:00",
+      "fetchedAt": "2026-12-19T19:01:33.408868+00:00",
       "items": 30
     }
   ],
   "collections": [
     {
       "name": "waterfront",
-      "eligible": 1,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 0,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "mansions",
-      "eligible": 2,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 1,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "penthouses",
@@ -1904,7 +1902,7 @@
     }
   ],
   "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 125,
+  "duplicatesFiltered": 129,
   "quarantinedItems": 2,
   "lastVerifiedFeatures": [
     {
