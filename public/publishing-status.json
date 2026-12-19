@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:19:52.825441+00:00",
+  "updatedAt": "2026-12-19T11:22:29.047463+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 16,
@@ -7,7 +7,7 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "7a4f4be3bbfaadc91c70f2f98230967545ee247a",
+    "sourceCommit": "5033b4741071bb06fc63678ee99f1a780a2c1138",
     "trigger": "push"
   },
   "automaticTriggerProof": {
@@ -1321,12 +1321,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-19T11:18:38.554307+00:00",
+    "checkedAt": "2026-12-19T11:22:28.129240+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
-    "feedsHealthy": 5,
-    "feedItemsParsed": 109,
+    "feedsHealthy": 4,
+    "feedItemsParsed": 80,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -1335,6 +1335,10 @@
       {
         "sourceId": "christies-property",
         "reason": "DTD/entity declarations rejected"
+      },
+      {
+        "sourceId": "google-waterfront",
+        "reason": "HTTP 429"
       }
     ],
     "sourceDispositions": [
@@ -1380,11 +1384,9 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 29,
-        "parseRejected": 1,
-        "dispositions": {
-          "discovery-original-link-required": 29
-        }
+        "itemsParsed": 0,
+        "parseRejected": 0,
+        "dispositions": {}
       },
       {
         "sourceId": "countrylife-property",
@@ -1411,7 +1413,7 @@
       "deferred-article-limit": 1
     },
     "newFeaturesStored": 1,
-    "verifiedPublicationsThisRun": 1,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -1775,10 +1777,10 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.horseandhound.co.uk/equine/the-stables-woodsetts-for-sale",
-        "sourceId": "reviewed-horse-and-hound",
-        "title": "The Stables, South Yorks, equestrian property for sale",
-        "collection": "ranches",
+        "sourceUrl": "https://www.fineandcountry.co.uk/holland-park-estate-agents/local-blogs/property-of-the-week-discover-a-unique-luxury-eco-estate",
+        "sourceId": "reviewed-fine-and-country",
+        "title": "Property of the week - Discover a Unique Luxury Eco Estate",
+        "collection": "acreage",
         "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
         "checks": 1,
@@ -1812,49 +1814,49 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-19T11:18:03.244045+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-19T11:21:55.519801+00:00",
+  "status": "built-for-publication",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:18:03.244045+00:00",
+      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:18:03.244045+00:00",
+      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-19T11:18:03.244045+00:00",
+      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-19T11:18:03.244045+00:00",
+      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:18:03.244045+00:00",
+      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
-      "status": "ok",
-      "fetchedAt": "2026-12-19T11:18:03.244045+00:00",
-      "items": 29
+      "status": "error",
+      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
+      "items": 0
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:18:03.244045+00:00",
+      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
       "items": 30
     }
   ],
@@ -1879,15 +1881,15 @@
     },
     {
       "name": "ranches",
-      "eligible": 1,
-      "newFeatures": 1,
-      "status": "built-for-publication"
-    },
-    {
-      "name": "acreage",
       "eligible": 0,
       "newFeatures": 0,
       "status": "blocked-eligible-property"
+    },
+    {
+      "name": "acreage",
+      "eligible": 1,
+      "newFeatures": 1,
+      "status": "built-for-publication"
     },
     {
       "name": "beach-properties",
@@ -1897,8 +1899,8 @@
     }
   ],
   "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 122,
-  "quarantinedItems": 1,
+  "duplicatesFiltered": 94,
+  "quarantinedItems": 0,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-ranches-2026-12-17-9f6021a05d",
