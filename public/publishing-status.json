@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:09:54.922728+00:00",
+  "updatedAt": "2026-12-19T11:13:39.723619+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 16,
@@ -7,7 +7,7 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "7f45778b308f4f4249488338debe6be502b77e01",
+    "sourceCommit": "2f3144851313273ca13a77f690a3513af6cd433a",
     "trigger": "push"
   },
   "automaticTriggerProof": {
@@ -1321,12 +1321,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-19T11:08:46.537303+00:00",
+    "checkedAt": "2026-12-19T11:13:39.578776+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 109,
+    "feedItemsParsed": 108,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -1380,10 +1380,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 29,
-        "parseRejected": 1,
+        "itemsParsed": 28,
+        "parseRejected": 2,
         "dispositions": {
-          "discovery-original-link-required": 29
+          "discovery-original-link-required": 28
         }
       },
       {
@@ -1399,18 +1399,19 @@
       }
     ],
     "newCandidatesDiscovered": 1,
-    "candidatesConsidered": 33,
-    "inScopeQueueCandidates": 3,
-    "attemptedThisRun": 0,
-    "skippedThisRun": 33,
+    "candidatesConsidered": 34,
+    "inScopeQueueCandidates": 4,
+    "attemptedThisRun": 2,
+    "skippedThisRun": 32,
     "outcomes": {
       "not-individual-property": 1,
       "deferred-writer-access": 29,
-      "deferred-article-limit": 2,
-      "retry-cooldown": 1
+      "stored-awaiting-verification": 2,
+      "retry-cooldown": 1,
+      "deferred-article-limit": 1
     },
-    "newFeaturesStored": 10,
-    "verifiedPublicationsThisRun": 10,
+    "newFeaturesStored": 2,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -1774,27 +1775,27 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.hawaiilife.com/blog/makena-place-8-one-of-south-maui-s-most-desirable-residential-communities",
+        "sourceUrl": "https://www.hawaiilife.com/blog/upcountry-kula-home-with-ocean-views",
         "sourceId": "reviewed-hawaii-life",
-        "title": "Makena Place #8 - One of South Maui\u2019s Most Desirable Residential Communities",
+        "title": "Upcountry Kula Home with Ocean Views",
         "collection": "mansions",
-        "outcome": "deferred-article-limit",
+        "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
-        "checks": 0,
-        "nextAttemptAt": "2026-12-19T11:08:13.025961+00:00",
-        "reason": "Per-run article limit; independent queued item remains eligible",
+        "checks": 1,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.hawaiilife.com/blog/top-floor-oceanfront-living-at-mana-kai",
+        "sourceUrl": "https://www.hawaiilife.com/blog/makena-place-8-one-of-south-maui-s-most-desirable-residential-communities",
         "sourceId": "reviewed-hawaii-life",
-        "title": "Top-Floor Oceanfront Living at Mana Kai",
+        "title": "Makena Place #8 - One of South Maui\u2019s Most Desirable Residential Communities",
         "collection": "beach-properties",
-        "outcome": "deferred-article-limit",
+        "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
-        "checks": 0,
-        "nextAttemptAt": "2026-12-19T11:08:13.025961+00:00",
-        "reason": "Per-run article limit; independent queued item remains eligible",
+        "checks": 1,
+        "nextAttemptAt": null,
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       },
       {
@@ -1808,52 +1809,64 @@
         "nextAttemptAt": "2026-12-19T17:01:15.512164+00:00",
         "reason": "No reviewed original meets 1600x900",
         "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.hawaiilife.com/blog/top-floor-oceanfront-living-at-mana-kai",
+        "sourceId": "reviewed-hawaii-life",
+        "title": "Top-Floor Oceanfront Living at Mana Kai",
+        "collection": "beach-properties",
+        "outcome": "deferred-article-limit",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": null,
+        "reason": "Section has filled its daily slots",
+        "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-19T11:08:13.025961+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-19T11:13:03.340208+00:00",
+  "status": "built-for-publication",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:08:13.025961+00:00",
+      "fetchedAt": "2026-12-19T11:13:03.340208+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:08:13.025961+00:00",
+      "fetchedAt": "2026-12-19T11:13:03.340208+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-19T11:08:13.025961+00:00",
+      "fetchedAt": "2026-12-19T11:13:03.340208+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-19T11:08:13.025961+00:00",
+      "fetchedAt": "2026-12-19T11:13:03.340208+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:08:13.025961+00:00",
+      "fetchedAt": "2026-12-19T11:13:03.340208+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:08:13.025961+00:00",
-      "items": 29
+      "fetchedAt": "2026-12-19T11:13:03.340208+00:00",
+      "items": 28
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:08:13.025961+00:00",
+      "fetchedAt": "2026-12-19T11:13:03.340208+00:00",
       "items": 30
     }
   ],
@@ -1867,14 +1880,14 @@
     {
       "name": "mansions",
       "eligible": 2,
-      "newFeatures": 0,
-      "status": "blocked-eligible-property"
+      "newFeatures": 1,
+      "status": "built-for-publication"
     },
     {
       "name": "penthouses",
       "eligible": 0,
-      "newFeatures": 2,
-      "status": "built-for-publication"
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "ranches",
@@ -1885,19 +1898,19 @@
     {
       "name": "acreage",
       "eligible": 0,
-      "newFeatures": 4,
-      "status": "built-for-publication"
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "beach-properties",
-      "eligible": 1,
-      "newFeatures": 4,
+      "eligible": 2,
+      "newFeatures": 1,
       "status": "built-for-publication"
     }
   ],
   "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 120,
-  "quarantinedItems": 1,
+  "duplicatesFiltered": 119,
+  "quarantinedItems": 2,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-beach-properties-2026-12-10-e74eb9c699",
