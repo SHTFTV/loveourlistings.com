@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-19T17:55:47.249844+00:00",
+  "checkedAt": "2026-12-19T19:00:28.328505+00:00",
   "sotLoad": {
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "4446257512693d3a3887955561e7699dae15b9cd",
+    "sourceCommit": "d08dd7dc3ecb2270ca58bb1b76de98ca41721b3b",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,21 +13,20 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-19T17:55:33.111770+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923",
-      "trigger": "schedule",
+      "checkedAt": "2026-12-19T18:58:18.638192+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613813",
+      "trigger": "push",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
-        "trigger": "schedule"
+        "sourceCommit": "60999a063f1a6fb2a10c44b1f3a472521dd596ec",
+        "trigger": "push"
       },
       "runtimeVerified": true,
-      "unattendedExecution": true,
+      "unattendedExecution": false,
       "automaticOriginProof": {
-        "verified": true,
-        "kind": "schedule"
+        "verified": false
       },
       "verified": false,
       "status": "failed",
@@ -41,15 +40,15 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "no-eligible-content",
+      "outcome": "published-and-verified-with-blockers",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-19T17:55:33.111770+00:00",
+        "checkedAt": "2026-12-19T18:58:18.638192+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "no-eligible-content",
+        "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 109,
+        "feedItemsParsed": 108,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -103,10 +102,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 29,
-            "parseRejected": 1,
+            "itemsParsed": 28,
+            "parseRejected": 2,
             "dispositions": {
-              "discovery-original-link-required": 29
+              "discovery-original-link-required": 28
             }
           },
           {
@@ -121,19 +120,19 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 0,
-        "candidatesConsidered": 32,
-        "inScopeQueueCandidates": 2,
-        "attemptedThisRun": 1,
+        "newCandidatesDiscovered": 3,
+        "candidatesConsidered": 35,
+        "inScopeQueueCandidates": 6,
+        "attemptedThisRun": 4,
         "skippedThisRun": 31,
         "outcomes": {
           "not-individual-property": 1,
-          "deferred-writer-access": 29,
-          "deferred-article-limit": 1,
-          "attempt-failed": 1
+          "deferred-writer-access": 28,
+          "stored-awaiting-verification": 4,
+          "deferred-article-limit": 2
         },
-        "newFeaturesStored": 0,
-        "verifiedPublicationsThisRun": 0,
+        "newFeaturesStored": 4,
+        "verifiedPublicationsThisRun": 4,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -201,18 +200,6 @@
             "sourceId": "robb-property",
             "title": "You Can Park Multiple Cars at This $26 Million Hollywood Hills Home",
             "collection": "mansions",
-            "outcome": "deferred-writer-access",
-            "failedAttempts": 0,
-            "checks": 0,
-            "nextAttemptAt": null,
-            "reason": "Only prepared features are enabled. Writer API disabled.",
-            "duplicateOfArticleSlug": null
-          },
-          {
-            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/westminster-residence-owo-residences-raffles-london-1238915287",
-            "sourceId": "robb-property",
-            "title": "Inside a $50 Million Penthouse at the Top of London\u2019s Revamped Old War Office",
-            "collection": "penthouses",
             "outcome": "deferred-writer-access",
             "failedAttempts": 0,
             "checks": 0,
@@ -497,6 +484,30 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://strathalbyn.eldersrealestate.com.au/rural/sale/208-finniss-clayton-road-finniss-sa-5255-300P206663/",
+            "sourceId": "reviewed-elders-strathalbyn",
+            "title": "208 Finniss-Clayton Road, Finniss, SA 5255",
+            "collection": "waterfront",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/westminster-residence-owo-residences-raffles-london-1238915287",
+            "sourceId": "reviewed-robb-report",
+            "title": "Inside a $50 Million Penthouse at the Top of London\u2019s Revamped Old War Office",
+            "collection": "penthouses",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://www.hawaiilife.com/blog/top-floor-oceanfront-living-at-mana-kai",
             "sourceId": "reviewed-hawaii-life",
             "title": "Top-Floor Oceanfront Living at Mana Kai",
@@ -509,42 +520,65 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://smalltownproperties.com/property/lawrence-103-lawrence-mississippi/125408/",
+            "sourceId": "reviewed-smalltownproperties",
+            "title": "Lawrence 103 | Lawrence County | New Hebron, MS",
+            "collection": "ranches",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.hawaiilife.com/listings/330-cook-pine-dr-lahaina-hi-96761",
+            "sourceId": "reviewed-hawaii-life",
+            "title": "330 Cook Pine Dr, Lahaina, HI 96761 | MLS# 411896",
+            "collection": "mansions",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
             "sourceId": "reviewed-momentum-realty",
             "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
             "collection": "mansions",
-            "outcome": "attempt-failed",
+            "outcome": "deferred-article-limit",
             "failedAttempts": 3,
             "checks": 3,
-            "nextAttemptAt": "2026-12-19T23:54:48.025880+00:00",
-            "reason": "No reviewed original meets 1600x900",
+            "nextAttemptAt": null,
+            "reason": "Section has filled its daily slots",
             "duplicateOfArticleSlug": null
           }
         ]
       },
-      "operationalStatus": "no-eligible-content",
+      "operationalStatus": "published-and-verified-with-blockers",
       "fresh": true,
-      "expiresAt": "2026-12-19T18:25:33.111770+00:00",
+      "expiresAt": "2026-12-19T19:28:18.638192+00:00",
       "green": false
     },
     "visual": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "visual",
-      "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-19T17:38:40.895Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385",
-      "trigger": "schedule",
+      "checkerSha256": "0902bf8f97119742c1f0ca4e1b7a71ee926724092510ba039ef542ee6525e3a9",
+      "checkedAt": "2026-12-19T18:57:48.059Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613849",
+      "trigger": "push",
       "runtimeVerified": true,
-      "unattendedExecution": true,
+      "unattendedExecution": false,
       "automaticOriginProof": {
-        "verified": true,
-        "kind": "schedule"
+        "verified": false
       },
       "sotLoad": {
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
+        "sourceCommit": "60999a063f1a6fb2a10c44b1f3a472521dd596ec",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -1059,16 +1093,13 @@
         }
       ],
       "findings": [
-        "published-archive/one-at-palm-jumeirah-three-views: invalid-local-image-reference",
-        "published-archive/little-normans-cay-exumas: invalid-local-image-reference",
-        "published-archive/cromwell-island-flathead-lake: invalid-local-image-reference",
-        "published-archive/oculus-caye-belize: invalid-local-image-reference",
-        "published-archive/cala-llamp-cliffside-villa: invalid-local-image-reference",
-        "published-archive/omnia-triplex-zermatt: invalid-local-image-reference",
-        "published-archive/kempinski-boulevard-dubai-penthouse: invalid-local-image-reference",
-        "published-archive/chianti-classico-winery-val-di-pesa: invalid-local-image-reference",
-        "published-archive/barnes-creek-ranch-hall-montana: invalid-local-image-reference",
-        "published-archive/301-trousdale-place-beverly-hills: invalid-local-image-reference"
+        "published-archive/oculus-caye-belize: nonstandard1600x900-output",
+        "published-archive/cala-llamp-cliffside-villa: native-below1600x900",
+        "published-archive/omnia-triplex-zermatt: native-below1600x900",
+        "published-archive/kempinski-boulevard-dubai-penthouse: nonstandard1600x900-output",
+        "published-archive/chianti-classico-winery-val-di-pesa: nonstandard1600x900-output",
+        "published-archive/barnes-creek-ranch-hall-montana: nonstandard1600x900-output",
+        "published-archive/301-trousdale-place-beverly-hills: native-below1600x900"
       ],
       "verified": false,
       "status": "failed",
@@ -1284,15 +1315,24 @@
         },
         {
           "slug": "one-at-palm-jumeirah-three-views",
-          "status": "invalid-local-image-reference"
+          "image": "https://www.loveourlistings.com/images/source-properties/0df5e81203600ec3ed56.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
         },
         {
           "slug": "little-normans-cay-exumas",
-          "status": "invalid-local-image-reference"
+          "image": "https://www.loveourlistings.com/images/source-properties/b522734988607ff93d95.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
         },
         {
           "slug": "cromwell-island-flathead-lake",
-          "status": "invalid-local-image-reference"
+          "image": "https://www.loveourlistings.com/images/source-properties/33e02c7c1eae763c03fa.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
         },
         {
           "slug": "we-love-penthouses-2026-12-08-d4f80f4c0b",
@@ -1359,31 +1399,52 @@
         },
         {
           "slug": "oculus-caye-belize",
-          "status": "invalid-local-image-reference"
+          "image": "https://www.privateislandsonline.com/uploads/resized/listing/1920x1080/oculus-caye-belize-3_69b47e82a9e53.jpg",
+          "width": 1758,
+          "height": 1080,
+          "status": "nonstandard1600x900-output"
         },
         {
           "slug": "cala-llamp-cliffside-villa",
-          "status": "invalid-local-image-reference"
+          "image": "https://www.abode2.com/wp-content/uploads/2026/07/Cala-Llamp-Property-For-Sale-1.jpg",
+          "width": 1000,
+          "height": 700,
+          "status": "native-below1600x900"
         },
         {
           "slug": "omnia-triplex-zermatt",
-          "status": "invalid-local-image-reference"
+          "image": "https://img.jamesedition.com/listing_images/2026/02/11/06/32/37/5f2f4a83-89e6-48b5-bec6-fdad6edcc527/je/1100xxs.jpg",
+          "width": 1100,
+          "height": 733,
+          "status": "native-below1600x900"
         },
         {
           "slug": "kempinski-boulevard-dubai-penthouse",
-          "status": "invalid-local-image-reference"
+          "image": "https://luxhabitat.ae/resizedimages/1920w/17207/source/47803259067f35752d683b9ed620733f223dd4835eb7b1275ad479a50972b4df.jpg",
+          "width": 1600,
+          "height": 1067,
+          "status": "nonstandard1600x900-output"
         },
         {
           "slug": "chianti-classico-winery-val-di-pesa",
-          "status": "invalid-local-image-reference"
+          "image": "https://cdn2.lionard.com/photo/5279/full/proprieta-toscana-15.jpg",
+          "width": 1600,
+          "height": 1100,
+          "status": "nonstandard1600x900-output"
         },
         {
           "slug": "barnes-creek-ranch-hall-montana",
-          "status": "invalid-local-image-reference"
+          "image": "https://fayranches.com/wp-content/uploads/2022/07/Aerial-Sunset-Over-Pivot-Irrigation-Montana-Barnes-Creek-Ranch.jpg",
+          "width": 1920,
+          "height": 1088,
+          "status": "nonstandard1600x900-output"
         },
         {
           "slug": "301-trousdale-place-beverly-hills",
-          "status": "invalid-local-image-reference"
+          "image": "https://ssl.cdn-redfin.com/photo/40/bigphoto_hybrid/947/26101947_0.webp",
+          "width": 1279,
+          "height": 720,
+          "status": "native-below1600x900"
         },
         {
           "slug": "we-love-mansions-2026-12-14-7100c2c032",
@@ -2450,50 +2511,48 @@
           "status": "passed"
         }
       ],
-      "artifactId": 17322415298,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385/artifacts/17322185901",
+      "artifactId": 17324614178,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613849/artifacts/17324549664",
       "fresh": true,
-      "expiresAt": "2026-12-19T18:08:40.895000+00:00",
+      "expiresAt": "2026-12-19T19:27:48.059000+00:00",
       "green": false
     },
     "supervisor": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-19T17:37:58.908322+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518343511",
-      "trigger": "schedule",
+      "checkedAt": "2026-12-19T18:57:18.277129+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613838",
+      "trigger": "push",
       "sotLoad": {
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
+        "sourceCommit": "60999a063f1a6fb2a10c44b1f3a472521dd596ec",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
-      "unattendedExecution": true,
+      "unattendedExecution": false,
       "automaticOriginProof": {
-        "verified": true,
-        "kind": "schedule"
+        "verified": false
       },
       "verified": false,
       "status": "failed",
       "findings": [
         "publisher-heartbeat-stale-or-missing",
-        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
         "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152",
-      "publisherOutcome": "published-and-verified-with-blockers",
-      "publisherReceiptAgeSeconds": 9072.228344,
-      "publisherOperationalStatus": "published-and-verified-with-blockers",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923",
+      "publisherOutcome": "no-eligible-content",
+      "publisherReceiptAgeSeconds": 3705.696405,
+      "publisherOperationalStatus": "no-eligible-content",
       "queueProgress": {
-        "checkedAt": "2026-12-19T15:06:47.362474+00:00",
+        "checkedAt": "2026-12-19T17:55:33.111770+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
         "feedItemsParsed": 109,
@@ -2568,20 +2627,19 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 33,
-        "inScopeQueueCandidates": 3,
+        "newCandidatesDiscovered": 0,
+        "candidatesConsidered": 32,
+        "inScopeQueueCandidates": 2,
         "attemptedThisRun": 1,
-        "skippedThisRun": 32,
+        "skippedThisRun": 31,
         "outcomes": {
           "not-individual-property": 1,
           "deferred-writer-access": 29,
-          "stored-awaiting-verification": 1,
           "deferred-article-limit": 1,
-          "retry-cooldown": 1
+          "attempt-failed": 1
         },
-        "newFeaturesStored": 1,
-        "verifiedPublicationsThisRun": 1,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -2945,18 +3003,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.blackpoolgazette.co.uk/news/i-tour-fylde-coasts-most-expensive-mansion-with-pool-cinema-spa-and-huge-garden-9516460",
-            "sourceId": "reviewed-blackpool-gazette",
-            "title": "I tour the Fylde coast\u2019s most expensive mansion with pool, cinema, spa & massive garden for sale",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://www.hawaiilife.com/blog/top-floor-oceanfront-living-at-mana-kai",
             "sourceId": "reviewed-hawaii-life",
             "title": "Top-Floor Oceanfront Living at Mana Kai",
@@ -2973,19 +3019,19 @@
             "sourceId": "reviewed-momentum-realty",
             "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
-            "failedAttempts": 2,
-            "checks": 2,
-            "nextAttemptAt": "2026-12-19T17:01:15.512164+00:00",
+            "outcome": "attempt-failed",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-19T23:54:48.025880+00:00",
             "reason": "No reviewed original meets 1600x900",
             "duplicateOfArticleSlug": null
           }
         ]
       },
       "apiAccessReceipt": {
-        "runId": "50502627152",
+        "runId": "50520045923",
         "status": "reviewed-only",
-        "checkedAt": "2026-12-19T15:05:56.748493+00:00"
+        "checkedAt": "2026-12-19T17:54:47.915869+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
@@ -2999,7 +3045,7 @@
           "status": "done",
           "checkedAt": "2026-12-19T15:08:03.177599+00:00"
         },
-        "ageSeconds": 9123.989894,
+        "ageSeconds": 13883.229313,
         "inspectionRequired": true,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
@@ -3007,8 +3053,8 @@
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "0e02612b99e2c1d862c61b22ca27a02356d49bc1",
-        "trigger": "push"
+        "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
+        "trigger": "schedule"
       },
       "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
       "matchedPublishedPage": true,
@@ -3019,10 +3065,10 @@
         "christies-property"
       ],
       "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502079137",
-        "checkedAt": "2026-12-19T15:01:35.695Z",
+        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520213829",
+        "checkedAt": "2026-12-19T17:56:29.343Z",
         "status": "failed",
-        "artifactId": 17314409824
+        "artifactId": 17323080298
       },
       "checksExecuted": [
         "actual publisher run and durable receipt pairing",
@@ -3032,9 +3078,9 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 17321667067,
-      "fresh": false,
-      "expiresAt": "2026-12-19T18:07:58.908322+00:00",
+      "artifactId": 17325341326,
+      "fresh": true,
+      "expiresAt": "2026-12-19T19:27:18.277129+00:00",
       "green": false
     },
     "watchdog": {
@@ -3055,21 +3101,21 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
+      "sourceCommit": "60999a063f1a6fb2a10c44b1f3a472521dd596ec",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-19T17:55:33.111770+00:00",
+      "observedAt": "2026-12-19T18:58:18.638192+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613813",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613813",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-      "rawTrigger": "schedule",
-      "trigger": "managed-scheduler",
+      "rawTrigger": "push",
+      "trigger": "push",
       "runtimeVerified": true,
       "fresh": true,
       "findings": [
@@ -3087,77 +3133,73 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613813"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
+      "sourceCommit": "60999a063f1a6fb2a10c44b1f3a472521dd596ec",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-19T17:38:40.895Z",
+      "observedAt": "2026-12-19T18:57:48.059Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385/artifacts/17322415298",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613849",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613849/artifacts/17324614178",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-      "rawTrigger": "schedule",
-      "trigger": "managed-scheduler",
+      "rawTrigger": "push",
+      "trigger": "push",
       "runtimeVerified": true,
       "fresh": true,
       "findings": [
-        "published-archive/one-at-palm-jumeirah-three-views: invalid-local-image-reference",
-        "published-archive/little-normans-cay-exumas: invalid-local-image-reference",
-        "published-archive/cromwell-island-flathead-lake: invalid-local-image-reference",
-        "published-archive/oculus-caye-belize: invalid-local-image-reference",
-        "published-archive/cala-llamp-cliffside-villa: invalid-local-image-reference",
-        "published-archive/omnia-triplex-zermatt: invalid-local-image-reference",
-        "published-archive/kempinski-boulevard-dubai-penthouse: invalid-local-image-reference",
-        "published-archive/chianti-classico-winery-val-di-pesa: invalid-local-image-reference",
-        "published-archive/barnes-creek-ranch-hall-montana: invalid-local-image-reference",
-        "published-archive/301-trousdale-place-beverly-hills: invalid-local-image-reference"
+        "published-archive/oculus-caye-belize: nonstandard1600x900-output",
+        "published-archive/cala-llamp-cliffside-villa: native-below1600x900",
+        "published-archive/omnia-triplex-zermatt: native-below1600x900",
+        "published-archive/kempinski-boulevard-dubai-penthouse: nonstandard1600x900-output",
+        "published-archive/chianti-classico-winery-val-di-pesa: nonstandard1600x900-output",
+        "published-archive/barnes-creek-ranch-hall-montana: nonstandard1600x900-output",
+        "published-archive/301-trousdale-place-beverly-hills: native-below1600x900"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385/artifacts/17322185901",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385/artifacts/17322185901",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613849/artifacts/17324549664",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613849/artifacts/17324549664",
       "pageUrls": [
-        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
         "https://www.loveourlistings.com/",
+        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
         "https://www.loveourlistings.com/journal/"
       ]
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
+      "sourceCommit": "60999a063f1a6fb2a10c44b1f3a472521dd596ec",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-19T17:37:58.908322+00:00",
+      "observedAt": "2026-12-19T18:57:18.277129+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518343511",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518343511/artifacts/17321667067",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613838",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50526613838/artifacts/17325341326",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-      "rawTrigger": "schedule",
-      "trigger": "managed-scheduler",
+      "rawTrigger": "push",
+      "trigger": "push",
       "runtimeVerified": true,
-      "fresh": false,
+      "fresh": true,
       "findings": [
         "publisher-heartbeat-stale-or-missing",
-        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
         "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
