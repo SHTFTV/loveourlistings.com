@@ -130,6 +130,26 @@ def main(root=ROOT,fetch=get,now=None):
  report['automaticTriggerProof']=verify_automatic_trigger(now=now)
  counts=daily_sections(cfg,state,json.loads(curated_path.read_text()) if curated_path.exists() else [],now)
  if counts:report['reservedBySectionAtStart']=counts.copy()
+ # Finish the December 19 interrupted batch through the normal build and live verifier.
+ interrupted = {
+  'we-love-acreage-2026-12-15-91e7cfca89', 'we-love-beach-properties-2026-12-10-e74eb9c699',
+  'we-love-penthouses-2026-12-09-e08cde2400', 'we-love-acreage-2026-12-11-5976aaea9d',
+  'we-love-beach-properties-2026-12-10-25536619cd',
+ }
+ for article in state['articles']:
+  slug = article['slug']
+  if slug not in interrupted or (root/'public/journal'/slug/'index.html').exists():
+   continue
+  source = article['source']
+  if slug == 'we-love-acreage-2026-12-15-91e7cfca89':
+   record = record_for(source, load_reviewed(root))
+   citations = record['supportingSources']
+   if source.get('supportingSources') == [entry['url'] for entry in citations]:
+    source['supportingSources'] = citations
+  validate(article)
+  report['articles'].append(dict(slug=slug, title=article['title'], collection=article['collection'],
+                                 publishedAt=article['publishedAt'], sourceUrl=source['url'],
+                                 propertyId=source['propertyId'], url=cfg['origin']+'/journal/'+slug+'/'))
  # Enforce the slot on recovery and manual runs too.
  if cfg.get('minimumReleaseDays') and state['articles']:
   from zoneinfo import ZoneInfo
