@@ -39,6 +39,41 @@ class SquarespaceListingGallery(HTMLParser):
 
 def paired_urls(page, source, hero):
     """Only use a gallery that contains the exact hero on the same source page."""
+    if (source == "https://bandaproperty.com/project/the-westminster-residence/"
+            and hero == "https://bandaproperty.com/wp-content/uploads/2026/09/DSCF9107-scaled.jpg"
+            and f'<link rel="canonical" href="{source}"' in page
+            and f'<meta property="og:image" content="{hero}"' in page):
+        frames = re.findall(r'<img class="item__image" src="(https://bandaproperty[.]com/wp-content/uploads/2026/09/DSCF(?:9780|8896|8970|9529)-1388x905[.]jpg)"', page)
+        return list(dict.fromkeys(frames))
+    if (source == "https://theamericandeveloper.com/news/portofino-tower-miami-beach-penthouse-listing/"
+            and f'<link rel="canonical" href="{source}">' in page):
+        story = re.search(r'<section class="gal" aria-label="Photo gallery"[^>]*>(.*?)</section>', page, re.S)
+        if story:
+            frames = re.findall(r'<img src="(/assets/story-images/2026-12-12-portofino-tower-miami-beach-penthouse-listing-[a-z-]+[.]webp)" alt="[^"]*Credit: Luxhunters Productions/ONE Sotheby\x27s International Realty[.]"', story[1])
+            urls = [urljoin(source, x) for x in frames]
+            if hero in urls:
+                return list(dict.fromkeys(url for url in urls if url != hero))
+    if source == "https://smalltownproperties.com/property/lawrence-103-lawrence-mississippi/125408/" and "81 Cajun Corner Lane" in page:
+        # The broker lists only three photos in JSON-LD. Restrict the rest
+        # to full-size frames under the exact same listing gallery ID.
+        frames = re.findall(r'data-full="(https://images[.]realstack[.]com/w1920xh1440/uploads/user/4012/gallery-file/a9759fbd-5e4c-4f25-912b-20d83110d37e/[0-9a-f]{16}[.]jpg)"', page)
+        if hero in frames:
+            return list(dict.fromkeys(url for url in frames if url != hero))
+    if source == "https://www.brandproperty.com.au/property?property_id=1901508%2F2164-hawkesbury-river-bar-point":
+        # The full-size social image and lightbox rendition share a property-specific file identifier.
+        frames = re.findall(r'<a href="(https://base64[.]eagleagent[.]com[.]au/[^"]+)" class="swipebox" rel="[^"]+" title="2164 Hawkesbury River, Bar Point"', page)
+        if (hero.startswith("https://base64.eagleagent.com.au/") and f'<meta property="og:image" content="{hero}"' in page
+                and any(frame.rsplit("/",1)[-1] == hero.rsplit("/",1)[-1] for frame in frames)):
+            return list(dict.fromkeys(frame for frame in frames if frame.rsplit("/",1)[-1] != hero.rsplit("/",1)[-1]))
+    if source == "https://www.amirprestige.com.au/sale/qld/gold-coast/sorrento/residential/house/8877213" and "14 Kerry Court, Sorrento" in page:
+        for group in re.findall(r'<swiper-container\b[^>]*>(.*?)</swiper-container>', page, re.S):
+            frames = re.findall(r'<img\s+src="(https://phimg[.]reapit[.]website/[a-f0-9]{40})"', group)
+            if hero in frames:
+                return list(dict.fromkeys(frame for frame in frames if frame != hero))
+    if source == "https://strathalbyn.eldersrealestate.com.au/rural/sale/208-finniss-clayton-road-finniss-sa-5255-300P206663/" and "208 Finniss-Clayton Road" in page:
+        frames = re.findall(r'<a class="property__carousel-link"\s+href="(https://images[.]sales[.]reapit[.]com[.]au/22359/listing/300P206663/photo/d/[0-9]+[.]jpg[?]wm=0)"', page)
+        if hero in frames:
+            return list(dict.fromkeys(frame for frame in frames if frame != hero))
     if source == "https://www.baileykempsnelson.com/listings/720-hampel-road-palmer-21456780" and hero == "https://cdn.rechat.com/053ec8a743a11d5d223087c4b1580a93.jpg" and "720 Hampel Road photo 2" in page:
         gallery = ["https://cdn.rechat.com/053ec8a743a11d5d223087c4b1580a93.jpg","https://cdn.rechat.com/f99665a30ef941ebd5b279b4062058e8.jpg","https://cdn.rechat.com/441de7829343530d8c48fb1e919a0353.jpg","https://cdn.rechat.com/479c3366674e9adae03dff260f135923.jpg"]
         if all(frame in page for frame in gallery):

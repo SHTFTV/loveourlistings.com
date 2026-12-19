@@ -1,7 +1,7 @@
 """Project actual independently verified publications into fresh public counters."""
 import json
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from reviewed_properties import source_key
@@ -71,6 +71,18 @@ proof = {'schemaVersion': 1, 'site': 'loveourlistings.com', 'date': day, 'timezo
          'articles': today, 'verificationScope': 'Actual public article text/date/source plus journal manifest, index, feed and sitemap; source dates remain separate from new publication dates.',
          'executionMode': 'existing-cloud-publisher' if cloud else 'operator-assisted-recovery',
          'unattendedExecutionVerifiedByThisRecovery': False}
+# Only report closed days covered by the three-per-section rule. Use the same
+# verified, deduplicated records as today, without carrying vacancies forward.
+yesterday = (datetime.fromisoformat(day).date() - timedelta(days=1)).isoformat()
+if yesterday >= '2026-12-18':
+    prior = {c: 0 for c in sop['collections']}
+    for article in distinct.values():
+        c = article.get('collection')
+        if c in prior and datetime.fromisoformat(article['publishedAt']).astimezone(zone).date().isoformat() == yesterday:
+            prior[c] += 1
+    shortfall = sum(max(0, section_target - n) for n in prior.values())
+    proof['previousDay'] = {'date': yesterday, 'bySection': prior,
+                            'shortfall': shortfall, 'targetMet': shortfall == 0}
 (ROOT / 'public/daily-publication-proof.json').write_text(json.dumps(proof, indent=2) + '\n')
 path = ROOT / 'public/publishing-status.json'
 status = json.loads(path.read_text())

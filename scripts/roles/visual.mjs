@@ -1,3 +1,4 @@
+import {checkArchiveImages} from './archive-images.mjs';
 import fs from 'node:fs';import crypto from 'node:crypto';import {execFileSync} from 'node:child_process';
 const {chromium}=await import('/tmp/lol-visual/node_modules/playwright/index.mjs');
 const root=process.cwd(),sotBytes=fs.readFileSync('operations/site-sop.json'),sop=JSON.parse(sotBytes),out='work/roles/visual';fs.mkdirSync(out,{recursive:true});
@@ -8,10 +9,9 @@ try{
  browser=await chromium.launch();
  // A new feature must not make a known undersized archive image disappear from evidence.
  const archive=await browser.newPage();await archive.goto('https://www.loveourlistings.com/journal/',{waitUntil:'domcontentloaded',timeout:45000});
- report.archiveImageChecks=await archive.evaluate(async rows=>Promise.all(rows.map(async a=>{
-  if(!a.image?.startsWith('/images/'))return {slug:a.slug,status:'invalid-local-image-reference'};
-  const im=new Image();im.src=a.image;try{await Promise.race([im.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error('image-timeout')),12000))]);return {slug:a.slug,image:a.image,width:im.naturalWidth,height:im.naturalHeight,status:im.naturalWidth===1600&&im.naturalHeight===900?'passed':im.naturalWidth<1600||im.naturalHeight<900?'native-below1600x900':'nonstandard1600x900-output'};}catch{return {slug:a.slug,image:a.image,status:'image-load-failed'};}
- })),manifest.slice(0,200));await archive.close();for(const image of report.archiveImageChecks)if(image.status!=='passed')report.findings.push('published-archive/'+image.slug+': '+image.status);
+ const curated=JSON.parse(fs.readFileSync('operations/curated-journal.json','utf8'));
+ report.archiveImageChecks=await archive.evaluate(checkArchiveImages,{rows:manifest.slice(0,200),origin:sop.origin,curated});
+ await archive.close();for(const image of report.archiveImageChecks)if(image.status!=='passed')report.findings.push('published-archive/'+image.slug+': '+image.status);
 
  for(const viewport of [{name:'desktop',width:1440,height:1000},{name:'phone',width:390,height:844}]){
   const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},deviceScaleFactor:1,isMobile:viewport.name==='phone',hasTouch:viewport.name==='phone'});
