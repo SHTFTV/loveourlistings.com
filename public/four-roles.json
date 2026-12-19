@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-19T15:09:12.392215+00:00",
+  "checkedAt": "2026-12-19T17:55:47.249844+00:00",
   "sotLoad": {
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "c178301055254401bacf8e081c30ff677eab610d",
+    "sourceCommit": "4446257512693d3a3887955561e7699dae15b9cd",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,20 +13,21 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-19T15:06:47.362474+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152",
-      "trigger": "push",
+      "checkedAt": "2026-12-19T17:55:33.111770+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923",
+      "trigger": "schedule",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "0e02612b99e2c1d862c61b22ca27a02356d49bc1",
-        "trigger": "push"
+        "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
+        "trigger": "schedule"
       },
       "runtimeVerified": true,
-      "unattendedExecution": false,
+      "unattendedExecution": true,
       "automaticOriginProof": {
-        "verified": false
+        "verified": true,
+        "kind": "schedule"
       },
       "verified": false,
       "status": "failed",
@@ -40,12 +41,12 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "published-and-verified-with-blockers",
+      "outcome": "no-eligible-content",
       "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-19T15:06:47.362474+00:00",
+        "checkedAt": "2026-12-19T17:55:33.111770+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "published-and-verified",
+        "publicationOutcome": "no-eligible-content",
         "feedsChecked": 7,
         "feedsHealthy": 5,
         "feedItemsParsed": 109,
@@ -120,20 +121,19 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 1,
-        "candidatesConsidered": 33,
-        "inScopeQueueCandidates": 3,
+        "newCandidatesDiscovered": 0,
+        "candidatesConsidered": 32,
+        "inScopeQueueCandidates": 2,
         "attemptedThisRun": 1,
-        "skippedThisRun": 32,
+        "skippedThisRun": 31,
         "outcomes": {
           "not-individual-property": 1,
           "deferred-writer-access": 29,
-          "stored-awaiting-verification": 1,
           "deferred-article-limit": 1,
-          "retry-cooldown": 1
+          "attempt-failed": 1
         },
-        "newFeaturesStored": 1,
-        "verifiedPublicationsThisRun": 1,
+        "newFeaturesStored": 0,
+        "verifiedPublicationsThisRun": 0,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -497,18 +497,6 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://www.blackpoolgazette.co.uk/news/i-tour-fylde-coasts-most-expensive-mansion-with-pool-cinema-spa-and-huge-garden-9516460",
-            "sourceId": "reviewed-blackpool-gazette",
-            "title": "I tour the Fylde coast\u2019s most expensive mansion with pool, cinema, spa & massive garden for sale",
-            "collection": "mansions",
-            "outcome": "stored-awaiting-verification",
-            "failedAttempts": 0,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "New feature awaits actual deployment and live verification",
-            "duplicateOfArticleSlug": null
-          },
-          {
             "sourceUrl": "https://www.hawaiilife.com/blog/top-floor-oceanfront-living-at-mana-kai",
             "sourceId": "reviewed-hawaii-life",
             "title": "Top-Floor Oceanfront Living at Mana Kai",
@@ -525,18 +513,18 @@
             "sourceId": "reviewed-momentum-realty",
             "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
-            "failedAttempts": 2,
-            "checks": 2,
-            "nextAttemptAt": "2026-12-19T17:01:15.512164+00:00",
+            "outcome": "attempt-failed",
+            "failedAttempts": 3,
+            "checks": 3,
+            "nextAttemptAt": "2026-12-19T23:54:48.025880+00:00",
             "reason": "No reviewed original meets 1600x900",
             "duplicateOfArticleSlug": null
           }
         ]
       },
-      "operationalStatus": "published-and-verified-with-blockers",
+      "operationalStatus": "no-eligible-content",
       "fresh": true,
-      "expiresAt": "2026-12-19T15:36:47.362474+00:00",
+      "expiresAt": "2026-12-19T18:25:33.111770+00:00",
       "green": false
     },
     "visual": {
@@ -544,20 +532,19 @@
       "site": "loveourlistings.com",
       "role": "visual",
       "checkerSha256": "5b2b91ca80c20aa618b7fc09252d5ca815a5587d1c35370536359e35ed3b2153",
-      "checkedAt": "2026-12-19T15:01:35.695Z",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502079137",
-      "trigger": "workflow_dispatch",
+      "checkedAt": "2026-12-19T17:38:40.895Z",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385",
+      "trigger": "schedule",
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "verified-same-publisher-dispatch",
-        "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50501952428"
+        "kind": "schedule"
       },
       "sotLoad": {
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "7657c5c017e3be420a2fc17a0355afebf17fc9a0",
+        "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "checks": [
@@ -585,8 +572,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
-                "alt": "Aerial view of the farmstead, with hedges marking the fields beyond",
+                "src": "https://www.loveourlistings.com/images/source-properties/0ab25c19803564fb125f.jpg",
+                "alt": "Kitchen island and stools facing the blue aquarium",
                 "native": [
                   1600,
                   900
@@ -595,6 +582,34 @@
                 "rendered": [
                   775,
                   436
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
+                "alt": "",
+                "native": [
+                  430,
+                  550
+                ],
+                "loaded": true,
+                "rendered": [
+                  14,
+                  19
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
+                "alt": "Aerial view of the farmstead, with hedges marking the fields beyond",
+                "native": [
+                  1600,
+                  900
+                ],
+                "loaded": true,
+                "rendered": [
+                  170,
+                  96
                 ],
                 "fit": "contain"
               },
@@ -667,34 +682,6 @@
                   19
                 ],
                 "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/d435a14e968dea21423e.jpg",
-                "alt": "Covered lanai with seating and a dining table facing the coast",
-                "native": [
-                  1600,
-                  900
-                ],
-                "loaded": true,
-                "rendered": [
-                  170,
-                  96
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/love-logo-clean-v6.webp",
-                "alt": "",
-                "native": [
-                  430,
-                  550
-                ],
-                "loaded": true,
-                "rendered": [
-                  14,
-                  19
-                ],
-                "fit": "contain"
               }
             ],
             "captionFontSizes": [
@@ -708,7 +695,7 @@
             ]
           },
           "screenshot": "desktop-home.jpg",
-          "screenshotSha256": "0ae940171ebaece5c09a4596dd370f8bdd077656581aecb07d69e423455c9a5a"
+          "screenshotSha256": "7091a4196c8c05c020ee8b729e9e547c387bc0836014cc75700174e046b1a6ea"
         },
         {
           "page": "journal",
@@ -733,8 +720,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
-                "alt": "Aerial view of the farmstead, with hedges marking the fields beyond",
+                "src": "https://www.loveourlistings.com/images/source-properties/0ab25c19803564fb125f.jpg",
+                "alt": "Kitchen island and stools facing the blue aquarium",
                 "native": [
                   1600,
                   900
@@ -751,27 +738,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "desktop-journal.jpg",
-          "screenshotSha256": "0e65e0764379fd840e45c046b7b167744eef799b098df0a5e5e020d5ebf91821"
+          "screenshotSha256": "e21cd8b08a9da786d17ff6c161618dd80365599c9f42880046ed1ed25b56a429"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-10-12802255ad/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
           "viewport": "desktop",
           "width": 1440,
           "height": 1000,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: The fields beyond the barns at Asheston | Love Our Listings",
-            "h1": "We Love This Listing: The fields beyond the barns at Asheston",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-10-12802255ad/",
-            "description": "At Asheston in Pembrokeshire, a farmhouse and five converted holiday cottages occupy one corner of an old farmstead. Across the garden walls, paddocks give way to open pasture.",
-            "ogTitle": "We Love This Listing: The fields beyond the barns at Asheston | Love Our Listings",
-            "ogDescription": "At Asheston in Pembrokeshire, a farmhouse and five converted holiday cottages occupy one corner of an old farmstead. Across the garden walls, paddocks give way to open pasture.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
-            "twitterTitle": "We Love This Listing: The fields beyond the barns at Asheston | Love Our Listings",
-            "twitterDescription": "At Asheston in Pembrokeshire, a farmhouse and five converted holiday cottages occupy one corner of an old farmstead. Across the garden walls, paddocks give way to open pasture.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
+            "title": "We Love This Listing: Dinner beside the aquarium at Longford House | Love Our Listings",
+            "h1": "We Love This Listing: Dinner beside the aquarium at Longford House",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
+            "description": "At Longford House on the Fylde coast, an aquarium takes up the end of the dining room. It gives a long room a shifting blue focal point against the stillness of polished walls and dark cabinetry.",
+            "ogTitle": "We Love This Listing: Dinner beside the aquarium at Longford House | Love Our Listings",
+            "ogDescription": "At Longford House on the Fylde coast, an aquarium takes up the end of the dining room. It gives a long room a shifting blue focal point against the stillness of polished walls and dark cabinetry.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/0ab25c19803564fb125f.jpg",
+            "twitterTitle": "We Love This Listing: Dinner beside the aquarium at Longford House | Love Our Listings",
+            "twitterDescription": "At Longford House on the Fylde coast, an aquarium takes up the end of the dining room. It gives a long room a shifting blue focal point against the stillness of polished walls and dark cabinetry.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/0ab25c19803564fb125f.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -790,8 +777,22 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/303d673801b0467e06bb6c57647c6931b2b26df4adde016ad55ec5c12f096f21.jpg",
-                "alt": "A lawn and stone garden wall beside a long stone building",
+                "src": "https://www.loveourlistings.com/images/source-properties/45b91a982570f3641b4f8611554ebee7bdb30ac58e87409e77a80d030c6f7a6e.jpg",
+                "alt": "The red-brick residence seen above its front gardens",
+                "native": [
+                  1920,
+                  1501
+                ],
+                "loaded": true,
+                "rendered": [
+                  537,
+                  420
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/source-properties/7de05870f0486e2e6384820c22de319983c95175ba207290b0946740e074720c.jpg",
+                "alt": "Dark cabinetry and a concession counter outside the cinema",
                 "native": [
                   1920,
                   1281
@@ -804,39 +805,25 @@
                 "fit": "contain"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/8c0aca2d62ddfcfb8961a13b60c7ec40ebed04755065d583c343008b3f6837c6.jpg",
-                "alt": "An old metal wheel against a stone wall",
+                "src": "https://www.loveourlistings.com/images/source-properties/83364ebebeab0486ee3552902a7693ab8b448e8646682bb18eb8370d930162df.jpg",
+                "alt": "Outdoor pool edged by paving and mature trees",
+                "native": [
+                  1920,
+                  1281
+                ],
+                "loaded": true,
+                "rendered": [
+                  537,
+                  358
+                ],
+                "fit": "contain"
+              },
+              {
+                "src": "https://www.loveourlistings.com/images/source-properties/785d9741fff9db5f5ecb0f1d6c03547ee2a6562ff271bd7e2bf795dfa1402d91.jpg",
+                "alt": "The pool terrace looking back towards the floodlit house at dusk",
                 "native": [
                   1920,
                   1280
-                ],
-                "loaded": true,
-                "rendered": [
-                  537,
-                  358
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/b18b854477e90d4fa96305a4187b6279e7e424f249e0b43a6ddcf9027d55f942.jpg",
-                "alt": "A glass-roofed interior with a staircase and a table",
-                "native": [
-                  1920,
-                  1281
-                ],
-                "loaded": true,
-                "rendered": [
-                  537,
-                  358
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/0e25a4ed73f978c8db7b9d13ba366c02f2939590312db6a92e0556a7fd9f2435.jpg",
-                "alt": "Stone wall and sloping ceiling in a bedroom",
-                "native": [
-                  1920,
-                  1281
                 ],
                 "loaded": true,
                 "rendered": [
@@ -850,18 +837,18 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/063ee4a908380de846e1.jpg",
+            "src": "/images/source-properties/0ab25c19803564fb125f.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Aerial view of the farmstead, with hedges marking the fields beyond"
+            "alt": "Kitchen island and stools facing the blue aquarium"
           },
           "screenshot": "desktop-article.jpg",
-          "screenshotSha256": "176333322263e17517775ca5130d1c68d7efcc47a3df6a3e1f21466fba1096ff",
+          "screenshotSha256": "93be37021f8d1b9d3f1978ad8377dfab5433ee47e83c78307f91b74f3dde5822",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 391
+              "textLength": 310
             }
           ],
           "bodyScreenshot": "desktop-article-body.jpg"
@@ -890,8 +877,8 @@
             "overflow": false,
             "visibleImages": [
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
-                "alt": "Aerial view of the farmstead, with hedges marking the fields beyond",
+                "src": "https://www.loveourlistings.com/images/source-properties/0ab25c19803564fb125f.jpg",
+                "alt": "Kitchen island and stools facing the blue aquarium",
                 "native": [
                   1600,
                   900
@@ -926,7 +913,7 @@
             ]
           },
           "screenshot": "phone-home.jpg",
-          "screenshotSha256": "571c356ccdeada5a2bb2036aa18ef0641ea5339fefb26f5fd60d3ed812ccf36d"
+          "screenshotSha256": "082aa729d5e687b37eef6af00b1e6aa249337d92e1a4c7b8d2e957b577da2db8"
         },
         {
           "page": "journal",
@@ -965,8 +952,8 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
-                "alt": "Aerial view of the farmstead, with hedges marking the fields beyond",
+                "src": "https://www.loveourlistings.com/images/source-properties/0ab25c19803564fb125f.jpg",
+                "alt": "Kitchen island and stools facing the blue aquarium",
                 "native": [
                   1600,
                   900
@@ -979,8 +966,8 @@
                 "fit": "cover"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/0713422dfe6756201ea2.jpg",
-                "alt": "Across the stable yard toward the house, with a stall door in the foreground",
+                "src": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
+                "alt": "Aerial view of the farmstead, with hedges marking the fields beyond",
                 "native": [
                   1600,
                   900
@@ -997,27 +984,27 @@
             "bodyFontSizes": []
           },
           "screenshot": "phone-journal.jpg",
-          "screenshotSha256": "d29e98037d5e3def34df8472e09b9fd1919e26c14c9bddd821ea93afe11b7d48"
+          "screenshotSha256": "6ef62bec50e29bd768111bdbb534f18c7312f7cac4e2942a393aabad8d0b108d"
         },
         {
           "page": "article",
-          "url": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-10-12802255ad/",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
           "viewport": "phone",
           "width": 390,
           "height": 844,
           "findings": [],
           "http": 200,
           "metrics": {
-            "title": "We Love This Listing: The fields beyond the barns at Asheston | Love Our Listings",
-            "h1": "We Love This Listing: The fields beyond the barns at Asheston",
-            "canonical": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-10-12802255ad/",
-            "description": "At Asheston in Pembrokeshire, a farmhouse and five converted holiday cottages occupy one corner of an old farmstead. Across the garden walls, paddocks give way to open pasture.",
-            "ogTitle": "We Love This Listing: The fields beyond the barns at Asheston | Love Our Listings",
-            "ogDescription": "At Asheston in Pembrokeshire, a farmhouse and five converted holiday cottages occupy one corner of an old farmstead. Across the garden walls, paddocks give way to open pasture.",
-            "ogImage": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
-            "twitterTitle": "We Love This Listing: The fields beyond the barns at Asheston | Love Our Listings",
-            "twitterDescription": "At Asheston in Pembrokeshire, a farmhouse and five converted holiday cottages occupy one corner of an old farmstead. Across the garden walls, paddocks give way to open pasture.",
-            "twitterImage": "https://www.loveourlistings.com/images/source-properties/063ee4a908380de846e1.jpg",
+            "title": "We Love This Listing: Dinner beside the aquarium at Longford House | Love Our Listings",
+            "h1": "We Love This Listing: Dinner beside the aquarium at Longford House",
+            "canonical": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
+            "description": "At Longford House on the Fylde coast, an aquarium takes up the end of the dining room. It gives a long room a shifting blue focal point against the stillness of polished walls and dark cabinetry.",
+            "ogTitle": "We Love This Listing: Dinner beside the aquarium at Longford House | Love Our Listings",
+            "ogDescription": "At Longford House on the Fylde coast, an aquarium takes up the end of the dining room. It gives a long room a shifting blue focal point against the stillness of polished walls and dark cabinetry.",
+            "ogImage": "https://www.loveourlistings.com/images/source-properties/0ab25c19803564fb125f.jpg",
+            "twitterTitle": "We Love This Listing: Dinner beside the aquarium at Longford House | Love Our Listings",
+            "twitterDescription": "At Longford House on the Fylde coast, an aquarium takes up the end of the dining room. It gives a long room a shifting blue focal point against the stillness of polished walls and dark cabinetry.",
+            "twitterImage": "https://www.loveourlistings.com/images/source-properties/0ab25c19803564fb125f.jpg",
             "favicon": "https://www.loveourlistings.com/favicon.png",
             "overflow": false,
             "visibleImages": [
@@ -1036,30 +1023,16 @@
                 "fit": "fill"
               },
               {
-                "src": "https://www.loveourlistings.com/images/source-properties/303d673801b0467e06bb6c57647c6931b2b26df4adde016ad55ec5c12f096f21.jpg",
-                "alt": "A lawn and stone garden wall beside a long stone building",
+                "src": "https://www.loveourlistings.com/images/source-properties/45b91a982570f3641b4f8611554ebee7bdb30ac58e87409e77a80d030c6f7a6e.jpg",
+                "alt": "The red-brick residence seen above its front gardens",
                 "native": [
                   1920,
-                  1281
+                  1501
                 ],
                 "loaded": true,
                 "rendered": [
                   342,
-                  228
-                ],
-                "fit": "contain"
-              },
-              {
-                "src": "https://www.loveourlistings.com/images/source-properties/8c0aca2d62ddfcfb8961a13b60c7ec40ebed04755065d583c343008b3f6837c6.jpg",
-                "alt": "An old metal wheel against a stone wall",
-                "native": [
-                  1920,
-                  1280
-                ],
-                "loaded": true,
-                "rendered": [
-                  342,
-                  228
+                  267
                 ],
                 "fit": "contain"
               }
@@ -1068,18 +1041,18 @@
             "bodyFontSizes": []
           },
           "articleHero": {
-            "src": "/images/source-properties/063ee4a908380de846e1.jpg",
+            "src": "/images/source-properties/0ab25c19803564fb125f.jpg",
             "width": 1600,
             "height": 900,
-            "alt": "Aerial view of the farmstead, with hedges marking the fields beyond"
+            "alt": "Kitchen island and stools facing the blue aquarium"
           },
           "screenshot": "phone-article.jpg",
-          "screenshotSha256": "a644a09cc5446f27566dbf0fa448291ca648777fdbefdd9b6321985f5def6601",
+          "screenshotSha256": "887a093ed98c1047a22827e7c7266cb11e5f911bbd0a813e3cbb5ab53f96797f",
           "bodyTextMetrics": [
             {
               "fontSize": 16,
               "lineHeight": "normal",
-              "textLength": 391
+              "textLength": 310
             }
           ],
           "bodyScreenshot": "phone-article-body.jpg"
@@ -1101,11 +1074,18 @@
       "status": "failed",
       "scope": "Actual Chromium desktop/phone rendering, loaded images/cards, DOM readability/overflow, metadata and screenshots. Does not grant the separate protected illustration QA approval.",
       "article": {
-        "slug": "we-love-acreage-2026-12-10-12802255ad",
-        "publishedAt": "2026-12-19T04:21:55-07:00",
-        "image": "/images/source-properties/063ee4a908380de846e1.jpg"
+        "slug": "we-love-mansions-2026-12-18-0043e78ed4",
+        "publishedAt": "2026-12-19T08:05:56-07:00",
+        "image": "/images/source-properties/0ab25c19803564fb125f.jpg"
       },
       "archiveImageChecks": [
+        {
+          "slug": "we-love-mansions-2026-12-18-0043e78ed4",
+          "image": "/images/source-properties/0ab25c19803564fb125f.jpg",
+          "width": 1600,
+          "height": 900,
+          "status": "passed"
+        },
         {
           "slug": "we-love-acreage-2026-12-10-12802255ad",
           "image": "/images/source-properties/063ee4a908380de846e1.jpg",
@@ -2468,61 +2448,55 @@
           "width": 1600,
           "height": 900,
           "status": "passed"
-        },
-        {
-          "slug": "we-love-mansions-2026-11-26-764933a948",
-          "image": "/images/source-properties/2946863bef8059e1011a.jpg",
-          "width": 1600,
-          "height": 900,
-          "status": "passed"
         }
       ],
-      "artifactId": 17314409824,
-      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502079137/artifacts/17315072902",
+      "artifactId": 17322415298,
+      "renderArtifactRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385/artifacts/17322185901",
       "fresh": true,
-      "expiresAt": "2026-12-19T15:31:35.695000+00:00",
+      "expiresAt": "2026-12-19T18:08:40.895000+00:00",
       "green": false
     },
     "supervisor": {
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "supervisor",
-      "checkedAt": "2026-12-19T14:59:29.121443+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50501958619",
-      "trigger": "workflow_run",
+      "checkedAt": "2026-12-19T17:37:58.908322+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518343511",
+      "trigger": "schedule",
       "sotLoad": {
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "bdcaf95aaa83415cdde2a90fa8409c9572d9d59e",
+        "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
       },
       "runtimeVerified": true,
       "unattendedExecution": true,
       "automaticOriginProof": {
         "verified": true,
-        "kind": "workflow_run"
+        "kind": "schedule"
       },
       "verified": false,
       "status": "failed",
       "findings": [
         "publisher-heartbeat-stale-or-missing",
+        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
         "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50489015357",
-      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50489015357",
-      "publisherOutcome": "no-eligible-content",
-      "publisherReceiptAgeSeconds": 7954.533888,
-      "publisherOperationalStatus": "no-eligible-content",
+      "publisherRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152",
+      "publisherReceiptRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152",
+      "publisherOutcome": "published-and-verified-with-blockers",
+      "publisherReceiptAgeSeconds": 9072.228344,
+      "publisherOperationalStatus": "published-and-verified-with-blockers",
       "queueProgress": {
-        "checkedAt": "2026-12-19T12:46:54.964488+00:00",
+        "checkedAt": "2026-12-19T15:06:47.362474+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "no-eligible-content",
+        "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
         "feedsHealthy": 5,
-        "feedItemsParsed": 108,
+        "feedItemsParsed": 109,
         "feedErrors": [
           {
             "sourceId": "mansion-global",
@@ -2576,10 +2550,10 @@
           },
           {
             "sourceId": "google-waterfront",
-            "itemsParsed": 28,
-            "parseRejected": 2,
+            "itemsParsed": 29,
+            "parseRejected": 1,
             "dispositions": {
-              "discovery-original-link-required": 28
+              "discovery-original-link-required": 29
             }
           },
           {
@@ -2594,19 +2568,20 @@
             }
           }
         ],
-        "newCandidatesDiscovered": 0,
-        "candidatesConsidered": 32,
-        "inScopeQueueCandidates": 2,
-        "attemptedThisRun": 0,
+        "newCandidatesDiscovered": 1,
+        "candidatesConsidered": 33,
+        "inScopeQueueCandidates": 3,
+        "attemptedThisRun": 1,
         "skippedThisRun": 32,
         "outcomes": {
           "not-individual-property": 1,
           "deferred-writer-access": 29,
-          "retry-cooldown": 1,
-          "deferred-article-limit": 1
+          "stored-awaiting-verification": 1,
+          "deferred-article-limit": 1,
+          "retry-cooldown": 1
         },
-        "newFeaturesStored": 0,
-        "verifiedPublicationsThisRun": 0,
+        "newFeaturesStored": 1,
+        "verifiedPublicationsThisRun": 1,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -2970,15 +2945,15 @@
             "duplicateOfArticleSlug": null
           },
           {
-            "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
-            "sourceId": "reviewed-momentum-realty",
-            "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
+            "sourceUrl": "https://www.blackpoolgazette.co.uk/news/i-tour-fylde-coasts-most-expensive-mansion-with-pool-cinema-spa-and-huge-garden-9516460",
+            "sourceId": "reviewed-blackpool-gazette",
+            "title": "I tour the Fylde coast\u2019s most expensive mansion with pool, cinema, spa & massive garden for sale",
             "collection": "mansions",
-            "outcome": "retry-cooldown",
-            "failedAttempts": 2,
-            "checks": 2,
-            "nextAttemptAt": "2026-12-19T17:01:15.512164+00:00",
-            "reason": "No reviewed original meets 1600x900",
+            "outcome": "stored-awaiting-verification",
+            "failedAttempts": 0,
+            "checks": 1,
+            "nextAttemptAt": null,
+            "reason": "New feature awaits actual deployment and live verification",
             "duplicateOfArticleSlug": null
           },
           {
@@ -2992,27 +2967,39 @@
             "nextAttemptAt": null,
             "reason": "Section has filled its daily slots",
             "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
+            "sourceId": "reviewed-momentum-realty",
+            "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
+            "collection": "mansions",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": "2026-12-19T17:01:15.512164+00:00",
+            "reason": "No reviewed original meets 1600x900",
+            "duplicateOfArticleSlug": null
           }
         ]
       },
       "apiAccessReceipt": {
-        "runId": "50489015357",
+        "runId": "50502627152",
         "status": "reviewed-only",
-        "checkedAt": "2026-12-19T12:46:15.665293+00:00"
+        "checkedAt": "2026-12-19T15:05:56.748493+00:00"
       },
       "publicationFreshness": {
         "inspectionThresholdSeconds": 7200,
         "lastVerifiedPublication": {
-          "id": "loveourlistings.com:we-love-acreage-2026-12-10-12802255ad",
+          "id": "loveourlistings.com:we-love-mansions-2026-12-18-0043e78ed4",
           "site": "loveourlistings.com",
-          "title": "We Love This Listing: The fields beyond the barns at Asheston",
-          "publishedAt": "2026-12-19T04:21:55-07:00",
-          "verifiedAt": "2026-12-19T11:23:40.191060+00:00",
-          "url": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-10-12802255ad/",
+          "title": "We Love This Listing: Dinner beside the aquarium at Longford House",
+          "publishedAt": "2026-12-19T08:05:56-07:00",
+          "verifiedAt": "2026-12-19T15:08:02.974205+00:00",
+          "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
           "status": "done",
-          "checkedAt": "2026-12-19T11:23:40.379980+00:00"
+          "checkedAt": "2026-12-19T15:08:03.177599+00:00"
         },
-        "ageSeconds": 13054.630558,
+        "ageSeconds": 9123.989894,
         "inspectionRequired": true,
         "scope": "Two-hour inspection trigger; never bypass individual editorial or media holds"
       },
@@ -3020,10 +3007,10 @@
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "822608f9a60eec28103dccddc3d7e86ed82c42fc",
-        "trigger": "schedule"
+        "sourceCommit": "0e02612b99e2c1d862c61b22ca27a02356d49bc1",
+        "trigger": "push"
       },
-      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-10-12802255ad/",
+      "checkedPublishedPage": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
       "matchedPublishedPage": true,
       "actualSourceApiDeploymentPublicationChecks": true,
       "sourceCount": 7,
@@ -3032,10 +3019,10 @@
         "christies-property"
       ],
       "visualReceipt": {
-        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50491672445",
-        "checkedAt": "2026-12-19T13:14:09.212Z",
+        "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502079137",
+        "checkedAt": "2026-12-19T15:01:35.695Z",
         "status": "failed",
-        "artifactId": 17311456588
+        "artifactId": 17314409824
       },
       "checksExecuted": [
         "actual publisher run and durable receipt pairing",
@@ -3045,9 +3032,9 @@
         "source and publication failures",
         "independent visual role artifact"
       ],
-      "artifactId": 17314988825,
-      "fresh": true,
-      "expiresAt": "2026-12-19T15:29:29.121443+00:00",
+      "artifactId": 17321667067,
+      "fresh": false,
+      "expiresAt": "2026-12-19T18:07:58.908322+00:00",
       "green": false
     },
     "watchdog": {
@@ -3068,21 +3055,21 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "0e02612b99e2c1d862c61b22ca27a02356d49bc1",
+      "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-19T15:06:47.362474+00:00",
+      "observedAt": "2026-12-19T17:55:33.111770+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-      "rawTrigger": "push",
-      "trigger": "push",
+      "rawTrigger": "schedule",
+      "trigger": "managed-scheduler",
       "runtimeVerified": true,
       "fresh": true,
       "findings": [
@@ -3100,25 +3087,25 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50520045923"
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "7657c5c017e3be420a2fc17a0355afebf17fc9a0",
+      "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
       "check": "role:visual-checker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-19T15:01:35.695Z",
+      "observedAt": "2026-12-19T17:38:40.895Z",
       "actorId": "loveourlistings-visual-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-visual.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502079137",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502079137/artifacts/17314409824",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385/artifacts/17322415298",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-      "rawTrigger": "workflow_dispatch",
+      "rawTrigger": "schedule",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
       "fresh": true,
@@ -3134,42 +3121,43 @@
         "published-archive/barnes-creek-ranch-hall-montana: invalid-local-image-reference",
         "published-archive/301-trousdale-place-beverly-hills: invalid-local-image-reference"
       ],
-      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502079137/artifacts/17315072902",
-      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502079137/artifacts/17315072902",
+      "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385/artifacts/17322185901",
+      "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518385385/artifacts/17322185901",
       "pageUrls": [
-        "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-10-12802255ad/",
-        "https://www.loveourlistings.com/journal/",
-        "https://www.loveourlistings.com/"
+        "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
+        "https://www.loveourlistings.com/",
+        "https://www.loveourlistings.com/journal/"
       ]
     },
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "bdcaf95aaa83415cdde2a90fa8409c9572d9d59e",
+      "sourceCommit": "87b0e71f8bd9b442af106be82045d05adf1241f4",
       "check": "role:supervisor",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-19T14:59:29.121443+00:00",
+      "observedAt": "2026-12-19T17:37:58.908322+00:00",
       "actorId": "loveourlistings-supervisor-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/role-supervisor.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50501958619",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50501958619/artifacts/17314988825",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518343511",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50518343511/artifacts/17321667067",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-      "rawTrigger": "workflow_run",
+      "rawTrigger": "schedule",
       "trigger": "managed-scheduler",
       "runtimeVerified": true,
-      "fresh": true,
+      "fresh": false,
       "findings": [
         "publisher-heartbeat-stale-or-missing",
+        "publisher-unattended-proof-missing",
         "publisher-item-check-valves-held; intake-continues",
         "verified-publication-older-than-two-hours-inspect-intake-and-queue",
         "some-source-feeds-failed",
         "visual-check-failed-stale-or-missing"
       ],
-      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50489015357",
+      "checkedWorkerRunRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50502627152",
       "actualSourceApiDeploymentPublicationChecks": true
     },
     {
