@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "site": "loveourlistings.com",
-  "checkedAt": "2026-12-19T11:05:31.282413+00:00",
+  "checkedAt": "2026-12-19T11:10:48.437429+00:00",
   "sotLoad": {
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "5d7a6c72f0b592de3e9ed738bbd7392fd0b66e4c",
+    "sourceCommit": "2eb15f012e390ded1359333ace3195d50b5011ec",
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json"
   },
   "roles": {
@@ -13,17 +13,17 @@
       "schemaVersion": 1,
       "site": "loveourlistings.com",
       "role": "publisher",
-      "checkedAt": "2026-12-19T06:12:59.177929+00:00",
-      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50452897231",
+      "checkedAt": "2026-12-19T11:08:46.537303+00:00",
+      "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50479894512",
       "trigger": "push",
       "sotLoad": {
         "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
         "version": 16,
         "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-        "sourceCommit": "25063de14a6237b318ec14a81998d4eed4cc5a10",
-        "trigger": "workflow_dispatch"
+        "sourceCommit": "7f45778b308f4f4249488338debe6be502b77e01",
+        "trigger": "push"
       },
-      "runtimeVerified": false,
+      "runtimeVerified": true,
       "unattendedExecution": false,
       "automaticOriginProof": {
         "verified": false
@@ -40,12 +40,12 @@
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback"
       ],
-      "outcome": "publication-failed",
-      "runtimeHealth": "unknown",
+      "outcome": "published-and-verified-with-blockers",
+      "runtimeHealth": "running",
       "queueProgress": {
-        "checkedAt": "2026-12-19T06:12:59.177929+00:00",
+        "checkedAt": "2026-12-19T11:08:46.537303+00:00",
         "runtimeState": "running",
-        "publicationOutcome": "no-eligible-content",
+        "publicationOutcome": "published-and-verified",
         "feedsChecked": 7,
         "feedsHealthy": 5,
         "feedItemsParsed": 109,
@@ -113,25 +113,26 @@
             "itemsParsed": 30,
             "parseRejected": 0,
             "dispositions": {
-              "not-individual-property": 6,
+              "not-individual-property": 7,
               "candidate-admitted": 5,
               "already-published": 1,
-              "outside-lookback": 18
+              "outside-lookback": 17
             }
           }
         ],
-        "newCandidatesDiscovered": 0,
-        "candidatesConsidered": 31,
-        "inScopeQueueCandidates": 1,
+        "newCandidatesDiscovered": 1,
+        "candidatesConsidered": 33,
+        "inScopeQueueCandidates": 3,
         "attemptedThisRun": 0,
-        "skippedThisRun": 31,
+        "skippedThisRun": 33,
         "outcomes": {
           "not-individual-property": 1,
           "deferred-writer-access": 29,
-          "deferred-article-limit": 1
+          "deferred-article-limit": 2,
+          "retry-cooldown": 1
         },
-        "newFeaturesStored": 0,
-        "verifiedPublicationsThisRun": 0,
+        "newFeaturesStored": 10,
+        "verifiedPublicationsThisRun": 10,
         "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
         "candidateChecks": [
           {
@@ -495,22 +496,46 @@
             "duplicateOfArticleSlug": null
           },
           {
+            "sourceUrl": "https://www.hawaiilife.com/blog/makena-place-8-one-of-south-maui-s-most-desirable-residential-communities",
+            "sourceId": "reviewed-hawaii-life",
+            "title": "Makena Place #8 - One of South Maui\u2019s Most Desirable Residential Communities",
+            "collection": "mansions",
+            "outcome": "deferred-article-limit",
+            "failedAttempts": 0,
+            "checks": 0,
+            "nextAttemptAt": "2026-12-19T11:08:13.025961+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
+            "duplicateOfArticleSlug": null
+          },
+          {
+            "sourceUrl": "https://www.hawaiilife.com/blog/top-floor-oceanfront-living-at-mana-kai",
+            "sourceId": "reviewed-hawaii-life",
+            "title": "Top-Floor Oceanfront Living at Mana Kai",
+            "collection": "beach-properties",
+            "outcome": "deferred-article-limit",
+            "failedAttempts": 0,
+            "checks": 0,
+            "nextAttemptAt": "2026-12-19T11:08:13.025961+00:00",
+            "reason": "Per-run article limit; independent queued item remains eligible",
+            "duplicateOfArticleSlug": null
+          },
+          {
             "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
             "sourceId": "reviewed-momentum-realty",
             "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
             "collection": "mansions",
-            "outcome": "deferred-article-limit",
-            "failedAttempts": 1,
-            "checks": 1,
-            "nextAttemptAt": null,
-            "reason": "Section has filled its daily slots",
+            "outcome": "retry-cooldown",
+            "failedAttempts": 2,
+            "checks": 2,
+            "nextAttemptAt": "2026-12-19T17:01:15.512164+00:00",
+            "reason": "No reviewed original meets 1600x900",
             "duplicateOfArticleSlug": null
           }
         ]
       },
-      "operationalStatus": "publication-failed",
-      "fresh": false,
-      "expiresAt": "2026-12-19T06:42:59.177929+00:00",
+      "operationalStatus": "published-and-verified-with-blockers",
+      "fresh": true,
+      "expiresAt": "2026-12-19T11:38:46.537303+00:00",
       "green": false
     },
     "visual": {
@@ -3038,23 +3063,23 @@
     {
       "site": "loveourlistings.com",
       "repository": "SHTFTV/loveourlistings.com",
-      "sourceCommit": "25063de14a6237b318ec14a81998d4eed4cc5a10",
+      "sourceCommit": "7f45778b308f4f4249488338debe6be502b77e01",
       "check": "role:worker",
       "status": "failed",
       "environment": "production",
       "synthetic": false,
-      "observedAt": "2026-12-19T06:12:59.177929+00:00",
+      "observedAt": "2026-12-19T11:08:46.537303+00:00",
       "actorId": "loveourlistings-publisher-workflow",
       "executionProvider": "GitHub Actions",
       "schedulerIdentity": ".github/workflows/property-publisher.yml",
-      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50452897231",
-      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50452897231",
+      "runRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50479894512",
+      "proofRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50479894512",
       "loadedRevision": 16,
       "loadedHash": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
       "rawTrigger": "push",
       "trigger": "push",
-      "runtimeVerified": false,
-      "fresh": false,
+      "runtimeVerified": true,
+      "fresh": true,
       "findings": [
         "Reviewed property source outside current lookback",
         "Reviewed property source outside current lookback",
@@ -3070,7 +3095,7 @@
       "deduplicationRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/prior-posts.json",
       "leaseRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/.github/workflows/property-publisher.yml",
       "boundedRetryRef": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
-      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50452897231"
+      "isolationRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50479894512"
     },
     {
       "site": "loveourlistings.com",
@@ -3108,8 +3133,8 @@
       "desktopRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50479375967/artifacts/17305948450",
       "phoneRenderRef": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50479375967/artifacts/17305948450",
       "pageUrls": [
-        "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-05-384debae05/",
         "https://www.loveourlistings.com/journal/",
+        "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-05-384debae05/",
         "https://www.loveourlistings.com/"
       ]
     },
