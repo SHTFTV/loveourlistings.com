@@ -55,7 +55,7 @@ def reviewed_media(item,root,record,fetch=get):
  result.update(sourceImageAlt=m['alt'],sourcePageSha256=hashlib.sha256(raw).hexdigest(),selection='reviewed-same-property-original-declared-dimensions-no-enlargement',pairedNewsSource=item['url'],reviewedAt=record['reviewedAt'])
  return result
 
-def manual_candidates(root,sop,now,fetch=get):
+def manual_candidates(root,sop,now,fetch=get,*,stored_keys=(),stored_hashes=(),intake_stats=None):
  """Only reviewed manifest records with current original-page evidence enter intake."""
  candidates=[];blocks=[]
  for url,r in load(root).items():
@@ -65,11 +65,19 @@ def manual_candidates(root,sop,now,fetch=get):
    if (not r.get('propertyId') and item['url']!=url) or item.get('propertyId')!=r.get('propertyId') or r['collection'] not in sop['collections']:raise ValueError('Reviewed property identity/category mismatch')
    source_url=item['url']
    if urlsplit(source_url).scheme!='https':raise ValueError('Original public HTTPS source required')
-   record_for(item,{url:r});source_key(item)
+   record_for(item,{url:r});key=source_key(item)
    if hashlib.sha256(item['summary'].encode()).hexdigest()!=item['summaryHash']:raise ValueError('Reviewed factual source fingerprint mismatch')
    date=datetime.fromisoformat(item['feedPublishedAt'])
    if date.tzinfo is None or date>now+timedelta(minutes=5):raise ValueError('Reviewed source date invalid or future')
-   if now.date()-date.date()>timedelta(days=sop['lookbackDays']):raise ValueError('Reviewed property source outside current lookback')
+   # Archive entries are retained for provenance and media repair. They
+   # should never consume the source's request budget for new submissions.
+   if key in stored_keys or item['summaryHash'] in stored_hashes:
+    if intake_stats is not None:intake_stats['alreadyStored']+=1
+    continue
+   if now.date()-date.date()>timedelta(days=sop['lookbackDays']):
+    if intake_stats is None:raise ValueError('Reviewed property source outside current lookback')
+    intake_stats['expired']+=1
+    continue
    page=fetch(source_url).decode('utf8','replace');text=html.unescape(re.sub('<[^>]+>',' ',page));text=' '.join(text.split())
    for excerpt in r['requiredSourceEvidence']:
     if excerpt not in page and excerpt not in text:raise ValueError('Reviewed original property facts changed; fresh review required')

@@ -203,7 +203,11 @@ def main(root=ROOT,fetch=get,now=None):
  for discovery in state['discovery']:
   match=next((c for c in candidates if normalized(c['title'])==normalized(discovery['title'])),None)
   if match:discovery.update(status='matched-validated-original-publisher-feed',originalUrl=match['url'])
- records=load_reviewed(root);manual,manual_blocks=manual_candidates(root,cfg,now)
+ records=load_reviewed(root)
+ intake_stats={'alreadyStored':0,'expired':0}
+ manual,manual_blocks=manual_candidates(root,cfg,now,stored_keys=urls,stored_hashes=hashes,intake_stats=intake_stats)
+ report['reviewedIntakeSkips']=intake_stats
+ report['duplicates']+=intake_stats['alreadyStored']
  report['reviewedCandidateIntake']=len(manual)
  for block in manual_blocks:report.setdefault('publicationBlocks',[]).append(block)
  for item in manual:
@@ -221,8 +225,8 @@ def main(root=ROOT,fetch=get,now=None):
   if source_key(i) in urls:row['status']='stored-awaiting-verification';continue
   if i.get('intake')!='reviewed-original-property-source' and category(i) is None:
    row['status']='not-individual-property';decision(report,i,row,'not-individual-property','Cached art/news item is outside the individual-property feature scope');continue
-  if i.get('intake')=='reviewed-original-property-source' and source_key(i) not in manual_valid_ids:row.update(status='retry',lastError='Reviewed source no longer eligible; source validation failed or record removed');continue
   if now.date()-datetime.fromisoformat(i['sourceDate']).date()>timedelta(days=cfg['lookbackDays']):row['status']='expired';continue
+  if i.get('intake')=='reviewed-original-property-source' and source_key(i) not in manual_valid_ids:row.update(status='retry',lastError='Reviewed source no longer eligible; source validation failed or record removed');continue
   if not any(source_key(x)==source_key(i) for x in candidates):candidates.append(i)
  sp.write_text(json.dumps(state,indent=2)+'\n')
  retry=cfg.get('retryPolicy',{});attempted=0
