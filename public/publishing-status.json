@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:23:40.377357+00:00",
+  "updatedAt": "2026-12-19T12:46:55.126445+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 16,
@@ -7,8 +7,8 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "5033b4741071bb06fc63678ee99f1a780a2c1138",
-    "trigger": "push"
+    "sourceCommit": "822608f9a60eec28103dccddc3d7e86ed82c42fc",
+    "trigger": "schedule"
   },
   "automaticTriggerProof": {
     "verified": false,
@@ -1150,13 +1150,6 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
-      "sourceUrl": "https://alohastatedaily.com/2026/12/11/hawaii-land-trust-gifted-122-acres-in-hanalei-to/",
-      "propertyId": null,
-      "collection": "acreage",
-      "title": "We Love This Listing: Eleven parcels link ridge and shore at Hanalei Iki",
-      "reason": "HTTP Error 404: Not Found"
-    },
-    {
       "sourceUrl": "https://www.rightmove.co.uk/properties/155205782",
       "propertyId": "landmark-pinnacle-floor-34-666-square-feet",
       "collection": "waterfront",
@@ -1321,12 +1314,12 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-19T11:22:28.129240+00:00",
+    "checkedAt": "2026-12-19T12:46:54.964488+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
-    "feedsHealthy": 4,
-    "feedItemsParsed": 80,
+    "feedsHealthy": 5,
+    "feedItemsParsed": 108,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -1335,10 +1328,6 @@
       {
         "sourceId": "christies-property",
         "reason": "DTD/entity declarations rejected"
-      },
-      {
-        "sourceId": "google-waterfront",
-        "reason": "HTTP 429"
       }
     ],
     "sourceDispositions": [
@@ -1384,9 +1373,11 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 0,
-        "parseRejected": 0,
-        "dispositions": {}
+        "itemsParsed": 28,
+        "parseRejected": 2,
+        "dispositions": {
+          "discovery-original-link-required": 28
+        }
       },
       {
         "sourceId": "countrylife-property",
@@ -1400,20 +1391,19 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 1,
-    "candidatesConsidered": 33,
-    "inScopeQueueCandidates": 3,
-    "attemptedThisRun": 1,
+    "newCandidatesDiscovered": 0,
+    "candidatesConsidered": 32,
+    "inScopeQueueCandidates": 2,
+    "attemptedThisRun": 0,
     "skippedThisRun": 32,
     "outcomes": {
       "not-individual-property": 1,
       "deferred-writer-access": 29,
-      "stored-awaiting-verification": 1,
       "retry-cooldown": 1,
       "deferred-article-limit": 1
     },
-    "newFeaturesStored": 1,
-    "verifiedPublicationsThisRun": 1,
+    "newFeaturesStored": 0,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -1777,18 +1767,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.fineandcountry.co.uk/holland-park-estate-agents/local-blogs/property-of-the-week-discover-a-unique-luxury-eco-estate",
-        "sourceId": "reviewed-fine-and-country",
-        "title": "Property of the week - Discover a Unique Luxury Eco Estate",
-        "collection": "acreage",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
         "sourceId": "reviewed-momentum-realty",
         "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
@@ -1814,49 +1792,49 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-19T11:21:55.519801+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-19T12:46:15.795339+00:00",
+  "status": "no-eligible-content",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
+      "fetchedAt": "2026-12-19T12:46:15.795339+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
+      "fetchedAt": "2026-12-19T12:46:15.795339+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
+      "fetchedAt": "2026-12-19T12:46:15.795339+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
+      "fetchedAt": "2026-12-19T12:46:15.795339+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
+      "fetchedAt": "2026-12-19T12:46:15.795339+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
-      "status": "error",
-      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
-      "items": 0
+      "status": "ok",
+      "fetchedAt": "2026-12-19T12:46:15.795339+00:00",
+      "items": 28
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:55.519801+00:00",
+      "fetchedAt": "2026-12-19T12:46:15.795339+00:00",
       "items": 30
     }
   ],
@@ -1887,9 +1865,9 @@
     },
     {
       "name": "acreage",
-      "eligible": 1,
-      "newFeatures": 1,
-      "status": "built-for-publication"
+      "eligible": 0,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "beach-properties",
@@ -1898,9 +1876,9 @@
       "status": "blocked-eligible-property"
     }
   ],
-  "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 94,
-  "quarantinedItems": 0,
+  "googleDiscoveryItems": 1,
+  "duplicatesFiltered": 123,
+  "quarantinedItems": 2,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-acreage-2026-12-10-12802255ad",
