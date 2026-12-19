@@ -1,20 +1,20 @@
 {
-  "startedAt": "2026-12-18T23:54:02.042644+00:00",
+  "startedAt": "2026-12-19T00:29:18.532335+00:00",
   "sopVersion": 16,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "d42061c4dbd3ef2abd2e2dfd22bd0e9d0798ed91",
-    "trigger": "schedule"
+    "sourceCommit": "431d4a2128f869956b9fecf5e081324e90ee1aaf",
+    "trigger": "workflow_dispatch"
   },
-  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50413818463",
+  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50418283804",
   "sources": [
     {
       "id": "sothebys-property",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-18T23:54:02.042644+00:00",
+      "fetchedAt": "2026-12-19T00:29:18.532335+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -31,7 +31,7 @@
       "id": "robb-property",
       "url": "https://robbreport.com/shelter/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-18T23:54:02.042644+00:00",
+      "fetchedAt": "2026-12-19T00:29:18.532335+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -46,21 +46,21 @@
       "id": "mansion-global",
       "url": "https://www.mansionglobal.com/rss/luxury-real-estate-news",
       "status": "error",
-      "fetchedAt": "2026-12-18T23:54:02.042644+00:00",
+      "fetchedAt": "2026-12-19T00:29:18.532335+00:00",
       "error": "HTTP 404"
     },
     {
       "id": "christies-property",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "status": "error",
-      "fetchedAt": "2026-12-18T23:54:02.042644+00:00",
+      "fetchedAt": "2026-12-19T00:29:18.532335+00:00",
       "error": "DTD/entity declarations rejected"
     },
     {
       "id": "google-luxury",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-12-18T23:54:02.042644+00:00",
+      "fetchedAt": "2026-12-19T00:29:18.532335+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": true,
@@ -74,7 +74,7 @@
       "id": "google-waterfront",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-12-18T23:54:02.042644+00:00",
+      "fetchedAt": "2026-12-19T00:29:18.532335+00:00",
       "items": 29,
       "parseRejected": 1,
       "discoveryOnly": true,
@@ -93,28 +93,31 @@
       "id": "countrylife-property",
       "url": "https://www.countrylife.co.uk/feeds/tag/property",
       "status": "ok",
-      "fetchedAt": "2026-12-18T23:54:02.042644+00:00",
+      "fetchedAt": "2026-12-19T00:29:18.532335+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
-        "not-individual-property": 7,
+        "not-individual-property": 6,
         "candidate-admitted": 5,
         "already-published": 1,
-        "outside-lookback": 17
+        "outside-lookback": 18
       },
       "errors": [],
       "finalUrl": "https://www.countrylife.co.uk/feeds/tag/property"
     }
   ],
   "articles": [],
-  "duplicates": 128,
+  "duplicates": 115,
   "quarantined": 1,
   "discovered": 0,
   "productionVerified": false,
   "automaticTriggerProof": {
-    "verified": false,
-    "reason": "Not an automatic recovery request"
+    "verified": true,
+    "kind": "automatic-recovery",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50418217074",
+    "originEvent": "schedule",
+    "reason": "Verified repository health workflow and GitHub Actions bot"
   },
   "reservedBySectionAtStart": {
     "waterfront": 3,
@@ -124,7 +127,7 @@
     "acreage": 3,
     "beach-properties": 3
   },
-  "reviewedCandidateIntake": 68,
+  "reviewedCandidateIntake": 55,
   "publicationBlocks": [
     {
       "sourceUrl": "https://www.realtor.com/news/unique-homes/beverly-hills-mansion-private-nightclub-dance-floor-most-expensive/",
@@ -1023,6 +1026,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://theweek.com/culture-life/property/properties-of-the-week-houses-with-spectacular-views",
+      "propertyId": "east-rock-house-st-julian-street-tenby",
+      "collection": "beach-properties",
+      "title": "We Love This Listing: A gate in the terrace wall leads to Castle Beach at East Rock House",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://www.irishexaminer.com/property/residential/arid-41944629.html",
       "propertyId": null,
       "collection": "acreage",
@@ -1058,10 +1068,38 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/park-avenue-penthouse-relists-80-million-1238883038",
+      "propertyId": null,
+      "collection": "penthouses",
+      "title": "We Love This Listing: One fireplace serves two very different rooms above Park Avenue",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/nakahouse-hollywood-hills-los-angeles-1238886258",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "We Love This Listing: At Nakahouse, the terrace is another way into the living room",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://theweek.com/culture-life/property/properties-of-the-week-houses-with-spectacular-views",
+      "propertyId": "compton-grange-brook-isle-of-wight",
+      "collection": "beach-properties",
+      "title": "We Love This Listing: Three kitchen windows face the fields at Compton Grange",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/manhattan-sales-675m-sherry-netherland-co-op-sells-just-8m-foster-partners-designed-condos-lead-holiday-week/75564",
       "propertyId": "100-east-53rd-street-selene-10a",
       "collection": "mansions",
       "title": "We Love This Listing: At Selene, a private terrace nearly matches the space indoors",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://theweek.com/culture-life/property/properties-of-the-week-houses-with-spectacular-views",
+      "propertyId": "corran-lighthouse-lodge-ardgour-highland",
+      "collection": "waterfront",
+      "title": "We Love This Listing: The keepers\u2019 house at Corran Point still looks out over the narrows",
       "reason": "Reviewed property source outside current lookback"
     },
     {
@@ -1093,10 +1131,38 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://theweek.com/culture-life/property/properties-of-the-week-houses-with-spectacular-views",
+      "propertyId": "rodono-house-st-marys-loch-scottish-borders",
+      "collection": "waterfront",
+      "title": "We Love This Listing: Two rooms share the view across St Mary\u2019s Loch at Rodono House",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/manhattan-sales-675m-sherry-netherland-co-op-sells-just-8m-foster-partners-designed-condos-lead-holiday-week/75564",
       "propertyId": "23-east-22nd-street-one-madison-8a",
       "collection": "mansions",
       "title": "We Love This Listing: One Madison\u2019s eighth-floor terrace looks toward the Met Life Clocktower",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
+      "propertyId": "1-central-park-south-plaza-1801-03",
+      "collection": "mansions",
+      "title": "We Love This Listing: At the Plaza, two apartments share one long park view",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
+      "propertyId": "184-kent-avenue-austin-nichols-b301",
+      "collection": "waterfront",
+      "title": "We Love This Listing: Three river-facing windows at Brooklyn\u2019s Austin Nichols House",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/price-cuts-selene039s-penthouse-25-off-triplex-tribeca-loft-gets-3m-haircut/75605",
+      "propertyId": "410-west-24th-street-london-terrace-18bce",
+      "collection": "mansions",
+      "title": "We Love This Listing: Nineteen casement windows above Chelsea at London Terrace",
       "reason": "Reviewed property source outside current lookback"
     },
     {
@@ -1111,6 +1177,13 @@
       "propertyId": "augill-castle-leacett-lane-cumbria",
       "collection": "mansions",
       "title": "We Love This Listing: Battlements for a country retreat at Augill Castle",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
+      "sourceUrl": "https://thespaces.com/inside-mclaren-excell-s-award-winning-conversion-of-an-oxfordshire-barn/",
+      "propertyId": null,
+      "collection": "mansions",
+      "title": "We Love This Listing: Two generations of roof beams at Hunts Green Barn",
       "reason": "Reviewed property source outside current lookback"
     },
     {
@@ -1156,6 +1229,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://www.rightmove.co.uk/properties/134087387",
+      "propertyId": "st-george-wharf-tower-floor-28-134087387",
+      "collection": "waterfront",
+      "title": "We Love This Listing: A winter garden above the Thames at St George Wharf",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://thespaces.com/a-13th-century-watchtower-in-provence-is-for-sale-for-890-000/",
       "propertyId": null,
       "collection": "acreage",
@@ -1167,7 +1247,7 @@
       "propertyId": "2-goomerah-crescent-darling-point",
       "collection": "mansions",
       "title": "We Love This Listing: A garden stair leads to Queenscliff in Darling Point",
-      "reason": "HTTP Error 429: Too Many Requests"
+      "reason": "Reviewed property source outside current lookback"
     },
     {
       "sourceUrl": "https://www.realestate.com.au/property-acreage%2Bsemi-rural-nsw-glenorie-153104512",
@@ -1261,6 +1341,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/the-myles-chelsea-penthouse-pool-1238882578",
+      "propertyId": null,
+      "collection": "penthouses",
+      "title": "We Love This Listing: A rooftop kitchen gives Penthouse 14 a second place to set the table",
+      "reason": "Reviewed property source outside current lookback"
+    },
+    {
       "sourceUrl": "https://www.realestate.com.au/property-house-tas-gordon-153167172",
       "propertyId": "5204-channel-highway-gordon",
       "collection": "waterfront",
@@ -1303,6 +1390,13 @@
       "reason": "Reviewed property source outside current lookback"
     },
     {
+      "sourceUrl": "https://www.prnewswire.com/news-releases/nc-mountain-home-in-the-cliffs-at-walnut-cove-golf--club-community-set-for-dec-17-luxury-auction-302967440.html",
+      "propertyId": "672-walnut-valley-parkway-arden",
+      "collection": "mansions",
+      "title": "We Love This Listing: A cobblestone arrival and a deck in the trees at Walnut Cove",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
       "sourceUrl": "https://victoriabuzz.com/2026/12/91-acre-cordova-bay-estate-sets-home-sales-record-for-vancouver-island/",
       "propertyId": "5960-hunt-road-cordova-bay",
       "collection": "ranches",
@@ -1324,7 +1418,7 @@
       "reason": "Reviewed property source outside current lookback"
     }
   ],
-  "newCandidatesDiscovered": 1,
+  "newCandidatesDiscovered": 0,
   "candidateChecks": [
     {
       "sourceUrl": "https://robbreport.com/shelter/art-collectibles/renaissance-church-facade-spain-reward-1238834153",
@@ -1462,18 +1556,6 @@
       "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
       "sourceId": "countrylife-property",
       "title": "A classic Georgian mansion for sale, with orchard, billiard room and an outstanding cantilevered staircase",
-      "collection": "mansions",
-      "outcome": "deferred-writer-access",
-      "failedAttempts": 5,
-      "checks": 5,
-      "nextAttemptAt": null,
-      "reason": "Only prepared features are enabled. Writer API disabled.",
-      "duplicateOfArticleSlug": null
-    },
-    {
-      "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
-      "sourceId": "robb-property",
-      "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
       "collection": "mansions",
       "outcome": "deferred-writer-access",
       "failedAttempts": 5,
@@ -1752,9 +1834,9 @@
     }
   ],
   "status": "no-eligible-content",
-  "finishedAt": "2026-12-18T23:54:50.197131+00:00",
+  "finishedAt": "2026-12-19T00:29:47.290717+00:00",
   "queueProgress": {
-    "checkedAt": "2026-12-18T23:54:50.197131+00:00",
+    "checkedAt": "2026-12-19T00:29:47.290717+00:00",
     "runtimeState": "running",
     "publicationOutcome": "no-eligible-content",
     "feedsChecked": 7,
@@ -1824,21 +1906,21 @@
         "itemsParsed": 30,
         "parseRejected": 0,
         "dispositions": {
-          "not-individual-property": 7,
+          "not-individual-property": 6,
           "candidate-admitted": 5,
           "already-published": 1,
-          "outside-lookback": 17
+          "outside-lookback": 18
         }
       }
     ],
-    "newCandidatesDiscovered": 1,
-    "candidatesConsidered": 32,
+    "newCandidatesDiscovered": 0,
+    "candidatesConsidered": 31,
     "inScopeQueueCandidates": 1,
     "attemptedThisRun": 0,
-    "skippedThisRun": 32,
+    "skippedThisRun": 31,
     "outcomes": {
       "not-individual-property": 1,
-      "deferred-writer-access": 30,
+      "deferred-writer-access": 29,
       "deferred-article-limit": 1
     },
     "newFeaturesStored": 0,
@@ -1981,18 +2063,6 @@
         "sourceUrl": "https://www.countrylife.co.uk/property/midlands/a-classic-georgian-mansion-for-sale-with-orchard-billiards-room-and-an-outstanding-cantilevered-staircase",
         "sourceId": "countrylife-property",
         "title": "A classic Georgian mansion for sale, with orchard, billiard room and an outstanding cantilevered staircase",
-        "collection": "mansions",
-        "outcome": "deferred-writer-access",
-        "failedAttempts": 5,
-        "checks": 5,
-        "nextAttemptAt": null,
-        "reason": "Only prepared features are enabled. Writer API disabled.",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/lists/jensen-huang-property-portfolio-1238874475",
-        "sourceId": "robb-property",
-        "title": "Inside Jensen Huang\u2019s $53 Million Property Portfolio",
         "collection": "mansions",
         "outcome": "deferred-writer-access",
         "failedAttempts": 5,
