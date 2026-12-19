@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:07:19.664456+00:00",
+  "updatedAt": "2026-12-19T20:16:55.513333+00:00",
   "runtime": "GitHub Actions cloud workflow",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 16,
@@ -7,12 +7,15 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "209d9443c6b5ab3771d967b6141ca22d2ad7ba17",
-    "trigger": "push"
+    "sourceCommit": "d679f363bb1a507995562f27afb1f206f12ea04b",
+    "trigger": "workflow_dispatch"
   },
   "automaticTriggerProof": {
-    "verified": false,
-    "reason": "Not an automatic recovery request"
+    "verified": true,
+    "kind": "automatic-recovery",
+    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50534600229",
+    "originEvent": "schedule",
+    "reason": "Verified repository health workflow and GitHub Actions bot"
   },
   "publicationBlocks": [],
   "health": "degraded",
@@ -23,9 +26,9 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-19T19:05:53.105399+00:00",
+    "checkedAt": "2026-12-19T20:16:55.414175+00:00",
     "runtimeState": "running",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "nothing-new",
     "feedsChecked": 7,
     "feedsHealthy": 5,
     "feedItemsParsed": 109,
@@ -101,19 +104,18 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 2,
-    "candidatesConsidered": 33,
-    "inScopeQueueCandidates": 4,
-    "attemptedThisRun": 2,
+    "newCandidatesDiscovered": 0,
+    "candidatesConsidered": 31,
+    "inScopeQueueCandidates": 2,
+    "attemptedThisRun": 0,
     "skippedThisRun": 31,
     "outcomes": {
       "not-individual-property": 1,
       "deferred-writer-access": 28,
-      "deferred-article-limit": 2,
-      "stored-awaiting-verification": 2
+      "deferred-article-limit": 2
     },
-    "newFeaturesStored": 2,
-    "verifiedPublicationsThisRun": 2,
+    "newFeaturesStored": 0,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -477,18 +479,6 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://realsearch.com.au/house-2164-hawkesbury-river-bar-point-nsw-2083",
-        "sourceId": "reviewed-realsearch-au",
-        "title": "2164 Hawkesbury River, Bar Point, NSW 2083",
-        "collection": "waterfront",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
         "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
         "sourceId": "reviewed-momentum-realty",
         "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
@@ -499,73 +489,61 @@
         "nextAttemptAt": null,
         "reason": "Section has filled its daily slots",
         "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://coastalbuysaustralia.com.au/property/an-exceptional-main-river-residence-prestigious-sorrento-waterfront-living/",
-        "sourceId": "reviewed-coastal-buys-au",
-        "title": "14 Kerry Court, Sorrento, QLD 4217",
-        "collection": "waterfront",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-19T19:05:35.201423+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-19T20:16:51.218630+00:00",
+  "status": "nothing-new",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T19:05:35.201423+00:00",
+      "fetchedAt": "2026-12-19T20:16:51.218630+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T19:05:35.201423+00:00",
+      "fetchedAt": "2026-12-19T20:16:51.218630+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-19T19:05:35.201423+00:00",
+      "fetchedAt": "2026-12-19T20:16:51.218630+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-19T19:05:35.201423+00:00",
+      "fetchedAt": "2026-12-19T20:16:51.218630+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-19T19:05:35.201423+00:00",
+      "fetchedAt": "2026-12-19T20:16:51.218630+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-19T19:05:35.201423+00:00",
+      "fetchedAt": "2026-12-19T20:16:51.218630+00:00",
       "items": 29
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T19:05:35.201423+00:00",
+      "fetchedAt": "2026-12-19T20:16:51.218630+00:00",
       "items": 30
     }
   ],
   "collections": [
     {
       "name": "waterfront",
-      "eligible": 2,
-      "newFeatures": 2,
-      "status": "built-for-publication"
+      "eligible": 0,
+      "newFeatures": 0,
+      "status": "no-fresh-eligible-items"
     },
     {
       "name": "mansions",
@@ -598,8 +576,8 @@
       "status": "queued-next-cycle"
     }
   ],
-  "googleDiscoveryItems": 0,
-  "duplicatesFiltered": 314,
+  "googleDiscoveryItems": 1,
+  "duplicatesFiltered": 315,
   "quarantinedItems": 1,
   "lastVerifiedFeatures": [
     {
