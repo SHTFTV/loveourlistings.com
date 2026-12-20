@@ -39,6 +39,16 @@ class SquarespaceListingGallery(HTMLParser):
 
 def paired_urls(page, source, hero):
     """Only use a gallery that contains the exact hero on the same source page."""
+    if source == "https://www.yorkestates.co.uk/sales/harrowby-street2":
+        payload = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+        if payload:
+            entry = json.loads(payload[1]).get("props", {}).get("pageProps", {}).get("entry", {})
+            if entry.get("id") == "18182" and entry.get("uri") == "sales/harrowby-street2":
+                prefix = "https://ca1-yst.edcdn.com/Properties/43-Harrowby-Street/_c960x600/"
+                frames = [frame["url"].replace("/_c960x600/", "/") for frame in entry.get("propertyImages", [])
+                          if frame.get("url", "").startswith(prefix)]
+                if hero in frames:
+                    return [url for url in frames if url != hero]
     if source == "https://finest.co.uk/property/sparty-lea-farm/" and f'<link rel="canonical" href="{source}"' in page:
         frames = re.findall(r'<img [^>]*data-src="(https://finest[.]co[.]uk/wp-content/uploads/2025/02/SLF_[0-9]+[a-z]?(?:-scaled)?[.]jpg)"[^>]*alt="Sparty Lea Farm"', page)
         if hero in frames:
