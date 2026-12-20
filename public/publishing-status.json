@@ -1,20 +1,28 @@
 {
-  "updatedAt": "2026-12-20T00:02:36.574162+00:00",
-  "runtime": "GitHub Actions cloud workflow",
+  "updatedAt": "2026-12-20T11:09:28.512165+00:00",
+  "runtime": "Operator-assisted recovery; unattended execution status is separate",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 16,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "cc725d97329aa7739f625680d9bea66f728b53d2",
-    "trigger": "schedule"
+    "sourceCommit": "4ae2f96c60dc483cbb0012a0c191b231a1387fa1",
+    "trigger": "operator-assisted-recovery"
   },
   "automaticTriggerProof": {
     "verified": false,
-    "reason": "Not an automatic recovery request"
+    "reason": "Explicit owner-requested manual recovery; this run does not verify unattended GitHub Actions execution."
   },
-  "publicationBlocks": [],
+  "publicationBlocks": [
+    {
+      "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
+      "propertyId": "9819-vitrail-lane-delray-beach",
+      "collection": "mansions",
+      "title": "We Love This Listing: Two kitchen islands divide the work at a Delray Beach estate",
+      "reason": "Recovery transport rejects unreviewed origin: movewithmomentum.com"
+    }
+  ],
   "health": "degraded",
   "ownerNotification": {
     "status": "pending-current-role-alert-proof",
@@ -23,16 +31,16 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-20T00:02:36.480307+00:00",
-    "runtimeState": "running",
-    "publicationOutcome": "nothing-new",
+    "checkedAt": "2026-12-20T11:09:27.960514+00:00",
+    "runtimeState": "operator-assisted-recovery-finished",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 109,
+    "feedItemsParsed": 108,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
-        "reason": "HTTP 404"
+        "reason": "HTTP Error 404: Not Found"
       },
       {
         "sourceId": "christies-property",
@@ -83,10 +91,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 29,
-        "parseRejected": 1,
+        "itemsParsed": 28,
+        "parseRejected": 2,
         "dispositions": {
-          "discovery-original-link-required": 29
+          "discovery-original-link-required": 28
         }
       },
       {
@@ -94,23 +102,23 @@
         "itemsParsed": 30,
         "parseRejected": 0,
         "dispositions": {
+          "candidate-admitted": 6,
           "not-individual-property": 7,
-          "candidate-admitted": 5,
-          "outside-lookback": 18
+          "outside-lookback": 17
         }
       }
     ],
-    "newCandidatesDiscovered": 0,
+    "newCandidatesDiscovered": 1,
     "candidatesConsidered": 31,
-    "inScopeQueueCandidates": 2,
-    "attemptedThisRun": 0,
-    "skippedThisRun": 31,
+    "inScopeQueueCandidates": 1,
+    "attemptedThisRun": 1,
+    "skippedThisRun": 30,
     "outcomes": {
       "not-individual-property": 1,
-      "deferred-writer-access": 28,
-      "deferred-article-limit": 2
+      "deferred-writer-access": 29,
+      "stored-awaiting-verification": 1
     },
-    "newFeaturesStored": 0,
+    "newFeaturesStored": 1,
     "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
@@ -178,6 +186,18 @@
         "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/26-million-home-car-turntable-hollywood-hills-1238914551",
         "sourceId": "robb-property",
         "title": "You Can Park Multiple Cars at This $26 Million Hollywood Hills Home",
+        "collection": "mansions",
+        "outcome": "deferred-writer-access",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": null,
+        "reason": "Only prepared features are enabled. Writer API disabled.",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.countrylife.co.uk/property/london/six-super-pieds-a-terre-from-gbp825-000-as-seen-in-country-life",
+        "sourceId": "countrylife-property",
+        "title": "Six London pads, from a pied-a-terre by the park to the house that inspired Ollivander's wand shop, as seen in Country Life",
         "collection": "mansions",
         "outcome": "deferred-writer-access",
         "failedAttempts": 0,
@@ -467,70 +487,58 @@
         "sourceId": "reviewed-hawaii-life",
         "title": "Top-Floor Oceanfront Living at Mana Kai",
         "collection": "beach-properties",
-        "outcome": "deferred-article-limit",
+        "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
-        "checks": 0,
+        "checks": 1,
         "nextAttemptAt": null,
-        "reason": "Section has filled its daily slots",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
-        "sourceId": "reviewed-momentum-realty",
-        "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
-        "collection": "mansions",
-        "outcome": "deferred-article-limit",
-        "failedAttempts": 3,
-        "checks": 3,
-        "nextAttemptAt": null,
-        "reason": "Section has filled its daily slots",
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       }
     ]
   },
-  "lastRunAt": "2026-12-20T00:02:33.912099+00:00",
-  "status": "nothing-new",
+  "lastRunAt": "2026-12-20T11:09:24.975096+00:00",
+  "status": "built-for-publication",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
-      "items": 29
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
+      "items": 28
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 30
     }
   ],
@@ -543,9 +551,9 @@
     },
     {
       "name": "mansions",
-      "eligible": 1,
+      "eligible": 0,
       "newFeatures": 0,
-      "status": "queued-next-cycle"
+      "status": "blocked-eligible-property"
     },
     {
       "name": "penthouses",
@@ -568,13 +576,13 @@
     {
       "name": "beach-properties",
       "eligible": 1,
-      "newFeatures": 0,
-      "status": "queued-next-cycle"
+      "newFeatures": 1,
+      "status": "built-for-publication"
     }
   ],
-  "googleDiscoveryItems": 4,
+  "googleDiscoveryItems": 3,
   "duplicatesFiltered": 311,
-  "quarantinedItems": 1,
+  "quarantinedItems": 2,
   "lastVerifiedFeatures": [
     {
       "slug": "we-love-waterfront-2026-12-18-4a62f62a0a",
@@ -586,213 +594,13 @@
       "propertyId": "2164-hawkesbury-river-bar-point",
       "verifiedAt": "2026-12-19T19:07:19.505776+00:00",
       "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-waterfront-2026-12-17-b255b9a2ba",
-      "title": "We Love This Listing: A swimming pool that follows the river at Kerry Court",
-      "collection": "waterfront",
-      "url": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-17-b255b9a2ba/",
-      "publishedAt": "2026-12-19T12:05:35-07:00",
-      "sourceUrl": "https://coastalbuysaustralia.com.au/property/an-exceptional-main-river-residence-prestigious-sorrento-waterfront-living/",
-      "propertyId": "14-kerry-court-sorrento",
-      "verifiedAt": "2026-12-19T19:07:19.505776+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-penthouses-2026-12-12-d65e5467d2",
-      "title": "We Love This Listing: A kitchen delivery by air at Portofino Tower",
-      "collection": "penthouses",
-      "url": "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-12-d65e5467d2/",
-      "publishedAt": "2026-12-19T12:01:33-07:00",
-      "sourceUrl": "https://theamericandeveloper.com/news/portofino-tower-miami-beach-penthouse-listing",
-      "propertyId": null,
-      "verifiedAt": "2026-12-19T19:03:23.114751+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-ranches-2026-12-17-57a2dcc47a",
-      "title": "We Love This Listing: Five bison and a string of ponds at Spanish Oak Ranch",
-      "collection": "ranches",
-      "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-17-57a2dcc47a/",
-      "publishedAt": "2026-12-19T12:01:33-07:00",
-      "sourceUrl": "https://www.mockranches.com/property/spanish-oak-ranch-lavaca-texas/125764/",
-      "propertyId": "spanish-oak-ranch-125764-hallettsville-tx",
-      "verifiedAt": "2026-12-19T19:03:23.114751+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-waterfront-2026-12-17-fa5a35cea6",
-      "title": "We Love This Listing: From the stables to the jetty on the Finniss River",
-      "collection": "waterfront",
-      "url": "https://www.loveourlistings.com/journal/we-love-waterfront-2026-12-17-fa5a35cea6/",
-      "publishedAt": "2026-12-19T11:57:18-07:00",
-      "sourceUrl": "https://strathalbyn.eldersrealestate.com.au/rural/sale/208-finniss-clayton-road-finniss-sa-5255-300P206663/",
-      "propertyId": "208-finniss-clayton-road-finniss",
-      "verifiedAt": "2026-12-19T18:59:30.996388+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-penthouses-2026-12-17-1e765a62c0",
-      "title": "We Love This Listing: Breakfast above Whitehall at The Westminster Residence",
-      "collection": "penthouses",
-      "url": "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-17-1e765a62c0/",
-      "publishedAt": "2026-12-19T11:57:18-07:00",
-      "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/westminster-residence-owo-residences-raffles-london-1238915287",
-      "propertyId": null,
-      "verifiedAt": "2026-12-19T18:59:30.996388+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-ranches-2026-12-09-c6e7fbc2ca",
-      "title": "We Love This Listing: Follow the cattle to the trees at The Cajun Corner",
-      "collection": "ranches",
-      "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-09-c6e7fbc2ca/",
-      "publishedAt": "2026-12-19T11:57:18-07:00",
-      "sourceUrl": "https://smalltownproperties.com/property/lawrence-103-lawrence-mississippi/125408/",
-      "propertyId": "cajun-corner-81-cajun-corner-lane-new-hebron-ms",
-      "verifiedAt": "2026-12-19T18:59:30.996388+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-mansions-2026-12-18-75d65b969c",
-      "title": "We Love This Listing: Two views of the sky at Pineapple Hill",
-      "collection": "mansions",
-      "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-75d65b969c/",
-      "publishedAt": "2026-12-19T11:57:18-07:00",
-      "sourceUrl": "https://www.hawaiilife.com/listings/330-cook-pine-dr-lahaina-hi-96761",
-      "propertyId": "330-cook-pine-drive-kapalua-maui",
-      "verifiedAt": "2026-12-19T18:59:30.996388+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-mansions-2026-12-18-0043e78ed4",
-      "title": "We Love This Listing: Dinner beside the aquarium at Longford House",
-      "collection": "mansions",
-      "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-18-0043e78ed4/",
-      "publishedAt": "2026-12-19T08:05:56-07:00",
-      "sourceUrl": "https://www.blackpoolgazette.co.uk/news/i-tour-fylde-coasts-most-expensive-mansion-with-pool-cinema-spa-and-huge-garden-9516460",
-      "propertyId": "longford-house-fylde-coast-lancashire",
-      "verifiedAt": "2026-12-19T15:08:02.974205+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-acreage-2026-12-10-12802255ad",
-      "title": "We Love This Listing: The fields beyond the barns at Asheston",
-      "collection": "acreage",
-      "url": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-10-12802255ad/",
-      "publishedAt": "2026-12-19T04:21:55-07:00",
-      "sourceUrl": "https://www.fineandcountry.co.uk/holland-park-estate-agents/local-blogs/property-of-the-week-discover-a-unique-luxury-eco-estate",
-      "propertyId": "asheston-house-eco-barns-penycwm-pembrokeshire",
-      "verifiedAt": "2026-12-19T11:23:40.191060+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-ranches-2026-12-17-9f6021a05d",
-      "title": "We Love This Listing: A house within sight of the stable doors in Woodsetts",
-      "collection": "ranches",
-      "url": "https://www.loveourlistings.com/journal/we-love-ranches-2026-12-17-9f6021a05d/",
-      "publishedAt": "2026-12-19T04:18:03-07:00",
-      "sourceUrl": "https://www.horseandhound.co.uk/equine/the-stables-woodsetts-for-sale",
-      "propertyId": "the-stables-45-lindrick-road-woodsetts",
-      "verifiedAt": "2026-12-19T11:19:52.676550+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-mansions-2026-12-08-ecc1baef24",
-      "title": "We Love This Listing: In Kula, the dining room gives way to two coastlines",
-      "collection": "mansions",
-      "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-08-ecc1baef24/",
-      "publishedAt": "2026-12-19T04:13:03-07:00",
-      "sourceUrl": "https://www.hawaiilife.com/blog/upcountry-kula-home-with-ocean-views",
-      "propertyId": "7850-kula-highway-upcountry-maui",
-      "verifiedAt": "2026-12-19T11:15:06.673328+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-beach-properties-2026-12-10-62d81b1674",
-      "title": "We Love This Listing: Two living rooms open to one terrace at Makena Place",
-      "collection": "beach-properties",
-      "url": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-10-62d81b1674/",
-      "publishedAt": "2026-12-19T04:13:03-07:00",
-      "sourceUrl": "https://www.hawaiilife.com/blog/makena-place-8-one-of-south-maui-s-most-desirable-residential-communities",
-      "propertyId": "4950-makena-road-unit-8",
-      "verifiedAt": "2026-12-19T11:15:06.673328+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-beach-properties-2026-12-10-e74eb9c699",
-      "title": "We Love This Listing: A loft above the beach at Hono Kai",
-      "collection": "beach-properties",
-      "url": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-10-e74eb9c699/",
-      "publishedAt": "2026-12-19T04:04:31-07:00",
-      "sourceUrl": "https://www.hawaiilife.com/blog/six-miles-of-sandy-beach-outside-hono-kai",
-      "propertyId": "280-hauoli-street-c4-hono-kai",
-      "retryOfPendingPublication": true,
-      "verifiedAt": "2026-12-19T11:09:54.779483+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-penthouses-2026-12-09-e08cde2400",
-      "title": "We Love This Listing: Looking inward from the penthouse at Waipouli",
-      "collection": "penthouses",
-      "url": "https://www.loveourlistings.com/journal/we-love-penthouses-2026-12-09-e08cde2400/",
-      "publishedAt": "2026-12-19T04:04:31-07:00",
-      "sourceUrl": "https://www.hawaiilife.com/blog/a-top-floor-retreat-at-waipouli-beach-resort",
-      "propertyId": "waipouli-beach-resort-c402",
-      "retryOfPendingPublication": true,
-      "verifiedAt": "2026-12-19T11:09:54.779483+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-acreage-2026-12-11-5976aaea9d",
-      "title": "We Love This Listing: An orchard outside the windows on Iole Road",
-      "collection": "acreage",
-      "url": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-11-5976aaea9d/",
-      "publishedAt": "2026-12-19T04:04:31-07:00",
-      "sourceUrl": "https://www.hawaiilife.com/blog/among-the-macadamia-trees-in-historic-north-kohala",
-      "propertyId": "53-532-iole-road-kapaau",
-      "retryOfPendingPublication": true,
-      "verifiedAt": "2026-12-19T11:09:54.779483+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-beach-properties-2026-12-10-25536619cd",
-      "title": "We Love This Listing: How a corner at the Mahana opens to the water",
-      "collection": "beach-properties",
-      "url": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-10-25536619cd/",
-      "publishedAt": "2026-12-19T04:04:31-07:00",
-      "sourceUrl": "https://www.hawaiilife.com/blog/the-mahanas-coveted-south-end-corner",
-      "propertyId": "mahana-419-kaanapali",
-      "retryOfPendingPublication": true,
-      "verifiedAt": "2026-12-19T11:09:54.779483+00:00",
-      "executionMode": "recorded-existing-publisher"
-    },
-    {
-      "slug": "we-love-acreage-2026-12-15-91e7cfca89",
-      "title": "We Love This Listing: A barn studio and a long ridge view on Ahonui Place",
-      "collection": "acreage",
-      "url": "https://www.loveourlistings.com/journal/we-love-acreage-2026-12-15-91e7cfca89/",
-      "publishedAt": "2026-12-19T04:01:15-07:00",
-      "sourceUrl": "https://www.hawaiilife.com/blog/ocean-horizons-and-waterfalls-on-3-96-acres",
-      "propertyId": "3830-d-ahonui-place-princeville",
-      "retryOfPendingPublication": true,
-      "verifiedAt": "2026-12-19T11:09:54.779483+00:00",
-      "executionMode": "recorded-existing-publisher"
     }
   ],
   "verifiedAt": "2026-12-19T19:07:19.505776+00:00",
   "dailyPublicationProgress": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "timezone": "America/Dawson_Creek",
     "bySection": {
-      "waterfront": 3,
-      "mansions": 3,
-      "penthouses": 3,
-      "ranches": 3,
-      "acreage": 3,
-      "beach-properties": 3
-    },
-    "remainingBySection": {
       "waterfront": 0,
       "mansions": 0,
       "penthouses": 0,
@@ -800,11 +608,19 @@
       "acreage": 0,
       "beach-properties": 0
     },
+    "remainingBySection": {
+      "waterfront": 3,
+      "mansions": 3,
+      "penthouses": 3,
+      "ranches": 3,
+      "acreage": 3,
+      "beach-properties": 3
+    },
     "targetPerSection": 3,
     "dailyTargetMinimum": 18,
-    "distinctNewLiveVerifiedPosts": 18,
-    "shortfall": 0,
-    "targetMet": true,
+    "distinctNewLiveVerifiedPosts": 0,
+    "shortfall": 18,
+    "targetMet": false,
     "latestVerifiedAt": "2026-12-19T19:07:19.505776+00:00",
     "latestPublishedAt": "2026-12-19T12:05:35-07:00"
   }

@@ -1,20 +1,20 @@
 {
-  "startedAt": "2026-12-20T00:02:33.912099+00:00",
+  "startedAt": "2026-12-20T11:09:24.975096+00:00",
   "sopVersion": 16,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "cc725d97329aa7739f625680d9bea66f728b53d2",
-    "trigger": "schedule"
+    "sourceCommit": "4ae2f96c60dc483cbb0012a0c191b231a1387fa1",
+    "trigger": "operator-assisted-recovery"
   },
-  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50556959739",
+  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/latest-run.json",
   "sources": [
     {
       "id": "sothebys-property",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -31,7 +31,7 @@
       "id": "robb-property",
       "url": "https://robbreport.com/shelter/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -47,21 +47,21 @@
       "id": "mansion-global",
       "url": "https://www.mansionglobal.com/rss/luxury-real-estate-news",
       "status": "error",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
-      "error": "HTTP 404"
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "christies-property",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "status": "error",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "error": "DTD/entity declarations rejected"
     },
     {
       "id": "google-luxury",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": true,
@@ -75,16 +75,20 @@
       "id": "google-waterfront",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
-      "items": 29,
-      "parseRejected": 1,
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
+      "items": 28,
+      "parseRejected": 2,
       "discoveryOnly": true,
       "dispositions": {
-        "discovery-original-link-required": 29
+        "discovery-original-link-required": 28
       },
       "errors": [
         {
           "title": "Waterfront @ Faber - 99.co",
+          "reason": "Missing substantive source summary"
+        },
+        {
+          "title": "Waterfront Key - 99.co",
           "reason": "Missing substantive source summary"
         }
       ],
@@ -94,42 +98,61 @@
       "id": "countrylife-property",
       "url": "https://www.countrylife.co.uk/feeds/tag/property",
       "status": "ok",
-      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "fetchedAt": "2026-12-20T11:09:24.975096+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
+        "candidate-admitted": 6,
         "not-individual-property": 7,
-        "candidate-admitted": 5,
-        "outside-lookback": 18
+        "outside-lookback": 17
       },
       "errors": [],
       "finalUrl": "https://www.countrylife.co.uk/feeds/tag/property"
     }
   ],
-  "articles": [],
+  "articles": [
+    {
+      "slug": "we-love-beach-properties-2026-12-09-1c250e2699",
+      "title": "We Love This Listing: Two bedrooms facing the water at Mana Kai",
+      "collection": "beach-properties",
+      "url": "https://www.loveourlistings.com/journal/we-love-beach-properties-2026-12-09-1c250e2699/",
+      "publishedAt": "2026-12-20T04:09:24-07:00",
+      "sourceUrl": "https://www.hawaiilife.com/blog/top-floor-oceanfront-living-at-mana-kai",
+      "propertyId": "2960-s-kihei-road-mana-kai-810"
+    }
+  ],
   "duplicates": 311,
-  "quarantined": 1,
-  "discovered": 4,
+  "quarantined": 2,
+  "discovered": 3,
   "productionVerified": false,
   "automaticTriggerProof": {
     "verified": false,
-    "reason": "Not an automatic recovery request"
+    "reason": "Explicit owner-requested manual recovery; this run does not verify unattended GitHub Actions execution."
   },
   "reservedBySectionAtStart": {
-    "waterfront": 3,
-    "mansions": 3,
-    "penthouses": 3,
-    "ranches": 3,
-    "acreage": 3,
-    "beach-properties": 3
+    "waterfront": 0,
+    "mansions": 0,
+    "penthouses": 0,
+    "ranches": 0,
+    "acreage": 0,
+    "beach-properties": 0
   },
   "reviewedIntakeSkips": {
     "alreadyStored": 254,
     "expired": 2
   },
-  "reviewedCandidateIntake": 2,
-  "newCandidatesDiscovered": 0,
+  "reviewedCandidateIntake": 1,
+  "publicationBlocks": [
+    {
+      "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
+      "propertyId": "9819-vitrail-lane-delray-beach",
+      "collection": "mansions",
+      "title": "We Love This Listing: Two kitchen islands divide the work at a Delray Beach estate",
+      "reason": "Recovery transport rejects unreviewed origin: movewithmomentum.com"
+    }
+  ],
+  "newCandidatesDiscovered": 1,
   "candidateChecks": [
     {
       "sourceUrl": "https://robbreport.com/shelter/art-collectibles/renaissance-church-facade-spain-reward-1238834153",
@@ -195,6 +218,18 @@
       "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/26-million-home-car-turntable-hollywood-hills-1238914551",
       "sourceId": "robb-property",
       "title": "You Can Park Multiple Cars at This $26 Million Hollywood Hills Home",
+      "collection": "mansions",
+      "outcome": "deferred-writer-access",
+      "failedAttempts": 0,
+      "checks": 0,
+      "nextAttemptAt": null,
+      "reason": "Only prepared features are enabled. Writer API disabled.",
+      "duplicateOfArticleSlug": null
+    },
+    {
+      "sourceUrl": "https://www.countrylife.co.uk/property/london/six-super-pieds-a-terre-from-gbp825-000-as-seen-in-country-life",
+      "sourceId": "countrylife-property",
+      "title": "Six London pads, from a pied-a-terre by the park to the house that inspired Ollivander's wand shop, as seen in Country Life",
       "collection": "mansions",
       "outcome": "deferred-writer-access",
       "failedAttempts": 0,
@@ -484,23 +519,11 @@
       "sourceId": "reviewed-hawaii-life",
       "title": "Top-Floor Oceanfront Living at Mana Kai",
       "collection": "beach-properties",
-      "outcome": "deferred-article-limit",
+      "outcome": "stored-awaiting-verification",
       "failedAttempts": 0,
-      "checks": 0,
+      "checks": 1,
       "nextAttemptAt": null,
-      "reason": "Section has filled its daily slots",
-      "duplicateOfArticleSlug": null
-    },
-    {
-      "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
-      "sourceId": "reviewed-momentum-realty",
-      "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
-      "collection": "mansions",
-      "outcome": "deferred-article-limit",
-      "failedAttempts": 3,
-      "checks": 3,
-      "nextAttemptAt": null,
-      "reason": "Section has filled its daily slots",
+      "reason": "New feature awaits actual deployment and live verification",
       "duplicateOfArticleSlug": null
     }
   ],
@@ -515,9 +538,9 @@
     },
     {
       "name": "mansions",
-      "eligible": 1,
+      "eligible": 0,
       "newFeatures": 0,
-      "status": "queued-next-cycle"
+      "status": "blocked-eligible-property"
     },
     {
       "name": "penthouses",
@@ -540,23 +563,23 @@
     {
       "name": "beach-properties",
       "eligible": 1,
-      "newFeatures": 0,
-      "status": "queued-next-cycle"
+      "newFeatures": 1,
+      "status": "built-for-publication"
     }
   ],
-  "status": "nothing-new",
-  "finishedAt": "2026-12-20T00:02:36.480307+00:00",
+  "status": "built-for-publication",
+  "finishedAt": "2026-12-20T11:09:27.960514+00:00",
   "queueProgress": {
-    "checkedAt": "2026-12-20T00:02:36.480307+00:00",
-    "runtimeState": "running",
-    "publicationOutcome": "nothing-new",
+    "checkedAt": "2026-12-20T11:09:27.960514+00:00",
+    "runtimeState": "operator-assisted-recovery-finished",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
-    "feedItemsParsed": 109,
+    "feedItemsParsed": 108,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
-        "reason": "HTTP 404"
+        "reason": "HTTP Error 404: Not Found"
       },
       {
         "sourceId": "christies-property",
@@ -607,10 +630,10 @@
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 29,
-        "parseRejected": 1,
+        "itemsParsed": 28,
+        "parseRejected": 2,
         "dispositions": {
-          "discovery-original-link-required": 29
+          "discovery-original-link-required": 28
         }
       },
       {
@@ -618,23 +641,23 @@
         "itemsParsed": 30,
         "parseRejected": 0,
         "dispositions": {
+          "candidate-admitted": 6,
           "not-individual-property": 7,
-          "candidate-admitted": 5,
-          "outside-lookback": 18
+          "outside-lookback": 17
         }
       }
     ],
-    "newCandidatesDiscovered": 0,
+    "newCandidatesDiscovered": 1,
     "candidatesConsidered": 31,
-    "inScopeQueueCandidates": 2,
-    "attemptedThisRun": 0,
-    "skippedThisRun": 31,
+    "inScopeQueueCandidates": 1,
+    "attemptedThisRun": 1,
+    "skippedThisRun": 30,
     "outcomes": {
       "not-individual-property": 1,
-      "deferred-writer-access": 28,
-      "deferred-article-limit": 2
+      "deferred-writer-access": 29,
+      "stored-awaiting-verification": 1
     },
-    "newFeaturesStored": 0,
+    "newFeaturesStored": 1,
     "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
@@ -702,6 +725,18 @@
         "sourceUrl": "https://robbreport.com/shelter/homes-for-sale/26-million-home-car-turntable-hollywood-hills-1238914551",
         "sourceId": "robb-property",
         "title": "You Can Park Multiple Cars at This $26 Million Hollywood Hills Home",
+        "collection": "mansions",
+        "outcome": "deferred-writer-access",
+        "failedAttempts": 0,
+        "checks": 0,
+        "nextAttemptAt": null,
+        "reason": "Only prepared features are enabled. Writer API disabled.",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://www.countrylife.co.uk/property/london/six-super-pieds-a-terre-from-gbp825-000-as-seen-in-country-life",
+        "sourceId": "countrylife-property",
+        "title": "Six London pads, from a pied-a-terre by the park to the house that inspired Ollivander's wand shop, as seen in Country Life",
         "collection": "mansions",
         "outcome": "deferred-writer-access",
         "failedAttempts": 0,
@@ -991,25 +1026,17 @@
         "sourceId": "reviewed-hawaii-life",
         "title": "Top-Floor Oceanfront Living at Mana Kai",
         "collection": "beach-properties",
-        "outcome": "deferred-article-limit",
+        "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
-        "checks": 0,
+        "checks": 1,
         "nextAttemptAt": null,
-        "reason": "Section has filled its daily slots",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://movewithmomentum.com/listings/idx-beaches/9819-vitrail-lane-delray-beach",
-        "sourceId": "reviewed-momentum-realty",
-        "title": "9819 Vitrail Lane, Delray Beach, FL 33446 | MLS #B26107673",
-        "collection": "mansions",
-        "outcome": "deferred-article-limit",
-        "failedAttempts": 3,
-        "checks": 3,
-        "nextAttemptAt": null,
-        "reason": "Section has filled its daily slots",
+        "reason": "New feature awaits actual deployment and live verification",
         "duplicateOfArticleSlug": null
       }
     ]
-  }
+  },
+  "executionMode": "operator-assisted-recovery",
+  "newlyStoredThisRecovery": [
+    "we-love-beach-properties-2026-12-09-1c250e2699"
+  ]
 }

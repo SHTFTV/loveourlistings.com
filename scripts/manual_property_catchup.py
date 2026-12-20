@@ -33,7 +33,9 @@ for record in records.values():
     if record.get('item'):
         urls.append(record['item']['url'])
     if record.get('media'):
-        urls.extend([record['media']['sourceUrl'], record['media']['originalImageUrl']])
+        urls.append(record['media']['sourceUrl'])
+        if record['media'].get('originalImageUrl'):
+            urls.append(record['media']['originalImageUrl'])
 def prefetch(url):
     try: fetch(url)
     except Exception: pass
