@@ -1,20 +1,20 @@
 {
-  "startedAt": "2026-12-19T23:52:54.922958+00:00",
+  "startedAt": "2026-12-20T00:02:33.912099+00:00",
   "sopVersion": 16,
   "sotLoad": {
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "8e231580df6989615e0f7958e1ab7932e6295294",
-    "trigger": "workflow_dispatch"
+    "sourceCommit": "cc725d97329aa7739f625680d9bea66f728b53d2",
+    "trigger": "schedule"
   },
-  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50556058445",
+  "runUrl": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50556959739",
   "sources": [
     {
       "id": "sothebys-property",
       "url": "https://www.sothebysrealty.com/extraordinary-living-blog/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-19T23:52:54.922958+00:00",
+      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -31,7 +31,7 @@
       "id": "robb-property",
       "url": "https://robbreport.com/shelter/feed/",
       "status": "ok",
-      "fetchedAt": "2026-12-19T23:52:54.922958+00:00",
+      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
       "items": 10,
       "parseRejected": 0,
       "discoveryOnly": false,
@@ -47,59 +47,74 @@
       "id": "mansion-global",
       "url": "https://www.mansionglobal.com/rss/luxury-real-estate-news",
       "status": "error",
-      "fetchedAt": "2026-12-19T23:52:54.922958+00:00",
+      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
       "error": "HTTP 404"
     },
     {
       "id": "christies-property",
       "url": "https://www.christiesrealestate.com/blog/feed/",
       "status": "error",
-      "fetchedAt": "2026-12-19T23:52:54.922958+00:00",
+      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
       "error": "DTD/entity declarations rejected"
     },
     {
       "id": "google-luxury",
       "url": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
-      "status": "error",
-      "fetchedAt": "2026-12-19T23:52:54.922958+00:00",
-      "error": "HTTP 503"
+      "status": "ok",
+      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "items": 30,
+      "parseRejected": 0,
+      "discoveryOnly": true,
+      "dispositions": {
+        "discovery-original-link-required": 30
+      },
+      "errors": [],
+      "finalUrl": "https://news.google.com/rss/search?q=luxury%20mansion%20property%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     {
       "id": "google-waterfront",
       "url": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen",
-      "status": "error",
-      "fetchedAt": "2026-12-19T23:52:54.922958+00:00",
-      "error": "HTTP 503"
+      "status": "ok",
+      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
+      "items": 29,
+      "parseRejected": 1,
+      "discoveryOnly": true,
+      "dispositions": {
+        "discovery-original-link-required": 29
+      },
+      "errors": [
+        {
+          "title": "Waterfront @ Faber - 99.co",
+          "reason": "Missing substantive source summary"
+        }
+      ],
+      "finalUrl": "https://news.google.com/rss/search?q=waterfront%20property%20listing%20when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     {
       "id": "countrylife-property",
       "url": "https://www.countrylife.co.uk/feeds/tag/property",
       "status": "ok",
-      "fetchedAt": "2026-12-19T23:52:54.922958+00:00",
+      "fetchedAt": "2026-12-20T00:02:33.912099+00:00",
       "items": 30,
       "parseRejected": 0,
       "discoveryOnly": false,
       "dispositions": {
         "not-individual-property": 7,
         "candidate-admitted": 5,
-        "already-published": 1,
-        "outside-lookback": 17
+        "outside-lookback": 18
       },
       "errors": [],
       "finalUrl": "https://www.countrylife.co.uk/feeds/tag/property"
     }
   ],
   "articles": [],
-  "duplicates": 257,
-  "quarantined": 0,
-  "discovered": 0,
+  "duplicates": 311,
+  "quarantined": 1,
+  "discovered": 4,
   "productionVerified": false,
   "automaticTriggerProof": {
-    "verified": true,
-    "kind": "automatic-recovery",
-    "originRun": "https://github.com/SHTFTV/loveourlistings.com/actions/runs/50555999564",
-    "originEvent": "schedule",
-    "reason": "Verified repository health workflow and GitHub Actions bot"
+    "verified": false,
+    "reason": "Not an automatic recovery request"
   },
   "reservedBySectionAtStart": {
     "waterfront": 3,
@@ -530,14 +545,14 @@
     }
   ],
   "status": "nothing-new",
-  "finishedAt": "2026-12-19T23:53:14.463183+00:00",
+  "finishedAt": "2026-12-20T00:02:36.480307+00:00",
   "queueProgress": {
-    "checkedAt": "2026-12-19T23:53:14.463183+00:00",
+    "checkedAt": "2026-12-20T00:02:36.480307+00:00",
     "runtimeState": "running",
     "publicationOutcome": "nothing-new",
     "feedsChecked": 7,
-    "feedsHealthy": 3,
-    "feedItemsParsed": 50,
+    "feedsHealthy": 5,
+    "feedItemsParsed": 109,
     "feedErrors": [
       {
         "sourceId": "mansion-global",
@@ -546,14 +561,6 @@
       {
         "sourceId": "christies-property",
         "reason": "DTD/entity declarations rejected"
-      },
-      {
-        "sourceId": "google-luxury",
-        "reason": "HTTP 503"
-      },
-      {
-        "sourceId": "google-waterfront",
-        "reason": "HTTP 503"
       }
     ],
     "sourceDispositions": [
@@ -592,15 +599,19 @@
       },
       {
         "sourceId": "google-luxury",
-        "itemsParsed": 0,
+        "itemsParsed": 30,
         "parseRejected": 0,
-        "dispositions": {}
+        "dispositions": {
+          "discovery-original-link-required": 30
+        }
       },
       {
         "sourceId": "google-waterfront",
-        "itemsParsed": 0,
-        "parseRejected": 0,
-        "dispositions": {}
+        "itemsParsed": 29,
+        "parseRejected": 1,
+        "dispositions": {
+          "discovery-original-link-required": 29
+        }
       },
       {
         "sourceId": "countrylife-property",
@@ -609,8 +620,7 @@
         "dispositions": {
           "not-individual-property": 7,
           "candidate-admitted": 5,
-          "already-published": 1,
-          "outside-lookback": 17
+          "outside-lookback": 18
         }
       }
     ],
