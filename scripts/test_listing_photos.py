@@ -71,3 +71,28 @@ class ListingPhotos(unittest.TestCase):
     self.assertEqual(paired_urls(page,url,hero),[room])
     self.assertEqual(paired_urls(page,url,other),[])
     self.assertEqual(paired_urls(page,url.replace('4502473','9123456'),hero),[])
+
+ def test_spence_willard_gallery_keeps_one_property_and_group(self):
+  source='https://www.spencewillard.co.uk/listing/merstone-isle-of-wight-2/'
+  folder='https://alto3-alto-media.s3.amazonaws.com/agency/home/Photo/[3]/'
+  hero=folder+'front.jpg'; room=folder+'room.jpg'
+  def link(url, group):
+   return f'<a href="{url}\n" class="has-swipebox" data-fancybox="gallery-{group}">'
+  page='Great Budbridge Manor'+link(hero,'abc')+link(room,'abc')+link(folder+'other.jpg','def')+link(folder.replace('/home/','/other/')+'front.jpg','abc')
+  self.assertEqual(paired_urls(page,source,hero),[room])
+  self.assertEqual(paired_urls(page,source,folder+'unpaired.jpg'),[])
+
+ def test_morgan_aps_gallery_keeps_listing_id(self):
+  source='https://www.morganaps.co.uk/full-details.php?id=1434444'
+  folder='https://loopcrm.b-cdn.net/propertyimages/aaa-bbb/1434444/'
+  hero=folder+'front.jpg'; room=folder+'room.jpg'
+  page=f'<link rel="canonical" href="{source}">'+''.join(f'<li data-thumb="{u}">' for u in [hero,room,folder.replace('1434444','999999')+'outside.jpg'])
+  self.assertEqual(paired_urls(page,source,hero),[room])
+  self.assertEqual(paired_urls(page,source.replace('1434444','999999'),hero),[])
+
+ def test_sparty_gallery_checks_property_label(self):
+  source='https://finest.co.uk/property/sparty-lea-farm/'
+  path='https://finest.co.uk/wp-content/uploads/2025/02/SLF_'
+  hero=path+'023a-scaled.jpg'; room=path+'002.jpg'
+  page=f'<link rel="canonical" href="{source}" />'+''.join(f'<img data-src="{u}" alt="{a}">' for u,a in [(hero,'Sparty Lea Farm'),(room,'Sparty Lea Farm'),(path+'099.jpg','Other home')])
+  self.assertEqual(paired_urls(page,source,hero),[room])

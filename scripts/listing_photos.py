@@ -39,6 +39,22 @@ class SquarespaceListingGallery(HTMLParser):
 
 def paired_urls(page, source, hero):
     """Only use a gallery that contains the exact hero on the same source page."""
+    if source == "https://finest.co.uk/property/sparty-lea-farm/" and f'<link rel="canonical" href="{source}"' in page:
+        frames = re.findall(r'<img [^>]*data-src="(https://finest[.]co[.]uk/wp-content/uploads/2025/02/SLF_[0-9]+[a-z]?(?:-scaled)?[.]jpg)"[^>]*alt="Sparty Lea Farm"', page)
+        if hero in frames:
+            return list(dict.fromkeys(u for u in frames if u != hero))
+    if source == "https://www.morganaps.co.uk/full-details.php?id=1434444" and f'<link rel="canonical" href="{source}">' in page:
+        frames = re.findall(r'data-thumb="(https://loopcrm[.]b-cdn[.]net/propertyimages/[a-f0-9-]+/1434444/[^"/]+[.]jpg)"', page)
+        if hero in frames:
+            return list(dict.fromkeys(u for u in frames if u != hero))
+    if source == "https://www.spencewillard.co.uk/listing/merstone-isle-of-wight-2/" and "Great Budbridge Manor" in page:
+        galleries = {}
+        for url, group in re.findall(r'<a href="(https://alto3-alto-media[.]s3[.]amazonaws[.]com/[^/"]+/[^/"]+/Photo/\[3\]/[A-Za-z0-9_-]+[.]jpg)\s*" class="has-swipebox" data-fancybox="(gallery-[a-z0-9]+)"', page):
+            galleries.setdefault(group, []).append(url)
+        for frames in galleries.values():
+            if hero in frames:
+                folder = hero.rsplit("/", 1)[0] + "/"
+                return list(dict.fromkeys(u for u in frames if u != hero and u.startswith(folder)))
     if (source == "https://bandaproperty.com/project/the-westminster-residence/"
             and hero == "https://bandaproperty.com/wp-content/uploads/2026/09/DSCF9107-scaled.jpg"
             and f'<link rel="canonical" href="{source}"' in page
