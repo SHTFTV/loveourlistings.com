@@ -105,12 +105,12 @@ def paired_urls(page, source, hero):
                     if url.startswith("https://") and urlsplit(url).hostname==urlsplit(hero).hostname and not GENERIC.search(url) and not re.search(r"illustrat|rendering|floor.?plan|\.svg",url,re.I):
                         urls.append(url)
                 if hero in urls: return list(dict.fromkeys(u for u in urls if u!=hero))
-    if urlsplit(source).hostname == "www.fineandcountry.co.uk" and "/property-sale/" in urlsplit(source).path:
+    if urlsplit(source).hostname in ("www.fineandcountry.co.uk", "www.fineandcountry.fr", "www.fineandcountry.co.za") and "/property-sale/" in urlsplit(source).path:
         listing_id = urlsplit(source).path.rstrip("/").rsplit("/", 1)[-1]
         if listing_id.isdigit() and f'<link href="{source}" rel="canonical">' in page:
             gallery = re.search(r'id="property-images-slider".*?class="swiper-wrapper">(.*?)<button', page, re.S)
             if gallery:
-                frame = rf'<img data-src="(https://cdn[.]members[.]nurtur[.]tech/properties/(?:[0-9]+/){{3}}{listing_id}/IMG_[A-Za-z0-9]+_hd[.]jpg)"'
+                frame = rf'<img data-src="(https://cdn[.]members[.]nurtur[.]tech/propert(?:y|ies)/(?:[0-9]+/){{3}}{listing_id}/IMG_[A-Za-z0-9]+_hd[.]jpg)"'
                 urls = re.findall(frame, gallery[1])
                 if hero in urls:
                     return list(dict.fromkeys(url for url in urls if url != hero))

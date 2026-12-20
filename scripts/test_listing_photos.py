@@ -58,3 +58,16 @@ class ListingPhotos(unittest.TestCase):
   img='<figure class="wp-block-image size-full"><img src="'+frame+'"></figure>'
   page='<figure class="ar-hero wrap"><img src="'+hero+'"></figure><div class="ar-body"><article class="ar-prose post-prose">'+img+'</article>'+img.replace('inside','unrelated')
   self.assertEqual(paired_urls(page,host+'/blog/test',host+hero),[host+frame])
+
+ def test_fine_country_regional_galleries_retain_listing_id(self):
+  for domain, folder in [('www.fineandcountry.co.uk','property'),('www.fineandcountry.fr','properties'),('www.fineandcountry.co.za','properties')]:
+   with self.subTest(domain=domain):
+    url='https://'+domain+'/agent/property-sale/house/4502473'
+    prefix='https://cdn.members.nurtur.tech/'+folder+'/7/843/1642/'
+    hero=prefix+'4502473/IMG_Front_hd.jpg'
+    room=prefix+'4502473/IMG_Room_hd.jpg'
+    other=prefix+'9123456/IMG_Other_hd.jpg'
+    page=f'<link href="{url}" rel="canonical"><div id="property-images-slider"><div class="swiper-wrapper">'+''.join(f'<img data-src="{u}">' for u in [hero,room,other])+'<button'
+    self.assertEqual(paired_urls(page,url,hero),[room])
+    self.assertEqual(paired_urls(page,url,other),[])
+    self.assertEqual(paired_urls(page,url.replace('4502473','9123456'),hero),[])
