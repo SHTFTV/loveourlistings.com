@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:13:55.148695+00:00",
+  "updatedAt": "2026-12-21T18:29:24.120217+00:00",
   "runtime": "Operator-assisted recovery; unattended execution status is separate",
   "scheduleUTC": "43 * * * *",
   "sopVersion": 16,
@@ -7,7 +7,7 @@
     "canonicalSource": "https://github.com/SHTFTV/loveourlistings.com/blob/main/operations/site-sop.json",
     "version": 16,
     "sha256": "3ffbb50b17e4a2c31fed99c5c46521e3f1926a1e9fc0a6455cb1402860ee4018",
-    "sourceCommit": "09871e8a26b9c348ac3ecbb7d468f6afd064d806",
+    "sourceCommit": "cfb359dc89ffe97d0e04a25fef78bb7d2f005c88",
     "trigger": "operator-assisted-recovery"
   },
   "automaticTriggerProof": {
@@ -31,9 +31,9 @@
     "nextAction": "Verify exact current role incident and labeled canary in the existing Command Center reader; no new ingress or credentials required"
   },
   "queueProgress": {
-    "checkedAt": "2026-12-21T11:10:06.398343+00:00",
+    "checkedAt": "2026-12-21T18:29:23.640686+00:00",
     "runtimeState": "operator-assisted-recovery-finished",
-    "publicationOutcome": "published-and-verified",
+    "publicationOutcome": "built-for-publication",
     "feedsChecked": 7,
     "feedsHealthy": 5,
     "feedItemsParsed": 107,
@@ -65,8 +65,7 @@
         "parseRejected": 0,
         "dispositions": {
           "not-individual-property": 5,
-          "candidate-admitted": 4,
-          "already-published": 1
+          "candidate-admitted": 5
         }
       },
       {
@@ -108,18 +107,18 @@
         }
       }
     ],
-    "newCandidatesDiscovered": 4,
-    "candidatesConsidered": 33,
-    "inScopeQueueCandidates": 3,
-    "attemptedThisRun": 3,
-    "skippedThisRun": 30,
+    "newCandidatesDiscovered": 2,
+    "candidatesConsidered": 32,
+    "inScopeQueueCandidates": 1,
+    "attemptedThisRun": 1,
+    "skippedThisRun": 31,
     "outcomes": {
       "not-individual-property": 1,
-      "deferred-writer-access": 29,
-      "stored-awaiting-verification": 3
+      "deferred-writer-access": 30,
+      "stored-awaiting-verification": 1
     },
-    "newFeaturesStored": 3,
-    "verifiedPublicationsThisRun": 3,
+    "newFeaturesStored": 1,
+    "verifiedPublicationsThisRun": 0,
     "checkValveScope": "Held individual items do not stop intake or other collections; nextAttemptAt is earliest retry eligibility, not a promise of execution",
     "candidateChecks": [
       {
@@ -142,6 +141,18 @@
         "outcome": "deferred-writer-access",
         "failedAttempts": 2,
         "checks": 2,
+        "nextAttemptAt": null,
+        "reason": "Only prepared features are enabled. Writer API disabled.",
+        "duplicateOfArticleSlug": null
+      },
+      {
+        "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/tim-trella-house-los-angeles-bell-canyon-1238917892",
+        "sourceId": "robb-property",
+        "title": "An \u2018Avengers\u2019 Stuntman Lists His Modern SoCal Home for $4.3 Million",
+        "collection": "mansions",
+        "outcome": "deferred-writer-access",
+        "failedAttempts": 0,
+        "checks": 0,
         "nextAttemptAt": null,
         "reason": "Only prepared features are enabled. Writer API disabled.",
         "duplicateOfArticleSlug": null
@@ -483,34 +494,10 @@
         "duplicateOfArticleSlug": null
       },
       {
-        "sourceUrl": "https://www.fineandcountry.co.uk/insights/blog/christmas-homes-with-chimneys-and-fireplaces-for-santa",
-        "sourceId": "reviewed-fine-and-country",
-        "title": "Brick, oak and a hearth at Yew Tree House in Hampshire",
-        "collection": "mansions",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://www.fineandcountry.co.uk/insights/blog/kitchens-perfect-for-cooking-your-christmas-dinner",
-        "sourceId": "reviewed-fine-and-country",
-        "title": "Where the glass turns the corner at Shalom in Formby",
-        "collection": "mansions",
-        "outcome": "stored-awaiting-verification",
-        "failedAttempts": 0,
-        "checks": 1,
-        "nextAttemptAt": null,
-        "reason": "New feature awaits actual deployment and live verification",
-        "duplicateOfArticleSlug": null
-      },
-      {
-        "sourceUrl": "https://www.fineandcountry.co.uk/insights/blog/kitchens-perfect-for-cooking-your-christmas-dinner",
-        "sourceId": "reviewed-fine-and-country",
-        "title": "The kitchen wall Robert Dallas kept in Saint-Paul-de-Vence",
-        "collection": "mansions",
+        "sourceUrl": "https://theweek.com/culture-life/property/properties-of-the-week-fabulous-farms-and-smallholdings",
+        "sourceId": "reviewed-the-week-property",
+        "title": "From the stable block to the Chew Valley at Springfield Farm",
+        "collection": "ranches",
         "outcome": "stored-awaiting-verification",
         "failedAttempts": 0,
         "checks": 1,
@@ -520,49 +507,49 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-21T11:08:53.914428+00:00",
-  "status": "published-and-verified-with-blockers",
+  "lastRunAt": "2026-12-21T18:29:18.882755+00:00",
+  "status": "built-for-publication",
   "sources": [
     {
       "id": "sothebys-property",
       "status": "ok",
-      "fetchedAt": "2026-12-21T11:08:53.914428+00:00",
+      "fetchedAt": "2026-12-21T18:29:18.882755+00:00",
       "items": 10
     },
     {
       "id": "robb-property",
       "status": "ok",
-      "fetchedAt": "2026-12-21T11:08:53.914428+00:00",
+      "fetchedAt": "2026-12-21T18:29:18.882755+00:00",
       "items": 10
     },
     {
       "id": "mansion-global",
       "status": "error",
-      "fetchedAt": "2026-12-21T11:08:53.914428+00:00",
+      "fetchedAt": "2026-12-21T18:29:18.882755+00:00",
       "items": 0
     },
     {
       "id": "christies-property",
       "status": "error",
-      "fetchedAt": "2026-12-21T11:08:53.914428+00:00",
+      "fetchedAt": "2026-12-21T18:29:18.882755+00:00",
       "items": 0
     },
     {
       "id": "google-luxury",
       "status": "ok",
-      "fetchedAt": "2026-12-21T11:08:53.914428+00:00",
+      "fetchedAt": "2026-12-21T18:29:18.882755+00:00",
       "items": 30
     },
     {
       "id": "google-waterfront",
       "status": "ok",
-      "fetchedAt": "2026-12-21T11:08:53.914428+00:00",
+      "fetchedAt": "2026-12-21T18:29:18.882755+00:00",
       "items": 27
     },
     {
       "id": "countrylife-property",
       "status": "ok",
-      "fetchedAt": "2026-12-21T11:08:53.914428+00:00",
+      "fetchedAt": "2026-12-21T18:29:18.882755+00:00",
       "items": 30
     }
   ],
@@ -575,9 +562,9 @@
     },
     {
       "name": "mansions",
-      "eligible": 3,
-      "newFeatures": 3,
-      "status": "built-for-publication"
+      "eligible": 0,
+      "newFeatures": 0,
+      "status": "blocked-eligible-property"
     },
     {
       "name": "penthouses",
@@ -587,9 +574,9 @@
     },
     {
       "name": "ranches",
-      "eligible": 0,
-      "newFeatures": 0,
-      "status": "no-fresh-eligible-items"
+      "eligible": 1,
+      "newFeatures": 1,
+      "status": "built-for-publication"
     },
     {
       "name": "acreage",
@@ -604,8 +591,8 @@
       "status": "no-fresh-eligible-items"
     }
   ],
-  "googleDiscoveryItems": 6,
-  "duplicatesFiltered": 320,
+  "googleDiscoveryItems": 7,
+  "duplicatesFiltered": 321,
   "quarantinedItems": 3,
   "lastVerifiedFeatures": [
     {
@@ -615,9 +602,7 @@
       "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-17-2e393525a3/",
       "publishedAt": "2026-12-21T04:08:53-07:00",
       "sourceUrl": "https://www.fineandcountry.co.uk/insights/blog/christmas-homes-with-chimneys-and-fireplaces-for-santa",
-      "propertyId": "yew-tree-house-lovedean-hampshire",
-      "verifiedAt": "2026-12-21T11:13:54.671164+00:00",
-      "executionMode": "operator-assisted-recovery"
+      "propertyId": "yew-tree-house-lovedean-hampshire"
     },
     {
       "slug": "we-love-mansions-2026-12-10-8e6fc64f35",
@@ -626,9 +611,7 @@
       "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-10-8e6fc64f35/",
       "publishedAt": "2026-12-21T04:08:53-07:00",
       "sourceUrl": "https://www.fineandcountry.co.uk/insights/blog/kitchens-perfect-for-cooking-your-christmas-dinner",
-      "propertyId": "shalom-north-moss-lane-formby",
-      "verifiedAt": "2026-12-21T11:13:54.671164+00:00",
-      "executionMode": "operator-assisted-recovery"
+      "propertyId": "shalom-north-moss-lane-formby"
     },
     {
       "slug": "we-love-mansions-2026-12-10-03b1a61fa6",
@@ -637,37 +620,8 @@
       "url": "https://www.loveourlistings.com/journal/we-love-mansions-2026-12-10-03b1a61fa6/",
       "publishedAt": "2026-12-21T04:08:53-07:00",
       "sourceUrl": "https://www.fineandcountry.co.uk/insights/blog/kitchens-perfect-for-cooking-your-christmas-dinner",
-      "propertyId": "robert-dallas-bastide-saint-paul-de-vence-112026-529",
-      "verifiedAt": "2026-12-21T11:13:54.671164+00:00",
-      "executionMode": "operator-assisted-recovery"
+      "propertyId": "robert-dallas-bastide-saint-paul-de-vence-112026-529"
     }
   ],
-  "verifiedAt": "2026-12-21T11:13:54.671164+00:00",
-  "dailyPublicationProgress": {
-    "date": "2026-12-21",
-    "timezone": "America/Dawson_Creek",
-    "bySection": {
-      "waterfront": 0,
-      "mansions": 3,
-      "penthouses": 0,
-      "ranches": 0,
-      "acreage": 0,
-      "beach-properties": 0
-    },
-    "remainingBySection": {
-      "waterfront": 3,
-      "mansions": 0,
-      "penthouses": 3,
-      "ranches": 3,
-      "acreage": 3,
-      "beach-properties": 3
-    },
-    "targetPerSection": 3,
-    "dailyTargetMinimum": 18,
-    "distinctNewLiveVerifiedPosts": 3,
-    "shortfall": 15,
-    "targetMet": false,
-    "latestVerifiedAt": "2026-12-21T11:13:54.671164+00:00",
-    "latestPublishedAt": "2026-12-21T04:08:53-07:00"
-  }
+  "verifiedAt": "2026-12-21T11:13:54.671164+00:00"
 }
