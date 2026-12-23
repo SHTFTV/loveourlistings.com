@@ -176,8 +176,10 @@ def paired_urls(page, source, hero):
                 return list(dict.fromkeys(u for u in images if u != hero and
                     u.startswith(folder+"/"+property_prefix+"_") and not GENERIC.search(u)
                     and not re.search(r"stage|render|floor.?plan",u,re.I)))
-    if urlsplit(source).hostname == "www.charlesmccarthy.com" and urlsplit(source).path.startswith("/property/"):
-        gallery = re.findall(r'data-flickity-lazyload="(https://www\.brightlogic-estateagents\.co\.uk/CMMC/upload/[0-9]+-[0-9]+\.jpg)"',page)
+    brightlogic_agencies = {"www.charlesmccarthy.com": "CMMC", "ccmproperty.com": "CCMP"}
+    agency = brightlogic_agencies.get(urlsplit(source).hostname)
+    if agency and urlsplit(source).path.startswith("/property/"):
+        gallery = re.findall(rf'data-flickity-lazyload="(https://www[.]brightlogic-estateagents[.]co[.]uk/{agency}/upload/[0-9]+-[0-9]+[.]jpg)"',page)
         if hero in gallery:
             listing_prefix = hero.rsplit("-",1)[0]+"-"
             return list(dict.fromkeys(u for u in gallery if u != hero and u.startswith(listing_prefix)))
