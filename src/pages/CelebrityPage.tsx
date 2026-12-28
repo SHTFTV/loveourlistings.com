@@ -327,7 +327,7 @@ const CelebrityPage = () => {
       "The agents, brokers and tastemakers defining ultra-luxury property worldwide.",
       "property",
     );
-    ensureMeta("og:url", "https://heart-estate-hub.lovable.app/celebrity", "property");
+    ensureMeta("og:url", "https://www.loveourlistings.com/celebrity", "property");
 
     const itemList = {
       "@context": "https://schema.org",
