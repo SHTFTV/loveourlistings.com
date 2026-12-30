@@ -211,6 +211,37 @@ def paired_urls(page, source, hero):
             return list(dict.fromkeys(urljoin(source,u) for u in frames if not GENERIC.search(u)))
     return []
 
+def reviewed_gallery(root, source, hero, reviewed, page, fetch):
+    """Use only frames an editor viewed and paired with this exact listing.
+
+    Each frame's own file ID must still appear on the listing page, on the
+    property story, or on a supporting listing page cited by the reviewed record.
+    The Rowland Place press folder is linked from the release through a tracker,
+    so its frames must share the photographer's folder with the hero and the
+    release must name him.
+    """
+    path = root / "operations/reviewed-galleries.json"
+    if not path.exists() or not reviewed or reviewed.get("media", {}).get("sourceUrl") != source:
+        return []
+    frames = json.loads(path.read_text()).get(source, [])
+    if not frames or frames[0] != hero:
+        return []
+    cited = [reviewed.get("item", {}).get("url")] + [s["url"] for s in reviewed.get("supportingSources", [])]
+    pages = [page] + [fetch(u).decode("utf8", "replace") for u in dict.fromkeys(cited) if u and u != source]
+    text = html.unescape("\n".join(pages)).replace("\\/", "/")
+    press = "https://www.dropbox.com/scl/fo/ttarm0l7fj4fnzf9kg0gs/"
+    for frame in frames[1:]:
+        if frame.startswith(press):
+            if not hero.startswith(press) or "Tony Sica" not in text:
+                raise MediaUnavailable("Press folder pairing changed")
+            continue
+        token = frame.rsplit("/", 1)[-1]
+        if token == "1900xxs.jpg":
+            token = frame.split("/listing_images/", 1)[1].split("/je/")[0]
+        if token not in text:
+            raise MediaUnavailable("Reviewed gallery photograph missing from exact listing page")
+    return frames[1:]
+
 def verified_frames(page, source, media):
     """Match editorial picks to this listing's own gallery before downloading."""
     from urllib.parse import unquote
@@ -273,7 +304,7 @@ def listing_gallery(media,root,fetch=get,reviewed=None):
             raise MediaUnavailable("Listing hero changed")
         urls = [frame for frame in frames if frame != hero]
     else:
-        urls = paired_urls(page,source,reference or hero)
+        urls = paired_urls(page,source,reference or hero) or reviewed_gallery(root,source,hero,reviewed,page,fetch)
     selected = {photo["imageUrl"]: photo for photo in (reviewed or {}).get("additionalReviewedPhotos", [])}
     # Independently licensed views of the same building on separate Commons file pages.
     if (source == 'https://commons.wikimedia.org/wiki/File%3ANo_1_Hyde_Park%2C_London.jpg'
