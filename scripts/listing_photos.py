@@ -304,7 +304,7 @@ def listing_gallery(media,root,fetch=get,reviewed=None):
             raise MediaUnavailable("Listing hero changed")
         urls = [frame for frame in frames if frame != hero]
     else:
-        urls = paired_urls(page,source,reference or hero) or reviewed_gallery(root,source,hero,reviewed,page,fetch)
+        urls = reviewed_gallery(root,source,hero,reviewed,page,fetch) or paired_urls(page,source,reference or hero)
     selected = {photo["imageUrl"]: photo for photo in (reviewed or {}).get("additionalReviewedPhotos", [])}
     # Independently licensed views of the same building on separate Commons file pages.
     if (source == 'https://commons.wikimedia.org/wiki/File%3ANo_1_Hyde_Park%2C_London.jpg'
